@@ -34,6 +34,8 @@ def main() -> int:
     parser.add_argument("--tier", choices=["easy", "medium", "hard"])
     parser.add_argument("--ids", help="Comma-separated question ids")
     parser.add_argument("--epochs", type=int, default=1, help="Repeats per question")
+    parser.add_argument("--suite", default="core", choices=["core", "scale"])
+    parser.add_argument("--tag", action="append", default=[], help="Label the run (repeatable)")
     args = parser.parse_args()
     if not KEY_FILE.is_file():
         print("No NTNU key yet: run research/idun_connection.py setup.", file=sys.stderr)
@@ -44,7 +46,7 @@ def main() -> int:
 
     from jutul_agent.eval import ntnu_provider  # noqa: F401  (registers ntnu/...)
 
-    task_args = {"harness": args.harness}
+    task_args = {"harness": args.harness, "suite": args.suite}
     for name in ("dataset", "tier", "ids"):
         if getattr(args, name):
             task_args[name] = getattr(args, name)
@@ -53,12 +55,22 @@ def main() -> int:
         model=f"ntnu/{args.model}",
         task_args=task_args,
         epochs=args.epochs,
+        tags=args.tag,
         # One sample at a time: the solver runs one session at a time anyway, and
         # a queued sample's wait would count against its time limit.
         max_samples=1,
         # A sample that errors (e.g. its prompt outgrew the model's window) is a
         # failed sample, not a reason to stop the run.
         fail_on_error=False,
+        # Do not replay earlier reasoning into the conversation, as jutul-agent's
+        # own model client does not either; replayed inline (as <think> text)
+        # it derails some models (Kimi K2.6 answered "(no content)").
+        reasoning_history="none",
+        # Give up on a request NTNU leaves unanswered and retry it. Without this
+        # one Qwen request hung for 11.5 hours (2026-10-27); the sample time
+        # limit does not reach a model call made through the agent bridge.
+        attempt_timeout=300,
+        max_retries=4,
         log_dir=str(LOG_DIR),
         display="plain",
     )
