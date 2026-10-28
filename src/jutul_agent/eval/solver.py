@@ -28,6 +28,7 @@ from collections.abc import Mapping
 from pathlib import Path
 from typing import Any
 
+import anyio
 from inspect_ai.agent import AgentState, agent_bridge
 from inspect_ai.model import ModelOutput, get_model
 from inspect_ai.solver import Generate, Solver, TaskState, solver
@@ -253,7 +254,10 @@ async def _run_jutul_session(
             host.session.trace.append(EVAL_TARGET, {"expected": ground_truth})
         result = await host.runner.run_prompt(prompt)
     finally:
-        await host.aclose()
+        # Shielded: when Inspect cancels the sample (time limit), an unshielded
+        # await here is cancelled too and the Julia kernel is left running.
+        with anyio.CancelScope(shield=True):
+            await host.aclose()
 
     if result.interrupts:
         return "[eval-error] the turn paused for tool approval in auto mode"

@@ -73,3 +73,21 @@ async def test_run_julia_keeps_output_when_the_eval_errors(tmp_path: Path) -> No
     out = await _call(tool, code="boom()")
     assert "progress: step 1" in out  # breadcrumb is not dropped
     assert "ERROR: boom" in out
+
+
+async def test_run_julia_interrupts_a_call_past_its_timeout(tmp_path: Path) -> None:
+    """A call that outlives its timeout returns an error instead of hanging the turn."""
+    import asyncio
+
+    async def slow(code: str) -> EvalResult:
+        await asyncio.sleep(5)
+        return EvalResult(output="too late")
+
+    tool = make_run_julia_tool(_session(FakeJulia(eval_handler=slow), tmp_path), timeout_s=0.05)
+    text = await _call(tool, code="sleep(5)")
+    assert text.startswith("ERROR: the call ran longer than 0.05 s")
+
+    fast = make_run_julia_tool(
+        _session(FakeJulia(answers={"1+1": "2"}), tmp_path / "f"), timeout_s=5
+    )
+    assert "ERROR" not in await _call(fast, code="1+1")

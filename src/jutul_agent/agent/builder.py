@@ -413,7 +413,9 @@ MINIMAL_SYSTEM_PROMPT = (
 )
 
 
-def _build_minimal_agent(session: Session, model: Any, checkpointer: Any | None) -> Any:
+def _build_minimal_agent(
+    session: Session, model: Any, checkpointer: Any | None, strategies: HarnessStrategies
+) -> Any:
     """The H0 harness: the model, one run_julia tool and a generic prompt.
 
     No filesystem tools, skills, subagents, planning, memory, clearing,
@@ -424,7 +426,7 @@ def _build_minimal_agent(session: Session, model: Any, checkpointer: Any | None)
 
     return create_agent(
         model=model,
-        tools=[make_run_julia_tool(session)],
+        tools=[make_run_julia_tool(session, timeout_s=strategies.julia_timeout_s)],
         system_prompt=MINIMAL_SYSTEM_PROMPT,
         middleware=[TraceRecorder(session.trace)],
         checkpointer=checkpointer,
@@ -481,7 +483,7 @@ def build_agent(
     active = select_for_surface(list(extensions), surface)
 
     tools = [
-        make_run_julia_tool(session),
+        make_run_julia_tool(session, timeout_s=strategies.julia_timeout_s),
         make_reset_julia_tool(session),
         make_plot_julia_tool(session, surface=surface),
         make_recapture_tool(session, surface=surface),
@@ -503,7 +505,7 @@ def build_agent(
     model_spec = resolve_model(model)
     resolved_model = _resolve_model_for_agent(model_spec)
     if strategies.minimal:
-        return _build_minimal_agent(session, resolved_model, checkpointer), backend
+        return _build_minimal_agent(session, resolved_model, checkpointer, strategies), backend
     if strategies.describe_output:
         tools.append(make_describe_output_tool(session))
     if strategies.output_skill:

@@ -8,6 +8,7 @@ workspace backend.
 
 from __future__ import annotations
 
+import asyncio
 import re
 import uuid
 from typing import Any
@@ -79,7 +80,9 @@ _MODULE_DESYNC_HINT = (
 )
 
 
-def make_run_julia_tool(session: Session):
+def make_run_julia_tool(session: Session, timeout_s: float | None = None):
+    """``timeout_s``: interrupt a call that runs longer (the session survives)."""
+
     @tool
     async def run_julia(code: str) -> str:
         """Evaluate Julia code in a persistent REPL session.
@@ -95,7 +98,15 @@ def make_run_julia_tool(session: Session):
             error description if the evaluation failed.
         """
         try:
-            result = await session.julia.eval(code, on_chunk=_capture_delta_writer())
+            async with asyncio.timeout(timeout_s):
+                result = await session.julia.eval(code, on_chunk=_capture_delta_writer())
+        except TimeoutError:
+            # Cancelling the eval soft-interrupts Julia, keeping the session's state.
+            return (
+                f"ERROR: the call ran longer than {timeout_s:g} s and was interrupted; "
+                "the session's variables are kept. Avoid printing large data; compute "
+                "the result you need and print only that."
+            )
         except Exception as exc:
             # A transport-level failure (not a Julia error): the session died,
             # e.g. the process was killed or crashed. Surface it as a recoverable

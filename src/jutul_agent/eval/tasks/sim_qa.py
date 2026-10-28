@@ -18,6 +18,7 @@ import importlib.util
 import json
 import os
 import sys
+from dataclasses import replace
 from functools import cache
 from pathlib import Path
 from typing import Any
@@ -41,6 +42,9 @@ from jutul_agent.eval.solver import jutul_agent_solver, load_eval_credentials
 load_eval_credentials()
 
 BENCH_ENV_VAR = "JUTUL_BENCH_DIR"
+# Every condition gets the same limit per run_julia call: without one, a runaway
+# print can hold a sample until its time limit.
+JULIA_TIMEOUT_S = 600
 
 _ANSWER_FORMAT = {
     "quantity": '{"value": <number>, "unit": "<unit>"}',
@@ -75,22 +79,35 @@ def _grader() -> Any:
 
 
 def _location(data: Path, dataset: str) -> str:
-    path = data / dataset
+    # The real path: the data lives outside the repository (bench/data may be a
+    # link to it), so the prompt never points an agent at the folder that holds
+    # the oracles and answers. In the main run, agents with file tools that were
+    # given a path inside bench/ found and read the oracles.
+    path = data.resolve() / dataset
     if path.is_dir():
         files = sorted(p.name for p in path.glob("*.jld2"))
         return f"the folder {path} ({len(files)} files: {files[0]} ... {files[-1]})"
     return f"the file {path}.jld2"
 
 
+# Question folder and answer file per suite: the 40 core questions, or the RQ3
+# set (8 questions posed at three output sizes).
+SUITES = {"core": ("questions", "answers.json"), "scale": ("questions_scale", "answers_scale.json")}
+
+
 def load_samples(
-    dataset: str | None = None, tier: str | None = None, ids: str | list[str] | None = None
+    dataset: str | None = None,
+    tier: str | None = None,
+    ids: str | list[str] | None = None,
+    suite: str = "core",
 ) -> list[Sample]:
     """One sample per bench question, optionally filtered."""
     root = bench_dir()
-    answers = json.loads((root / "answers.json").read_text())
+    folder, answer_file = SUITES[suite]
+    answers = json.loads((root / answer_file).read_text())
     wanted = set(ids.split(",") if isinstance(ids, str) else ids or [])
     samples = []
-    for path in sorted((root / "questions").glob("*.yaml")):
+    for path in sorted((root / folder).glob("*.yaml")):
         doc = yaml.safe_load(path.read_text())
         if dataset and doc["dataset"] != dataset:
             continue
@@ -147,11 +164,13 @@ def sim_qa(
     tier: str | None = None,
     ids: str | None = None,
     harness: str = "H1",
+    suite: str = "core",
 ) -> Task:
-    """``harness`` is a condition name: H0, H1, H2, H2-noskill or H2-nobudget."""
+    """``harness``: H0, H1, H2, H2-noskill or H2-nobudget. ``suite``: core or scale."""
+    strategies = replace(HarnessStrategies.condition(harness), julia_timeout_s=JULIA_TIMEOUT_S)
     return Task(
-        dataset=load_samples(dataset, tier, ids),
-        solver=jutul_agent_solver(harness_strategies=HarnessStrategies.condition(harness)),
+        dataset=load_samples(dataset, tier, ids, suite),
+        solver=jutul_agent_solver(harness_strategies=strategies),
         scorer=[
             bench_answer(),
             token_usage(),

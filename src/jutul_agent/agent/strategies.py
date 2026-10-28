@@ -28,6 +28,9 @@ class HarnessStrategies:
     describe_output: bool = False
     # Load the output-semantics skill (agent/condition_skills).
     output_skill: bool = False
+    # Interrupt a run_julia call after this many seconds (None: no limit). A
+    # measurement-protocol setting, the same for every condition in a run.
+    julia_timeout_s: float | None = None
 
     def __post_init__(self) -> None:
         for name in ("clear_tool_results", "minimal", "describe_output", "output_skill"):
@@ -36,10 +39,13 @@ class HarnessStrategies:
         budget = self.output_budget_chars
         if budget is not None and (type(budget) is not int or budget <= 0):
             raise ValueError("output_budget_chars must be a positive integer or None")
+        timeout = self.julia_timeout_s
+        if timeout is not None and (type(timeout) not in (int, float) or timeout <= 0):
+            raise ValueError("julia_timeout_s must be a positive number or None")
         if self.minimal and (budget is not None or self.describe_output or self.output_skill):
             raise ValueError("the minimal harness takes no other harness switches")
 
-    def to_dict(self) -> dict[str, bool | int | None]:
+    def to_dict(self) -> dict[str, bool | int | float | None]:
         return asdict(self)
 
     @classmethod
