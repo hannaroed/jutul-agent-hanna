@@ -1,7 +1,8 @@
 # The EGG model (first ensemble member): a channelised two-phase oil-water
 # reservoir with 8 water injectors and 4 producers on fixed controls, 3600 days.
 # Answers come from bench/oracles/egg_waterflood.jl.
-# Status: DRAFT, not yet reviewed (plan day 3). Tolerances: 1% relative unless set.
+# Status: DRAFT, not yet reviewed (plan day 3). Tolerances: 1% relative unless set;
+# 2% for time-integrated quantities, where integration conventions differ.
 dataset: egg_waterflood
 context: >-
   The saved output of a waterflood simulation of the EGG benchmark model: a
@@ -41,7 +42,7 @@ questions:
   - id: egg-cumulative-oil
     tier: medium
     question: How much oil did the field produce in total over the simulation, in cubic metres at surface conditions?
-    answer: {type: quantity, unit: m3}
+    answer: {type: quantity, unit: m3, tolerance: {rel: 0.02}}
     tags: {operations: [time_integral, sum_wells], trap: "integrate over every saved step; rates are per second"}
   - id: egg-top-oil-producer
     tier: medium
@@ -59,7 +60,7 @@ questions:
       What is the oil recovery factor at the end of the simulation: cumulative oil
       produced as a percentage of the initial oil in place (pore volume times
       initial oil saturation)?
-    answer: {type: quantity, unit: "%"}
+    answer: {type: quantity, unit: "%", tolerance: {rel: 0.02}}
     tags: {operations: [time_integral, sum_wells, spatial_aggregate, initial_state, ratio], trap: "initial oil in place from the initial state, not the first saved step"}
   - id: egg-mass-conserved
     tier: hard

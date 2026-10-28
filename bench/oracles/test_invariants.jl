@@ -48,6 +48,22 @@ end
     @test 0 < n < 12
 end
 
+@testset "SPE9 and Norne" begin
+    for name in ("spe9_blackoil", "norne_field")
+        d = load_dataset(name)
+        @test all(sum(d.states["Saturations"], dims = 1) .≈ 1)
+        @test all(all(d.wells[w]["orat"] .<= 0) for w in producers(d))
+        @test all(all(d.wells[w]["wrat"] .>= 0) for w in water_injectors(d))
+        # Total mass in place changes only by what the wells move (closed boundaries).
+        m = vec(sum(d.states["TotalMasses"], dims = (1, 2)))
+        net = cumsum(sum(d.wells[w]["mass_rate"] for w in keys(d.wells)) .* step_lengths(d))
+        moved = cumsum(sum(abs.(d.wells[w]["mass_rate"]) for w in keys(d.wells)) .* step_lengths(d))
+        err = maximum(abs((m[i] - m[1]) - (net[i] - net[1])) for i in eachindex(m)) / (moved[end] - moved[1])
+        @test err < 1e-3
+        @test 0 < field_rate(d, "orat")[end]
+    end
+end
+
 @testset "every oracle answers" begin
     for (dataset, oracles) in ORACLES
         d = dataset == "co2_ensemble" ? load_ensemble() : load_dataset(dataset)

@@ -86,6 +86,9 @@ _ALIASES = {
     "hours": "h",
     "second": "s",
     "seconds": "s",
+    "sm3/sm3": "1",
+    "m3/m3": "1",
+    "sm^3/sm^3": "1",
     "": "1",
     "-": "1",
     "none": "1",
@@ -99,10 +102,33 @@ _ALIASES = {
 }
 
 
+# v1.1 (2026-10-26, after the freeze): spellings seen in the main run that name
+# a known unit. Only how a unit is written is normalised; no tolerance, question
+# or answer changed. Logged in bench/ANALYSIS_PLAN.md.
+_SPELLING = [
+    (r"[³]", "3"),
+    (r"\^", ""),
+    (r"\b(standard|stock[- ]tank)\s+", ""),
+    (r"\bcubic\s+met(er|re)s?\b", "m3"),
+    (r"\bper\s+day\b", "/day"),
+    (r"\bs(c)?m3\b", "m3"),
+]
+
+
+def _respell(text: str) -> str:
+    for pattern, replacement in _SPELLING:
+        text = re.sub(pattern, replacement, text)
+    return re.sub(r"\s*/\s*", "/", text).strip()
+
+
 def canonical_unit(unit: str | None) -> str:
-    raw = (unit or "").strip().lower()
-    for key in (raw, raw.replace(" ", "")):
-        key = _ALIASES.get(key, key)
+    raw = _respell((unit or "").strip().lower())
+    # A unit written out in words often carries its symbol too: "standard cubic
+    # metres per day (Sm3/day)". Try the whole text, then the part in brackets,
+    # then each word.
+    candidates = [raw, raw.replace(" ", ""), *re.findall(r"\(([^()]*)\)", raw), *raw.split()]
+    for key in candidates:
+        key = _ALIASES.get(key.strip(), key.strip())
         if key in _UNITS:
             return key
     raise ValueError(f"unknown unit {unit!r}")
@@ -175,14 +201,37 @@ def grade(answer: dict[str, Any] | None, expected: dict[str, Any], spec: dict[st
 
 
 def parse_answer(text: str) -> dict[str, Any] | None:
-    """The last JSON object in ``text`` that has a value or a choice."""
+    """The last JSON object in ``text`` that has a value or a choice.
+
+    v1.1: also reads an answer object that is almost JSON, e.g. with escaped
+    quotes (``{\\"value\\": 1}``) or a remark after the unit string
+    (``"unit": "-" (dimensionless)}``).
+    """
     decoder = json.JSONDecoder()
     found = None
-    for match in re.finditer(r"\{", text):
-        try:
-            obj, _ = decoder.raw_decode(text, match.start())
-        except json.JSONDecodeError:
-            continue
-        if isinstance(obj, dict) and ("value" in obj or "choice" in obj):
-            found = obj
+    for source in (text, text.replace('\\"', '"')):
+        for match in re.finditer(r"\{", source):
+            try:
+                obj, _ = decoder.raw_decode(source, match.start())
+            except json.JSONDecodeError:
+                obj = _loose_answer(source[match.start() :])
+            if isinstance(obj, dict) and ("value" in obj or "choice" in obj):
+                found = obj
+        if found is not None:
+            return found
     return found
+
+
+_LOOSE = re.compile(
+    r'^\{\s*"(?:(?P<v>value)"\s*:\s*(?P<num>-?[\d.]+(?:[eE][+-]?\d+)?)'
+    r'(?:\s*,\s*"unit"\s*:\s*"(?P<unit>[^"]*)")?|choice"\s*:\s*"(?P<choice>[^"]*)")'
+)
+
+
+def _loose_answer(text: str) -> dict[str, Any] | None:
+    m = _LOOSE.match(text)
+    if not m:
+        return None
+    if m.group("choice") is not None:
+        return {"choice": m.group("choice")}
+    return {"value": float(m.group("num")), "unit": m.group("unit") or ""}

@@ -65,6 +65,9 @@ def test_unit_aliases() -> None:
     assert canonical_unit("tonnes") == "t"
     assert canonical_unit("m^3/day") == "m3/day"
     assert canonical_unit("Years") == "yr"
+    # Written out with its symbol in brackets (seen in the pilot).
+    assert canonical_unit("standard cubic metres per day (Sm3/day)") == "m3/day"
+    assert canonical_unit("tonnes CO2") == "t"
     assert convert(1.0, "t/day", "kg/day") == pytest.approx(1000.0)
     with pytest.raises(ValueError):
         canonical_unit("furlongs")
@@ -77,17 +80,21 @@ def test_parse_answer_takes_the_last_json_object() -> None:
     assert parse_answer('{"note": "x"} {"choice": "PROD2"}') == {"choice": "PROD2"}
 
 
-def _questions() -> list[dict]:
+def _questions(folder: str = "questions") -> list[dict]:
     out = []
-    for path in sorted((BENCH / "questions").glob("*.yaml")):
+    for path in sorted((BENCH / folder).glob("*.yaml")):
         doc = yaml.safe_load(path.read_text())
         out += [dict(q, dataset=doc["dataset"]) for q in doc["questions"]]
     return out
 
 
-def test_every_question_has_an_oracle_answer_in_a_known_unit() -> None:
-    answers = json.loads((BENCH / "answers.json").read_text())
-    questions = _questions()
+@pytest.mark.parametrize(
+    ("folder", "answer_file"),
+    [("questions", "answers.json"), ("questions_scale", "answers_scale.json")],
+)
+def test_every_question_has_an_oracle_answer_in_a_known_unit(folder, answer_file) -> None:
+    answers = json.loads((BENCH / answer_file).read_text())
+    questions = _questions(folder)
     ids = [q["id"] for q in questions]
     assert len(ids) == len(set(ids))
     assert set(ids) == set(answers), "questions and answers.json disagree"
@@ -101,3 +108,28 @@ def test_every_question_has_an_oracle_answer_in_a_known_unit() -> None:
             assert grade(answer, answer, q["answer"]).correct, q["id"]
         else:
             assert "choice" in answer, q["id"]
+
+
+def test_v1_1_reads_unit_spellings_seen_in_the_main_run() -> None:
+    for spelling in (
+        "sm^3/day",
+        "scm^3/day",
+        "Sm³/day",
+        "standard cubic metres per day",
+        "cubic metres per day",
+    ):
+        assert canonical_unit(spelling) == "m3/day", spelling
+    assert canonical_unit("standard cubic metres") == "m3"
+    assert canonical_unit("kg per day") == "kg/day"
+
+
+def test_v1_1_reads_almost_json_answers() -> None:
+    assert parse_answer('so {"value": 1.0, "unit": "-" (dimensionless)}') == {
+        "value": 1.0,
+        "unit": "-",
+    }
+    assert parse_answer('{\\"value\\": 496953.1, "unit\\": "m^3"}') == {
+        "value": 496953.1,
+        "unit": "m^3",
+    }
+    assert parse_answer('{"choice": "PROD2" (by far)}') == {"choice": "PROD2"}
