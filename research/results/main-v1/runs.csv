@@ -1039,21 +1039,14 @@ Qwen/Qwen3.8-27B-FP8-instant,H0,co2-leakage-onset,hard,True,"{""value"": 39, ""u
 Qwen/Qwen3.8-27B-FP8-instant,H0,co2-mass-in-upper-layer-end-of-injection,medium,False,,error: ContextWindowExceeded,248996,157600,996,80431,0,167
 Qwen/Qwen3.8-27B-FP8-instant,H0,co2-mobile-fraction-final,medium,True,"{""value"": 52.0, ""unit"": ""percent""}",within tolerance,3273484,2162400,4103,220136,18,801
 Qwen/Qwen3.8-27B-FP8-instant,H0,co2-peak-pressure-rise-during-injection,medium,False,,error: ContextWindowExceeded,22111,8800,275,10292,0,104
-Qwen/Qwen3.8-27B-FP8-instant,H0,egg-field-oil-rate-final,easy,False,,error: RetryError(<Future at 0x12ccb70d0 state=finished raised APIC,3034,0,336,1687,0,409
-Qwen/Qwen3.8-27B-FP8-instant,H0,egg-first-breakthrough-well,medium,False,,error: RetryError(<Future at 0x129cd04d0 state=finished raised APIC,0,0,0,0,0,62
 Qwen/Qwen3.8-27B-FP8-instant,H0,egg-max-injector-bhp,easy,True,"{""value"": 412.5225, ""unit"": ""bar""}",within tolerance,8716,800,843,2428,6,125
 Qwen/Qwen3.8-27B-FP8-instant,H0,egg-number-of-wells,easy,True,"{""value"": 12, ""unit"": ""wells""}",within tolerance,3072,0,228,1036,3,32
 Qwen/Qwen3.8-27B-FP8-instant,H0,egg-prod2-final-water-cut,easy,True,"{""value"": 97.35, ""unit"": ""percent""}",within tolerance,7196,0,443,1429,6,59
 Qwen/Qwen3.8-27B-FP8-instant,H0,egg-average-pressure-final,medium,True,"{""value"": 401.4, ""unit"": ""bar""}",within tolerance,120414,92800,949,20360,7,171
 Qwen/Qwen3.8-27B-FP8-instant,H0,egg-cumulative-oil,medium,False,,error: ContextWindowExceeded,5034,0,413,1671,0,68
 Qwen/Qwen3.8-27B-FP8-instant,H0,egg-first-breakthrough-time,medium,True,"{""value"": 195, ""unit"": ""days""}",within tolerance,10049,1600,928,2340,6,151
-Qwen/Qwen3.8-27B-FP8-instant,H0,egg-mass-conserved,hard,False,,error: RetryError(<Future at 0x11e38e750 state=finished raised APIC,1335,0,138,739,0,110
 Qwen/Qwen3.8-27B-FP8-instant,H0,egg-recovery-factor,hard,False,,error: ContextWindowExceeded,6991,0,749,2176,0,128
 Qwen/Qwen3.8-27B-FP8-instant,H0,egg-top-oil-producer,medium,True,"{""choice"": ""PROD2""}",match,32973,16800,1116,5732,9,180
-Qwen/Qwen3.8-27B-FP8-instant,H0,norne-field-oil-rate-final,easy,False,,error: RetryError(<Future at 0x11d6155d0 state=finished raised APIC,0,0,0,0,0,59
-Qwen/Qwen3.8-27B-FP8-instant,H0,norne-peak-field-oil-rate,medium,False,,error: RetryError(<Future at 0x11d6174d0 state=finished raised APIC,0,0,0,0,0,63
-Qwen/Qwen3.8-27B-FP8-instant,H0,norne-top-oil-producer,medium,False,,error: RetryError(<Future at 0x11d6071d0 state=finished raised APIC,0,0,0,0,0,63
-Qwen/Qwen3.8-27B-FP8-instant,H0,norne-water-injected,medium,False,,error: RetryError(<Future at 0x11d4d11d0 state=finished raised APIC,0,0,0,0,0,57
 Qwen/Qwen3.8-27B-FP8-instant,H0,norne-active-wells-final,hard,True,"{""value"": 16, ""unit"": ""wells""}",within tolerance,23913,9600,919,4068,9,136
 Qwen/Qwen3.8-27B-FP8-instant,H0,norne-field-water-cut-final,hard,True,"{""value"": 64.76, ""unit"": ""percent""}",within tolerance,19236,6400,1586,4530,8,314
 Qwen/Qwen3.8-27B-FP8-instant,H0,norne-pressure-change,hard,True,"{""value"": 26.0825, ""unit"": ""bar""}",within tolerance,15904,5600,1034,2883,8,16
@@ -1279,3 +1272,10 @@ moonshotai/Kimi-K2.6,H0,spe9-gor-doubling-time,hard,True,"{""value"": 170.0, ""u
 moonshotai/Kimi-K2.6,H0,spe9-injector-bhp-final,easy,False,,no JSON answer found,1148,672,538,774,1,11
 moonshotai/Kimi-K2.6,H0,spe9-pressure-decline,medium,True,"{""value"": 85.25, ""unit"": ""bar""}",within tolerance,23797,19808,5610,4161,11,54
 moonshotai/Kimi-K2.6,H0,spe9-producers-on-bhp-final,hard,True,"{""value"": 24, ""unit"": ""producers""}",within tolerance,23624,19456,1700,4325,9,122
+Qwen/Qwen3.8-27B-FP8-instant,H0,egg-field-oil-rate-final,easy,True,"{""value"": 15.9345, ""unit"": ""m^3/day""}",within tolerance,14249,2400,1152,3101,8,276
+Qwen/Qwen3.8-27B-FP8-instant,H0,egg-first-breakthrough-well,medium,True,"{""choice"": ""PROD2""}",match,75815,36000,704,37695,3,14
+Qwen/Qwen3.8-27B-FP8-instant,H0,egg-mass-conserved,hard,False,,error: ContextWindowExceeded,4711,0,770,1776,0,13
+Qwen/Qwen3.8-27B-FP8-instant,H0,norne-field-oil-rate-final,easy,True,"{""value"": 7750.331437193377, ""unit"": ""standard m^3/day""}",within tolerance,15512,4000,749,3819,8,13
+Qwen/Qwen3.8-27B-FP8-instant,H0,norne-peak-field-oil-rate,medium,True,"{""value"": 34544.11, ""unit"": ""m^3/day""}",within tolerance,8477,1600,708,2324,5,12
+Qwen/Qwen3.8-27B-FP8-instant,H0,norne-top-oil-producer,medium,True,"{""choice"": ""B-2H""}",match,351435,295200,1529,45763,10,25
+Qwen/Qwen3.8-27B-FP8-instant,H0,norne-water-injected,medium,False,,error: ContextWindowExceeded,245927,199200,2599,26207,0,111

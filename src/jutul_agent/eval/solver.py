@@ -16,6 +16,12 @@ Sample metadata understood by the solver:
   workspace first (slow on a cold depot; off by default).
 - ``needs_display``: start a managed virtual display so GLMakie plotting
   works headless.
+- ``turns``: follow-up prompts asked in the same session after the input, one
+  user turn each. Every turn's final reply is kept in the store
+  (:data:`STORE_TURN_REPLIES`). A turn that hits a transient provider error
+  (rate limit, timeout, dropped connection) waits and continues from its last
+  checkpoint (:data:`STORE_TURN_RETRIES` counts these); any other error ends
+  the session.
 """
 
 from __future__ import annotations
@@ -38,6 +44,37 @@ STORE_TRACE_DB = "jutul/trace_db"
 STORE_SESSION_ID = "jutul/session_id"
 STORE_OUTPUT_DIR = "jutul/output_dir"
 STORE_RUNCONFIG = "jutul/runconfig"
+STORE_TURN_REPLIES = "jutul/turn_replies"
+STORE_TURN_RETRIES = "jutul/turn_retries"
+
+# Waits (seconds) before continuing a turn after a transient provider error,
+# on top of Inspect's own per-request retries: about 40 minutes in all, enough
+# to ride out a VPN drop or a stretch of rate limiting.
+TRANSIENT_WAITS = (60, 120, 240, 480, 600, 900)
+_TRANSIENT_NAMES = (
+    "RateLimitError",
+    "AttemptTimeoutError",
+    "APIConnectionError",
+    "APITimeoutError",
+    "InternalServerError",
+)
+
+
+def is_transient_error(error: BaseException) -> bool:
+    """A provider error worth waiting out: rate limit, timeout, 5xx, lost connection."""
+    seen: set[int] = set()
+    current: BaseException | None = error
+    while current is not None and id(current) not in seen:
+        seen.add(id(current))
+        if type(current).__name__ in _TRANSIENT_NAMES:
+            return True
+        status = getattr(current, "status_code", None)
+        if isinstance(status, int) and (status == 429 or status >= 500):
+            return True
+        current = current.__cause__ or current.__context__
+    # tenacity's RetryError names the wrapped error only in its text.
+    return any(f"raised {name}" in str(error) for name in _TRANSIENT_NAMES)
+
 
 # One session at a time: the workspace root is process-global state
 # (``paths.set_workspace_root``), so concurrent samples would race on it.
@@ -168,7 +205,7 @@ def _golden_env(adapter: Any, simulator: str) -> Path:
 async def _run_jutul_session(
     *,
     simulator: str,
-    prompt: str,
+    prompts: list[str],
     fixtures: Mapping[str, str],
     needs_env: bool,
     needs_display: bool,
@@ -176,7 +213,7 @@ async def _run_jutul_session(
     store: Any,
     ground_truth: str | None = None,
     harness_strategies: Any | None = None,
-) -> str:
+) -> list[str]:
     from jutul_agent.paths import set_workspace_root
     from jutul_agent.simulators import registry
     from jutul_agent.trace.schema import EVAL_TARGET
@@ -252,16 +289,48 @@ async def _run_jutul_session(
         # ground truth, the sharpest signal an eval run offers.
         if ground_truth:
             host.session.trace.append(EVAL_TARGET, {"expected": ground_truth})
-        result = await host.runner.run_prompt(prompt)
+        replies: list[str] = []
+        retries: list[int] = []
+        for prompt in prompts:
+            retries.append(0)
+            try:
+                result = await host.runner.run_prompt(prompt)
+            except Exception as first_error:
+                error: Exception | None = first_error
+                # A transient provider error is waited out and the turn
+                # continued from its checkpoint, so the question is not asked
+                # twice; anything else (e.g. the prompt outgrew the window)
+                # ends a multi-turn session with the replies it already has.
+                for wait in TRANSIENT_WAITS if len(prompts) > 1 else ():
+                    if not is_transient_error(error):
+                        break
+                    retries[-1] += 1
+                    store.set(STORE_TURN_RETRIES, retries)
+                    await asyncio.sleep(wait)
+                    try:
+                        result = await host.runner.continue_turn()
+                        error = None
+                        break
+                    except Exception as again:
+                        error = again
+                if error is not None:
+                    if len(prompts) == 1:
+                        raise
+                    replies.append(f"[eval-error] {type(error).__name__}: {str(error)[:300]}")
+                    break
+            if result.interrupts:
+                replies.append("[eval-error] the turn paused for tool approval in auto mode")
+                break
+            replies.append(_final_text(result.messages))
+            store.set(STORE_TURN_REPLIES, replies)
     finally:
         # Shielded: when Inspect cancels the sample (time limit), an unshielded
         # await here is cancelled too and the Julia kernel is left running.
         with anyio.CancelScope(shield=True):
             await host.aclose()
 
-    if result.interrupts:
-        return "[eval-error] the turn paused for tool approval in auto mode"
-    return _final_text(result.messages)
+    store.set(STORE_TURN_REPLIES, replies)
+    return replies
 
 
 @solver
@@ -284,9 +353,9 @@ def jutul_agent_solver(
 
         agent_state = AgentState(messages=list(state.messages))
         async with _SESSION_LOCK, agent_bridge(agent_state):
-            final = await _run_jutul_session(
+            replies = await _run_jutul_session(
                 simulator=sim,
-                prompt=state.input_text,
+                prompts=[state.input_text, *state.metadata.get("turns", [])],
                 fixtures=fixtures,
                 needs_env=needs_env,
                 needs_display=needs_display,
@@ -299,6 +368,7 @@ def jutul_agent_solver(
         # The bridge tracked the real conversation; the completion graded by
         # scorers is the agent's own final message.
         state.messages = agent_state.messages
+        final = replies[-1] if replies else ""
         state.output = ModelOutput.from_content(model=get_model().name, content=final)
         return state
 

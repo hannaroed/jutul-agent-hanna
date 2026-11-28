@@ -29,12 +29,16 @@ def main() -> int:
     parser.add_argument(
         "--model", required=True, help="Exact NTNU model id, e.g. Qwen/Qwen3.8-27B-FP8"
     )
-    parser.add_argument("--harness", default="H1", help="H0, H1, H2, H2-noskill or H2-nobudget")
+    parser.add_argument(
+        "--harness", default="H1", help="H0, H1, H2, H2-noskill, H2-nobudget or H1-map"
+    )
     parser.add_argument("--dataset", help="Only this dataset's questions")
     parser.add_argument("--tier", choices=["easy", "medium", "hard"])
     parser.add_argument("--ids", help="Comma-separated question ids")
     parser.add_argument("--epochs", type=int, default=1, help="Repeats per question")
-    parser.add_argument("--suite", default="core", choices=["core", "scale"])
+    parser.add_argument("--suite", default="core", choices=["core", "scale", "session", "marathon", "construct"])
+    parser.add_argument("--order", type=int, help="Marathon: run only this dataset order")
+    parser.add_argument("--typos", action="store_true", help="Core questions with typing slips")
     parser.add_argument("--tag", action="append", default=[], help="Label the run (repeatable)")
     args = parser.parse_args()
     if not KEY_FILE.is_file():
@@ -47,7 +51,9 @@ def main() -> int:
     from jutul_agent.eval import ntnu_provider  # noqa: F401  (registers ntnu/...)
 
     task_args = {"harness": args.harness, "suite": args.suite}
-    for name in ("dataset", "tier", "ids"):
+    if args.typos:
+        task_args["typos"] = True
+    for name in ("dataset", "tier", "ids", "order"):
         if getattr(args, name):
             task_args[name] = getattr(args, name)
     logs = inspect_eval(

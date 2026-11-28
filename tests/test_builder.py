@@ -382,6 +382,7 @@ def test_budgeted_condition_adds_describe_output(tmp_path) -> None:
     assert "describe_output" in tools
     assert {"run_julia", "read_file", "write_todos"} <= tools
     assert "describe_output" not in _condition_tools(tmp_path / "h1", "H1")
+    assert "describe_output" in _condition_tools(tmp_path / "map", "H1-map")
 
 
 def test_conditions_are_named_and_validated() -> None:
@@ -393,6 +394,9 @@ def test_conditions_are_named_and_validated() -> None:
     assert h2.output_budget_chars == DEFAULT_BUDGET_CHARS and h2.output_skill
     assert not HarnessStrategies.condition("H2-noskill").output_skill
     assert HarnessStrategies.condition("H2-nobudget").output_budget_chars is None
+    data_map = HarnessStrategies.condition("H1-map")
+    assert data_map.describe_output and not data_map.output_skill
+    assert data_map.output_budget_chars is None
     with pytest.raises(ValueError):
         HarnessStrategies.condition("H9")
     with pytest.raises(ValueError):

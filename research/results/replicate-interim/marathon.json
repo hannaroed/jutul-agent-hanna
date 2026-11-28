@@ -1,0 +1,127 @@
+{
+  "Qwen3.8-27B-FP8 | H1": {
+    "marathons": 5,
+    "accuracy": 0.95,
+    "ci95": [
+      0.915,
+      0.9800000000000001
+    ],
+    "alone": 0.9375,
+    "vs_alone": {
+      "n": 40,
+      "mean_difference": 0.012500000000000006,
+      "p": 0.7567243275672433
+    },
+    "crashed": 0,
+    "peak_prompt_median": 61612,
+    "input_tokens_per_question": 157191.875,
+    "cached_share": 0.9473772101770527,
+    "compactions_per_marathon": 0.0,
+    "by_position": {
+      "1-8": 0.975,
+      "9-16": 0.9,
+      "17-24": 0.975,
+      "25-32": 0.9,
+      "33-40": 1.0
+    },
+    "degradation": {
+      "n": 200,
+      "position_only": [
+        0.0194
+      ],
+      "size_only": [
+        0.0052
+      ],
+      "joint": [
+        0.0174,
+        0.0029
+      ]
+    }
+  },
+  "Qwen3.8-27B-FP8 | H1-mask": {
+    "marathons": 5,
+    "accuracy": 0.8800000000000001,
+    "ci95": [
+      0.805,
+      0.9400000000000001
+    ],
+    "alone": 0.9375,
+    "vs_alone": {
+      "n": 40,
+      "mean_difference": -0.057499999999999996,
+      "p": 0.09369063093690631
+    },
+    "crashed": 0,
+    "peak_prompt_median": 52252,
+    "input_tokens_per_question": 160635.375,
+    "cached_share": 0.9229100377174081,
+    "compactions_per_marathon": 0.0,
+    "by_position": {
+      "1-8": 1.0,
+      "9-16": 0.875,
+      "17-24": 0.75,
+      "25-32": 0.925,
+      "33-40": 0.85
+    },
+    "degradation": {
+      "n": 200,
+      "position_only": [
+        -0.0159
+      ],
+      "size_only": [
+        -0.0111
+      ],
+      "joint": [
+        -0.0343,
+        0.0188
+      ]
+    }
+  },
+  "Qwen3.8-27B-FP8 | contrasts": {
+    "H1 -> H1-mask": {
+      "n": 40,
+      "mean_difference": -0.06999999999999999,
+      "p": 0.048095190480951906
+    }
+  },
+  "Qwen3.8-27B-FP8-instant | H1-mask": {
+    "marathons": 5,
+    "accuracy": 0.8300000000000001,
+    "ci95": [
+      0.75,
+      0.9
+    ],
+    "alone": 0.825,
+    "vs_alone": {
+      "n": 40,
+      "mean_difference": 0.005000000000000009,
+      "p": 0.9358064193580642
+    },
+    "crashed": 0,
+    "peak_prompt_median": 86260,
+    "input_tokens_per_question": 243304.165,
+    "cached_share": 0.9339585288233763,
+    "compactions_per_marathon": 0.0,
+    "by_position": {
+      "1-8": 0.95,
+      "9-16": 0.75,
+      "17-24": 0.75,
+      "25-32": 0.85,
+      "33-40": 0.85
+    },
+    "degradation": {
+      "n": 200,
+      "position_only": [
+        0.0286
+      ],
+      "size_only": [
+        0.0142
+      ],
+      "joint": [
+        0.0192,
+        0.0069
+      ]
+    }
+  },
+  "Qwen3.8-27B-FP8-instant | contrasts": {}
+}

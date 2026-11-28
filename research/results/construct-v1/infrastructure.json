@@ -1,0 +1,16 @@
+[
+  {
+    "log": "2026-11-16T06-38-18-00-00_sim-qa_RDf9aEQbu2C85RmQHbGZUB.eval",
+    "id": "construct-ensemble",
+    "epoch": 1,
+    "reason": "empty reply from the model endpoint after a few calls; cause could not be told apart from a server fault",
+    "tools": 3
+  },
+  {
+    "log": "2026-11-16T06-38-18-00-00_sim-qa_RDf9aEQbu2C85RmQHbGZUB.eval",
+    "id": "construct-uniform",
+    "epoch": 3,
+    "reason": "empty reply from the model endpoint after a few calls; cause could not be told apart from a server fault",
+    "tools": 4
+  }
+]

@@ -123,6 +123,14 @@ class TurnRunner:
                 )
         return await self._run(Command(resume=resume_payload), on_message=on_message)
 
+    async def continue_turn(self, *, on_message: MessageCallback | None = None) -> TurnRunResult:
+        """Continue a turn that raised mid-run, from its last checkpoint.
+
+        The failed step (e.g. a model call the provider rejected) runs again;
+        the user message and any steps that completed are kept, not repeated.
+        """
+        return await self._run(None, on_message=on_message)
+
     async def pending_interrupts(self) -> list[TurnInterrupt]:
         """Interrupts awaiting a decision in the persisted graph state, if any.
 
@@ -145,7 +153,7 @@ class TurnRunner:
 
     async def _run(
         self,
-        stream_input: dict[str, Any] | Command,
+        stream_input: dict[str, Any] | Command | None,
         *,
         on_message: MessageCallback | None,
     ) -> TurnRunResult:

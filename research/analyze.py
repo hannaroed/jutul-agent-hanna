@@ -50,6 +50,15 @@ def contaminated(tag: str) -> set[tuple[str, str]]:
     return {(r["log"], r["id"]) for r in json.loads(path.read_text())}
 
 
+def infrastructure(tag: str) -> set[tuple[str, str, int]]:
+    """(log file, sample id, epoch) of runs that failed on the server connection
+    before the agent did anything; they are excluded and rerun."""
+    path = OUT / tag / "infrastructure.json"
+    if not path.exists():
+        return set()
+    return {(r["log"], r["id"], r["epoch"]) for r in json.loads(path.read_text())}
+
+
 def load_grader(path: Path = GRADER):
     spec = importlib.util.spec_from_file_location(f"grader_{abs(hash(str(path)))}", path)
     module = importlib.util.module_from_spec(spec)
@@ -95,7 +104,7 @@ def rows(paths: list[Path], grader, exclude: set | None = None):
     for path in paths:
         log = read_eval_log(str(path))
         for s in log.samples or []:
-            if exclude and (path.name, s.id) in exclude:
+            if exclude and ((path.name, s.id) in exclude or (path.name, s.id, s.epoch) in exclude):
                 continue
             correct, why = grade(grader, s)
             answer = (s.scores or {}).get("bench_answer")
@@ -246,7 +255,7 @@ def plot(summary: dict, out: Path) -> None:
     # Validated categorical slots (dataviz reference palette): H1 blue, H2 orange, H0 aqua;
     # every series is also labelled directly.
     colors = {"H1": "#2a78d6", "H2": "#eb6834", "H0": "#1baf7a"}
-    names = {"H0": "H0 minimal", "H1": "H1 stock", "H2": "H2 budgeted"}
+    names = {"H0": "H0 minimal", "H1": "H1 default", "H2": "H2 budgeted"}
 
     # Figure 1, the overview: one row per model, accuracy on the left and token
     # cost on the right, three dots per row (one per harness).
@@ -268,7 +277,7 @@ def plot(summary: dict, out: Path) -> None:
                     linewidth=1.5,
                     label=names[h] if y == rows[0] else None,
                 )
-    left.set_yticks(rows, [_short(m).replace("-instant", ", reasoning off") for m in models])
+    left.set_yticks(rows, [_short(m).replace("-instant", ", no reasoning") for m in models])
     left.set_xlim(0.5, 1.02)
     left.set_xlabel("Accuracy (share of 40 questions correct)")
     right.set_xlim(0, 300)
@@ -302,7 +311,7 @@ def plot(summary: dict, out: Path) -> None:
             ys = [e[t] if e[t] is not None else float("nan") for t in TIERS]
             ax.bar(xs, ys, 0.25, color=colors[h], label=names[h])
         ax.set_xticks(range(len(TIERS)), TIERS)
-        ax.set_title(_short(model).replace("-instant", ", reasoning off"), fontsize=10)
+        ax.set_title(_short(model).replace("-instant", ", no reasoning"), fontsize=10)
         ax.set_ylim(0, 1.05)
         ax.grid(axis="x", visible=False)
     axes[0][0].set_ylabel("Accuracy")
@@ -404,7 +413,11 @@ def main() -> None:
     out = OUT / (args.out or args.tag)
     out.mkdir(parents=True, exist_ok=True)
     grader = load_grader(args.grader)
-    table = list(rows(tagged_logs(args.tag), grader, exclude=contaminated(args.tag)))
+    table = list(
+        rows(
+            tagged_logs(args.tag), grader, exclude=contaminated(args.tag) | infrastructure(args.tag)
+        )
+    )
     with open(out / "runs.csv", "w", newline="") as stream:
         writer = csv.DictWriter(stream, fieldnames=list(table[0]))
         writer.writeheader()

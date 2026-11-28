@@ -15,6 +15,7 @@ re-run.
 
 from __future__ import annotations
 
+from pathlib import Path
 from typing import Any
 
 # Clear old tool results once the context reaches this share of the model's
@@ -49,12 +50,86 @@ def keep_recent_tool_results(window: int | None) -> int:
     return 3 if (window and window < _SMALL_WINDOW) else 6
 
 
-def build_context_editing_middleware(model_id: str | None = None) -> Any:
+def _recoverable_clear_edit(store_dir: Path, **kwargs: Any) -> Any:
+    """A ``ClearToolUsesEdit`` that saves each cleared output to a file first.
+
+    Identical to the stock edit (same trigger, keep and exclusions) except for the
+    placeholder: it names the file that holds the full output, so the agent can
+    read it again instead of recomputing it. The middleware re-applies the edit to
+    a fresh copy of the history before every model call, so each output is
+    written once and the same placeholder is produced every time.
+    """
+    from langchain.agents.middleware import ClearToolUsesEdit
+    from langchain_core.messages import AIMessage, ToolMessage
+
+    class RecoverableClearToolUsesEdit(ClearToolUsesEdit):
+        def apply(self, messages: list[Any], *, count_tokens: Any) -> None:
+            if count_tokens(messages) <= self.trigger:
+                return
+            candidates = [(i, m) for i, m in enumerate(messages) if isinstance(m, ToolMessage)]
+            candidates = (
+                [] if self.keep >= len(candidates) else candidates[: len(candidates) - self.keep]
+            )
+            excluded = set(self.exclude_tools)
+            store_dir.mkdir(parents=True, exist_ok=True)
+            for idx, tool_message in candidates:
+                if tool_message.response_metadata.get("context_editing", {}).get("cleared"):
+                    continue
+                ai_message = next(
+                    (m for m in reversed(messages[:idx]) if isinstance(m, AIMessage)), None
+                )
+                call = next(
+                    (
+                        c
+                        for c in (ai_message.tool_calls if ai_message else [])
+                        if c.get("id") == tool_message.tool_call_id
+                    ),
+                    None,
+                )
+                if call is None or (tool_message.name or call["name"]) in excluded:
+                    continue
+                safe = "".join(
+                    ch if ch.isalnum() or ch in "-_" else "_"
+                    for ch in str(tool_message.tool_call_id)
+                )
+                path = store_dir / f"call_{safe}.txt"
+                if not path.exists():
+                    content = tool_message.content
+                    path.write_text(content if isinstance(content, str) else str(content))
+                messages[idx] = tool_message.model_copy(
+                    update={
+                        "artifact": None,
+                        "content": (
+                            f"[cleared; the full output is saved in {path}. Read that "
+                            "file (with read_file, or read(path, String) in Julia) if you "
+                            "need it again.]"
+                        ),
+                        "response_metadata": {
+                            **tool_message.response_metadata,
+                            "context_editing": {
+                                "cleared": True,
+                                "strategy": "clear_tool_uses_recoverable",
+                            },
+                        },
+                    }
+                )
+
+    return RecoverableClearToolUsesEdit(**kwargs)
+
+
+def build_context_editing_middleware(
+    model_id: str | None = None,
+    *,
+    trigger_tokens: int | None = None,
+    keep: int | None = None,
+    recoverable_dir: Path | None = None,
+) -> Any:
     """Middleware that clears older tool results when the context grows large.
 
     The trigger is sized to the model's window so it fires before summarization;
     the most recent results are kept so the active working set is untouched, with
-    fewer kept on a small window so that set can't fill it.
+    fewer kept on a small window so that set can't fill it. ``trigger_tokens`` and
+    ``keep`` override both (a benchmark condition that masks early).
     """
     from langchain.agents.middleware import ClearToolUsesEdit, ContextEditingMiddleware
 
@@ -63,12 +138,14 @@ def build_context_editing_middleware(model_id: str | None = None) -> Any:
         from jutul_agent.models import context_window
 
         window = context_window(model_id)
-    return ContextEditingMiddleware(
-        edits=[
-            ClearToolUsesEdit(
-                trigger=clear_tool_uses_trigger_tokens(window),
-                keep=keep_recent_tool_results(window),
-                exclude_tools=_NEVER_CLEAR,
-            )
-        ],
+    settings = {
+        "trigger": trigger_tokens or clear_tool_uses_trigger_tokens(window),
+        "keep": keep_recent_tool_results(window) if keep is None else keep,
+        "exclude_tools": _NEVER_CLEAR,
+    }
+    edit = (
+        _recoverable_clear_edit(recoverable_dir, **settings)
+        if recoverable_dir is not None
+        else ClearToolUsesEdit(**settings)
     )
+    return ContextEditingMiddleware(edits=[edit])

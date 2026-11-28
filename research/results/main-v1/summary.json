@@ -138,23 +138,23 @@
     "Qwen/Qwen3.8-27B-FP8-instant | H0": {
       "questions": 40,
       "runs": 80,
-      "accuracy": 0.5875,
+      "accuracy": 0.65,
       "ci95": [
-        0.475,
-        0.7
+        0.5375,
+        0.75
       ],
-      "median_input_tokens": 23523.5,
+      "median_input_tokens": 30550.5,
       "median_tool_calls": 7.0,
-      "errors": 24,
-      "easy": 0.6818181818181818,
+      "errors": 19,
+      "easy": 0.7727272727272727,
       "easy_ci95": [
-        0.5,
-        0.8636363636363636
+        0.6363636363636364,
+        0.9090909090909091
       ],
-      "medium": 0.5,
+      "medium": 0.59375,
       "medium_ci95": [
-        0.3125,
-        0.6875
+        0.40625,
+        0.78125
       ],
       "hard": 0.6153846153846154,
       "hard_ci95": [
@@ -407,8 +407,8 @@
     },
     "Qwen/Qwen3.8-27B-FP8-instant: H1 vs H0": {
       "n": 40,
-      "mean_difference": 0.2375,
-      "p": 0.0006999300069993001
+      "mean_difference": 0.175,
+      "p": 0.0065993400659934
     },
     "mistralai/Mistral-Medium-3.5-128B: H2 vs H1": {
       "n": 40,

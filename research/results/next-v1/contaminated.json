@@ -1,0 +1,15 @@
+[
+ {
+  "log": "2026-10-30T08-12-27-00-00_sim-qa_fMVEGV5uAjkY8PFGFsoWPd.eval",
+  "id": "norne-water-injected",
+  "model": "Qwen/Qwen3.8-27B-FP8-instant",
+  "harness": "H1-map",
+  "suite": "core",
+  "epoch": "epoch-1",
+  "tools": [
+   "execute",
+   "read_file",
+   "remember"
+  ]
+ }
+]

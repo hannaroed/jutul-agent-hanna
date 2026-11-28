@@ -1,0 +1,14 @@
+[
+ {
+  "log": "2026-11-16T04-30-33-00-00_sim-qa_FpkMfWuQGRePruTCMzKUeS.eval",
+  "id": "egg-recovery-factor",
+  "model": "Qwen/Qwen3.8-27B-FP8-instant",
+  "harness": "H1",
+  "suite": "core",
+  "epoch": "",
+  "tools": [
+   "grep",
+   "read_file"
+  ]
+ }
+]

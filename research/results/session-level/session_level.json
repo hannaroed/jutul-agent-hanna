@@ -1,0 +1,1510 @@
+{
+  "Qwen3.8-27B-FP8": {
+    "H1 vs masking, original run": {
+      "difference": -0.135,
+      "p": 0.125,
+      "orders": 5,
+      "sessions": [
+        5,
+        5
+      ],
+      "mean": [
+        0.915,
+        0.78
+      ],
+      "range": [
+        [
+          0.8,
+          1.0
+        ],
+        [
+          0.65,
+          0.875
+        ]
+      ],
+      "b_lower_in_orders": 4,
+      "b_higher_in_orders": 1
+    },
+    "H1 vs masking, rerun": {
+      "difference": -0.07,
+      "p": 0.1875,
+      "orders": 5,
+      "sessions": [
+        5,
+        5
+      ],
+      "mean": [
+        0.95,
+        0.88
+      ],
+      "range": [
+        [
+          0.85,
+          1.0
+        ],
+        [
+          0.75,
+          0.95
+        ]
+      ],
+      "b_lower_in_orders": 4,
+      "b_higher_in_orders": 1
+    },
+    "H1 vs masking, both runs": {
+      "difference": -0.1025,
+      "p": 0.0208,
+      "orders": 5,
+      "sessions": [
+        10,
+        10
+      ],
+      "mean": [
+        0.9325,
+        0.83
+      ],
+      "range": [
+        [
+          0.8,
+          1.0
+        ],
+        [
+          0.65,
+          0.95
+        ]
+      ],
+      "b_lower_in_orders": 4,
+      "b_higher_in_orders": 1
+    },
+    "masking, original vs rerun": {
+      "difference": 0.1,
+      "p": 0.0625,
+      "orders": 5,
+      "sessions": [
+        5,
+        5
+      ],
+      "mean": [
+        0.78,
+        0.88
+      ],
+      "range": [
+        [
+          0.65,
+          0.875
+        ],
+        [
+          0.75,
+          0.95
+        ]
+      ],
+      "b_lower_in_orders": 0,
+      "b_higher_in_orders": 5
+    },
+    "H1, original vs rerun": {
+      "difference": 0.035,
+      "p": 0.5625,
+      "orders": 5,
+      "sessions": [
+        5,
+        5
+      ],
+      "mean": [
+        0.915,
+        0.95
+      ],
+      "range": [
+        [
+          0.8,
+          1.0
+        ],
+        [
+          0.85,
+          1.0
+        ]
+      ],
+      "b_lower_in_orders": 1,
+      "b_higher_in_orders": 4
+    },
+    "masking vs data map": {
+      "difference": 0.115,
+      "p": 0.037,
+      "orders": 5,
+      "sessions": [
+        10,
+        5
+      ],
+      "mean": [
+        0.83,
+        0.945
+      ],
+      "range": [
+        [
+          0.65,
+          0.95
+        ],
+        [
+          0.925,
+          1.0
+        ]
+      ],
+      "b_lower_in_orders": 0,
+      "b_higher_in_orders": 5
+    },
+    "H1 vs data map": {
+      "difference": 0.0125,
+      "p": 0.7202,
+      "orders": 5,
+      "sessions": [
+        10,
+        5
+      ],
+      "mean": [
+        0.9325,
+        0.945
+      ],
+      "range": [
+        [
+          0.8,
+          1.0
+        ],
+        [
+          0.925,
+          1.0
+        ]
+      ],
+      "b_lower_in_orders": 2,
+      "b_higher_in_orders": 2
+    },
+    "data map vs data map + masking": {
+      "difference": -0.055,
+      "p": 0.4375,
+      "orders": 5,
+      "sessions": [
+        5,
+        5
+      ],
+      "mean": [
+        0.945,
+        0.89
+      ],
+      "range": [
+        [
+          0.925,
+          1.0
+        ],
+        [
+          0.775,
+          0.975
+        ]
+      ],
+      "b_lower_in_orders": 3,
+      "b_higher_in_orders": 2
+    },
+    "masking vs masking, keep 8": {
+      "difference": 0.065,
+      "p": 0.0905,
+      "orders": 5,
+      "sessions": [
+        10,
+        5
+      ],
+      "mean": [
+        0.83,
+        0.895
+      ],
+      "range": [
+        [
+          0.65,
+          0.95
+        ],
+        [
+          0.825,
+          0.95
+        ]
+      ],
+      "b_lower_in_orders": 0,
+      "b_higher_in_orders": 5
+    },
+    "masking vs masking, file reference": {
+      "difference": 0.055,
+      "p": 0.2346,
+      "orders": 5,
+      "sessions": [
+        10,
+        5
+      ],
+      "mean": [
+        0.83,
+        0.885
+      ],
+      "range": [
+        [
+          0.65,
+          0.95
+        ],
+        [
+          0.825,
+          0.95
+        ]
+      ],
+      "b_lower_in_orders": 1,
+      "b_higher_in_orders": 3
+    },
+    "H1 vs masking, keep 8": {
+      "difference": -0.0375,
+      "p": 0.3951,
+      "orders": 5,
+      "sessions": [
+        10,
+        5
+      ],
+      "mean": [
+        0.9325,
+        0.895
+      ],
+      "range": [
+        [
+          0.8,
+          1.0
+        ],
+        [
+          0.825,
+          0.95
+        ]
+      ],
+      "b_lower_in_orders": 4,
+      "b_higher_in_orders": 1
+    },
+    "H1 vs masking, file reference": {
+      "difference": -0.0475,
+      "p": 0.251,
+      "orders": 5,
+      "sessions": [
+        10,
+        5
+      ],
+      "mean": [
+        0.9325,
+        0.885
+      ],
+      "range": [
+        [
+          0.8,
+          1.0
+        ],
+        [
+          0.825,
+          0.95
+        ]
+      ],
+      "b_lower_in_orders": 4,
+      "b_higher_in_orders": 0
+    },
+    "H1 vs sub-agent": {
+      "difference": -0.0025,
+      "p": 1.0,
+      "orders": 5,
+      "sessions": [
+        10,
+        5
+      ],
+      "mean": [
+        0.9325,
+        0.93
+      ],
+      "range": [
+        [
+          0.8,
+          1.0
+        ],
+        [
+          0.875,
+          1.0
+        ]
+      ],
+      "b_lower_in_orders": 2,
+      "b_higher_in_orders": 2
+    },
+    "data map vs data map + sub-agent": {
+      "difference": 0.025,
+      "p": 0.5,
+      "orders": 5,
+      "sessions": [
+        5,
+        5
+      ],
+      "mean": [
+        0.945,
+        0.97
+      ],
+      "range": [
+        [
+          0.925,
+          1.0
+        ],
+        [
+          0.925,
+          1.0
+        ]
+      ],
+      "b_lower_in_orders": 0,
+      "b_higher_in_orders": 2
+    },
+    "H1 vs data map + sub-agent": {
+      "difference": 0.0375,
+      "p": 0.321,
+      "orders": 5,
+      "sessions": [
+        10,
+        5
+      ],
+      "mean": [
+        0.9325,
+        0.97
+      ],
+      "range": [
+        [
+          0.8,
+          1.0
+        ],
+        [
+          0.925,
+          1.0
+        ]
+      ],
+      "b_lower_in_orders": 1,
+      "b_higher_in_orders": 4
+    },
+    "masking vs sub-agent": {
+      "difference": 0.1,
+      "p": 0.0617,
+      "orders": 5,
+      "sessions": [
+        10,
+        5
+      ],
+      "mean": [
+        0.83,
+        0.93
+      ],
+      "range": [
+        [
+          0.65,
+          0.95
+        ],
+        [
+          0.875,
+          1.0
+        ]
+      ],
+      "b_lower_in_orders": 2,
+      "b_higher_in_orders": 3
+    },
+    "masking vs data map + sub-agent": {
+      "difference": 0.14,
+      "p": 0.0206,
+      "orders": 5,
+      "sessions": [
+        10,
+        5
+      ],
+      "mean": [
+        0.83,
+        0.97
+      ],
+      "range": [
+        [
+          0.65,
+          0.95
+        ],
+        [
+          0.925,
+          1.0
+        ]
+      ],
+      "b_lower_in_orders": 0,
+      "b_higher_in_orders": 5
+    },
+    "sub-agent vs data map + sub-agent": {
+      "difference": 0.04,
+      "p": 0.125,
+      "orders": 5,
+      "sessions": [
+        5,
+        5
+      ],
+      "mean": [
+        0.93,
+        0.97
+      ],
+      "range": [
+        [
+          0.875,
+          1.0
+        ],
+        [
+          0.925,
+          1.0
+        ]
+      ],
+      "b_lower_in_orders": 0,
+      "b_higher_in_orders": 4
+    },
+    "H1 vs H2": {
+      "difference": -0.0125,
+      "p": 0.7449,
+      "orders": 5,
+      "sessions": [
+        10,
+        5
+      ],
+      "mean": [
+        0.9325,
+        0.92
+      ],
+      "range": [
+        [
+          0.8,
+          1.0
+        ],
+        [
+          0.9,
+          0.95
+        ]
+      ],
+      "b_lower_in_orders": 3,
+      "b_higher_in_orders": 1
+    }
+  },
+  "Qwen3.8-27B-FP8-instant": {
+    "H1 vs masking, original run": {
+      "difference": -0.115,
+      "p": 0.0625,
+      "orders": 5,
+      "sessions": [
+        5,
+        5
+      ],
+      "mean": [
+        0.905,
+        0.79
+      ],
+      "range": [
+        [
+          0.8,
+          0.975
+        ],
+        [
+          0.725,
+          0.875
+        ]
+      ],
+      "b_lower_in_orders": 5,
+      "b_higher_in_orders": 0
+    },
+    "H1 vs masking, rerun": {
+      "difference": -0.045,
+      "p": 0.375,
+      "orders": 5,
+      "sessions": [
+        5,
+        5
+      ],
+      "mean": [
+        0.875,
+        0.83
+      ],
+      "range": [
+        [
+          0.7,
+          0.975
+        ],
+        [
+          0.675,
+          0.9
+        ]
+      ],
+      "b_lower_in_orders": 3,
+      "b_higher_in_orders": 1
+    },
+    "H1 vs masking, both runs": {
+      "difference": -0.08,
+      "p": 0.027,
+      "orders": 5,
+      "sessions": [
+        10,
+        10
+      ],
+      "mean": [
+        0.89,
+        0.81
+      ],
+      "range": [
+        [
+          0.7,
+          0.975
+        ],
+        [
+          0.675,
+          0.9
+        ]
+      ],
+      "b_lower_in_orders": 5,
+      "b_higher_in_orders": 0
+    },
+    "masking, original vs rerun": {
+      "difference": 0.04,
+      "p": 0.5,
+      "orders": 5,
+      "sessions": [
+        5,
+        5
+      ],
+      "mean": [
+        0.79,
+        0.83
+      ],
+      "range": [
+        [
+          0.725,
+          0.875
+        ],
+        [
+          0.675,
+          0.9
+        ]
+      ],
+      "b_lower_in_orders": 1,
+      "b_higher_in_orders": 3
+    },
+    "H1, original vs rerun": {
+      "difference": -0.03,
+      "p": 0.6875,
+      "orders": 5,
+      "sessions": [
+        5,
+        5
+      ],
+      "mean": [
+        0.905,
+        0.875
+      ],
+      "range": [
+        [
+          0.8,
+          0.975
+        ],
+        [
+          0.7,
+          0.975
+        ]
+      ],
+      "b_lower_in_orders": 3,
+      "b_higher_in_orders": 2
+    },
+    "masking vs data map": {
+      "difference": 0.13,
+      "p": 0.0041,
+      "orders": 5,
+      "sessions": [
+        10,
+        5
+      ],
+      "mean": [
+        0.81,
+        0.94
+      ],
+      "range": [
+        [
+          0.675,
+          0.9
+        ],
+        [
+          0.9,
+          0.975
+        ]
+      ],
+      "b_lower_in_orders": 0,
+      "b_higher_in_orders": 5
+    },
+    "H1 vs data map": {
+      "difference": 0.05,
+      "p": 0.2675,
+      "orders": 5,
+      "sessions": [
+        10,
+        5
+      ],
+      "mean": [
+        0.89,
+        0.94
+      ],
+      "range": [
+        [
+          0.7,
+          0.975
+        ],
+        [
+          0.9,
+          0.975
+        ]
+      ],
+      "b_lower_in_orders": 0,
+      "b_higher_in_orders": 4
+    },
+    "data map vs data map + masking": {
+      "difference": -0.145,
+      "p": 0.0625,
+      "orders": 5,
+      "sessions": [
+        5,
+        5
+      ],
+      "mean": [
+        0.94,
+        0.795
+      ],
+      "range": [
+        [
+          0.9,
+          0.975
+        ],
+        [
+          0.7,
+          0.875
+        ]
+      ],
+      "b_lower_in_orders": 5,
+      "b_higher_in_orders": 0
+    },
+    "masking vs masking, keep 8": {
+      "difference": -0.035,
+      "p": 0.535,
+      "orders": 5,
+      "sessions": [
+        10,
+        5
+      ],
+      "mean": [
+        0.81,
+        0.775
+      ],
+      "range": [
+        [
+          0.675,
+          0.9
+        ],
+        [
+          0.65,
+          0.9
+        ]
+      ],
+      "b_lower_in_orders": 3,
+      "b_higher_in_orders": 2
+    },
+    "masking vs masking, file reference": {
+      "difference": -0.03,
+      "p": 0.6461,
+      "orders": 5,
+      "sessions": [
+        10,
+        5
+      ],
+      "mean": [
+        0.81,
+        0.78
+      ],
+      "range": [
+        [
+          0.675,
+          0.9
+        ],
+        [
+          0.6,
+          0.925
+        ]
+      ],
+      "b_lower_in_orders": 2,
+      "b_higher_in_orders": 3
+    },
+    "H1 vs masking, keep 8": {
+      "difference": -0.115,
+      "p": 0.0535,
+      "orders": 5,
+      "sessions": [
+        10,
+        5
+      ],
+      "mean": [
+        0.89,
+        0.775
+      ],
+      "range": [
+        [
+          0.7,
+          0.975
+        ],
+        [
+          0.65,
+          0.9
+        ]
+      ],
+      "b_lower_in_orders": 4,
+      "b_higher_in_orders": 0
+    },
+    "H1 vs masking, file reference": {
+      "difference": -0.11,
+      "p": 0.0905,
+      "orders": 5,
+      "sessions": [
+        10,
+        5
+      ],
+      "mean": [
+        0.89,
+        0.78
+      ],
+      "range": [
+        [
+          0.7,
+          0.975
+        ],
+        [
+          0.6,
+          0.925
+        ]
+      ],
+      "b_lower_in_orders": 4,
+      "b_higher_in_orders": 0
+    },
+    "H1 vs sub-agent": {
+      "difference": 0.03,
+      "p": 0.5844,
+      "orders": 5,
+      "sessions": [
+        10,
+        5
+      ],
+      "mean": [
+        0.89,
+        0.92
+      ],
+      "range": [
+        [
+          0.7,
+          0.975
+        ],
+        [
+          0.875,
+          0.975
+        ]
+      ],
+      "b_lower_in_orders": 2,
+      "b_higher_in_orders": 3
+    },
+    "data map vs data map + sub-agent": {
+      "difference": 0.03,
+      "p": 0.125,
+      "orders": 5,
+      "sessions": [
+        5,
+        5
+      ],
+      "mean": [
+        0.94,
+        0.97
+      ],
+      "range": [
+        [
+          0.9,
+          0.975
+        ],
+        [
+          0.925,
+          1.0
+        ]
+      ],
+      "b_lower_in_orders": 0,
+      "b_higher_in_orders": 4
+    },
+    "H1 vs data map + sub-agent": {
+      "difference": 0.08,
+      "p": 0.0947,
+      "orders": 5,
+      "sessions": [
+        10,
+        5
+      ],
+      "mean": [
+        0.89,
+        0.97
+      ],
+      "range": [
+        [
+          0.7,
+          0.975
+        ],
+        [
+          0.925,
+          1.0
+        ]
+      ],
+      "b_lower_in_orders": 0,
+      "b_higher_in_orders": 4
+    },
+    "masking vs sub-agent": {
+      "difference": 0.11,
+      "p": 0.0247,
+      "orders": 5,
+      "sessions": [
+        10,
+        5
+      ],
+      "mean": [
+        0.81,
+        0.92
+      ],
+      "range": [
+        [
+          0.675,
+          0.9
+        ],
+        [
+          0.875,
+          0.975
+        ]
+      ],
+      "b_lower_in_orders": 0,
+      "b_higher_in_orders": 5
+    },
+    "masking vs data map + sub-agent": {
+      "difference": 0.16,
+      "p": 0.0041,
+      "orders": 5,
+      "sessions": [
+        10,
+        5
+      ],
+      "mean": [
+        0.81,
+        0.97
+      ],
+      "range": [
+        [
+          0.675,
+          0.9
+        ],
+        [
+          0.925,
+          1.0
+        ]
+      ],
+      "b_lower_in_orders": 0,
+      "b_higher_in_orders": 5
+    },
+    "sub-agent vs data map + sub-agent": {
+      "difference": 0.05,
+      "p": 0.0625,
+      "orders": 5,
+      "sessions": [
+        5,
+        5
+      ],
+      "mean": [
+        0.92,
+        0.97
+      ],
+      "range": [
+        [
+          0.875,
+          0.975
+        ],
+        [
+          0.925,
+          1.0
+        ]
+      ],
+      "b_lower_in_orders": 0,
+      "b_higher_in_orders": 5
+    },
+    "H1 vs H2": {
+      "difference": 0.03,
+      "p": 0.5761,
+      "orders": 5,
+      "sessions": [
+        10,
+        5
+      ],
+      "mean": [
+        0.89,
+        0.92
+      ],
+      "range": [
+        [
+          0.7,
+          0.975
+        ],
+        [
+          0.85,
+          1.0
+        ]
+      ],
+      "b_lower_in_orders": 2,
+      "b_higher_in_orders": 2
+    }
+  },
+  "Kimi-K2.6": {
+    "H1 vs masking, original run": {
+      "difference": -0.0167,
+      "p": 0.75,
+      "orders": 3,
+      "sessions": [
+        3,
+        3
+      ],
+      "mean": [
+        0.9167,
+        0.9
+      ],
+      "range": [
+        [
+          0.875,
+          0.975
+        ],
+        [
+          0.875,
+          0.95
+        ]
+      ],
+      "b_lower_in_orders": 2,
+      "b_higher_in_orders": 1
+    },
+    "H1 vs masking, both runs": {
+      "difference": -0.0167,
+      "p": 0.75,
+      "orders": 3,
+      "sessions": [
+        3,
+        3
+      ],
+      "mean": [
+        0.9167,
+        0.9
+      ],
+      "range": [
+        [
+          0.875,
+          0.975
+        ],
+        [
+          0.875,
+          0.95
+        ]
+      ],
+      "b_lower_in_orders": 2,
+      "b_higher_in_orders": 1
+    },
+    "masking vs data map": {
+      "difference": 0.0583,
+      "p": 0.5,
+      "orders": 3,
+      "sessions": [
+        3,
+        3
+      ],
+      "mean": [
+        0.9,
+        0.9583
+      ],
+      "range": [
+        [
+          0.875,
+          0.95
+        ],
+        [
+          0.95,
+          0.975
+        ]
+      ],
+      "b_lower_in_orders": 0,
+      "b_higher_in_orders": 2
+    },
+    "H1 vs data map": {
+      "difference": 0.0417,
+      "p": 0.5,
+      "orders": 3,
+      "sessions": [
+        3,
+        3
+      ],
+      "mean": [
+        0.9167,
+        0.9583
+      ],
+      "range": [
+        [
+          0.875,
+          0.975
+        ],
+        [
+          0.95,
+          0.975
+        ]
+      ],
+      "b_lower_in_orders": 0,
+      "b_higher_in_orders": 2
+    },
+    "H1 vs sub-agent": {
+      "difference": 0.04,
+      "p": 0.25,
+      "orders": 5,
+      "sessions": [
+        5,
+        5
+      ],
+      "mean": [
+        0.905,
+        0.945
+      ],
+      "range": [
+        [
+          0.85,
+          0.975
+        ],
+        [
+          0.875,
+          1.0
+        ]
+      ],
+      "b_lower_in_orders": 1,
+      "b_higher_in_orders": 4
+    },
+    "data map vs data map + sub-agent": {
+      "difference": -0.2,
+      "p": 0.5,
+      "orders": 3,
+      "sessions": [
+        3,
+        3
+      ],
+      "mean": [
+        0.9583,
+        0.7583
+      ],
+      "range": [
+        [
+          0.95,
+          0.975
+        ],
+        [
+          0.55,
+          0.95
+        ]
+      ],
+      "b_lower_in_orders": 2,
+      "b_higher_in_orders": 0
+    },
+    "H1 vs data map + sub-agent": {
+      "difference": -0.1583,
+      "p": 0.5,
+      "orders": 3,
+      "sessions": [
+        3,
+        3
+      ],
+      "mean": [
+        0.9167,
+        0.7583
+      ],
+      "range": [
+        [
+          0.875,
+          0.975
+        ],
+        [
+          0.55,
+          0.95
+        ]
+      ],
+      "b_lower_in_orders": 2,
+      "b_higher_in_orders": 1
+    },
+    "masking vs sub-agent": {
+      "difference": 0.075,
+      "p": 0.25,
+      "orders": 3,
+      "sessions": [
+        3,
+        3
+      ],
+      "mean": [
+        0.9,
+        0.975
+      ],
+      "range": [
+        [
+          0.875,
+          0.95
+        ],
+        [
+          0.95,
+          1.0
+        ]
+      ],
+      "b_lower_in_orders": 0,
+      "b_higher_in_orders": 3
+    },
+    "masking vs data map + sub-agent": {
+      "difference": -0.1417,
+      "p": 0.5,
+      "orders": 3,
+      "sessions": [
+        3,
+        3
+      ],
+      "mean": [
+        0.9,
+        0.7583
+      ],
+      "range": [
+        [
+          0.875,
+          0.95
+        ],
+        [
+          0.55,
+          0.95
+        ]
+      ],
+      "b_lower_in_orders": 2,
+      "b_higher_in_orders": 0
+    },
+    "sub-agent vs data map + sub-agent": {
+      "difference": -0.2167,
+      "p": 0.25,
+      "orders": 3,
+      "sessions": [
+        3,
+        3
+      ],
+      "mean": [
+        0.975,
+        0.7583
+      ],
+      "range": [
+        [
+          0.95,
+          1.0
+        ],
+        [
+          0.55,
+          0.95
+        ]
+      ],
+      "b_lower_in_orders": 3,
+      "b_higher_in_orders": 0
+    },
+    "H1 vs H2": {
+      "difference": 0.0417,
+      "p": 0.5,
+      "orders": 3,
+      "sessions": [
+        3,
+        3
+      ],
+      "mean": [
+        0.9167,
+        0.9583
+      ],
+      "range": [
+        [
+          0.875,
+          0.975
+        ],
+        [
+          0.95,
+          0.975
+        ]
+      ],
+      "b_lower_in_orders": 0,
+      "b_higher_in_orders": 2
+    }
+  },
+  "Mistral-Medium-3.5-128B": {
+    "H1 vs masking, original run": {
+      "difference": -0.1,
+      "p": 0.5,
+      "orders": 3,
+      "sessions": [
+        3,
+        3
+      ],
+      "mean": [
+        0.8167,
+        0.7167
+      ],
+      "range": [
+        [
+          0.775,
+          0.85
+        ],
+        [
+          0.55,
+          0.875
+        ]
+      ],
+      "b_lower_in_orders": 2,
+      "b_higher_in_orders": 1
+    },
+    "H1 vs masking, both runs": {
+      "difference": -0.1,
+      "p": 0.5,
+      "orders": 3,
+      "sessions": [
+        3,
+        3
+      ],
+      "mean": [
+        0.8167,
+        0.7167
+      ],
+      "range": [
+        [
+          0.775,
+          0.85
+        ],
+        [
+          0.55,
+          0.875
+        ]
+      ],
+      "b_lower_in_orders": 2,
+      "b_higher_in_orders": 1
+    },
+    "masking vs data map": {
+      "difference": 0.0583,
+      "p": 1.0,
+      "orders": 3,
+      "sessions": [
+        3,
+        3
+      ],
+      "mean": [
+        0.7167,
+        0.775
+      ],
+      "range": [
+        [
+          0.55,
+          0.875
+        ],
+        [
+          0.675,
+          0.825
+        ]
+      ],
+      "b_lower_in_orders": 2,
+      "b_higher_in_orders": 1
+    },
+    "H1 vs data map": {
+      "difference": -0.0417,
+      "p": 1.0,
+      "orders": 3,
+      "sessions": [
+        3,
+        3
+      ],
+      "mean": [
+        0.8167,
+        0.775
+      ],
+      "range": [
+        [
+          0.775,
+          0.85
+        ],
+        [
+          0.675,
+          0.825
+        ]
+      ],
+      "b_lower_in_orders": 1,
+      "b_higher_in_orders": 1
+    },
+    "H1 vs sub-agent": {
+      "difference": 0.04,
+      "p": 0.4375,
+      "orders": 5,
+      "sessions": [
+        5,
+        5
+      ],
+      "mean": [
+        0.85,
+        0.89
+      ],
+      "range": [
+        [
+          0.775,
+          0.925
+        ],
+        [
+          0.85,
+          0.975
+        ]
+      ],
+      "b_lower_in_orders": 2,
+      "b_higher_in_orders": 3
+    },
+    "data map vs data map + sub-agent": {
+      "difference": 0.1417,
+      "p": 0.25,
+      "orders": 3,
+      "sessions": [
+        3,
+        3
+      ],
+      "mean": [
+        0.775,
+        0.9167
+      ],
+      "range": [
+        [
+          0.675,
+          0.825
+        ],
+        [
+          0.875,
+          0.95
+        ]
+      ],
+      "b_lower_in_orders": 0,
+      "b_higher_in_orders": 3
+    },
+    "H1 vs data map + sub-agent": {
+      "difference": 0.1,
+      "p": 0.25,
+      "orders": 3,
+      "sessions": [
+        3,
+        3
+      ],
+      "mean": [
+        0.8167,
+        0.9167
+      ],
+      "range": [
+        [
+          0.775,
+          0.85
+        ],
+        [
+          0.875,
+          0.95
+        ]
+      ],
+      "b_lower_in_orders": 0,
+      "b_higher_in_orders": 3
+    },
+    "masking vs sub-agent": {
+      "difference": 0.1833,
+      "p": 0.25,
+      "orders": 3,
+      "sessions": [
+        3,
+        3
+      ],
+      "mean": [
+        0.7167,
+        0.9
+      ],
+      "range": [
+        [
+          0.55,
+          0.875
+        ],
+        [
+          0.85,
+          0.975
+        ]
+      ],
+      "b_lower_in_orders": 0,
+      "b_higher_in_orders": 3
+    },
+    "masking vs data map + sub-agent": {
+      "difference": 0.2,
+      "p": 0.25,
+      "orders": 3,
+      "sessions": [
+        3,
+        3
+      ],
+      "mean": [
+        0.7167,
+        0.9167
+      ],
+      "range": [
+        [
+          0.55,
+          0.875
+        ],
+        [
+          0.875,
+          0.95
+        ]
+      ],
+      "b_lower_in_orders": 0,
+      "b_higher_in_orders": 3
+    },
+    "sub-agent vs data map + sub-agent": {
+      "difference": 0.0167,
+      "p": 1.0,
+      "orders": 3,
+      "sessions": [
+        3,
+        3
+      ],
+      "mean": [
+        0.9,
+        0.9167
+      ],
+      "range": [
+        [
+          0.85,
+          0.975
+        ],
+        [
+          0.875,
+          0.95
+        ]
+      ],
+      "b_lower_in_orders": 1,
+      "b_higher_in_orders": 1
+    },
+    "H1 vs H2": {
+      "difference": -0.025,
+      "p": 0.75,
+      "orders": 3,
+      "sessions": [
+        3,
+        3
+      ],
+      "mean": [
+        0.8167,
+        0.7917
+      ],
+      "range": [
+        [
+          0.775,
+          0.85
+        ],
+        [
+          0.6,
+          0.975
+        ]
+      ],
+      "b_lower_in_orders": 2,
+      "b_higher_in_orders": 1
+    }
+  }
+}

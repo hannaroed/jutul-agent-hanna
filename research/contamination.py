@@ -21,7 +21,7 @@ from analyze import OUT, tagged_logs
 from inspect_ai.log import read_eval_log
 
 LEAK = re.compile(
-    r"bench/(oracles|questions|questions_scale)\b"
+    r"bench/(oracles|questions|questions_scale|construct)\b"
     r"|answers(_scale)?\.json|bench/grader\.py|ANALYSIS_PLAN\.md|REVIEW_REQUEST\.md"
     r"|jutul-agent-hanna/bench/?[\"' ]|jutul-agent-hanna/bench/?$"
     r"|cd\(\"/Users/hanna/Documents/GitHub/jutul-agent-hanna\"\)"

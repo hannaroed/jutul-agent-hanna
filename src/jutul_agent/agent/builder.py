@@ -15,7 +15,7 @@ This module wires everything ``create_deep_agent`` needs in one place:
 from __future__ import annotations
 
 from collections.abc import Callable, Sequence
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from pathlib import Path
 from typing import Any
 
@@ -308,6 +308,21 @@ def _set_profile_window(model: Any, model_id: str) -> None:
         pass
 
 
+def _set_summary_trigger(model: Any, trigger_tokens: int) -> None:
+    """Make the stock summarizer fire at ``trigger_tokens`` (a benchmark condition).
+
+    deepagents sizes its trigger as 0.85 of ``profile['max_input_tokens']``, so
+    the profile window is set to ``trigger_tokens / 0.85``. Needs a model
+    instance: a plain model string has no profile to set.
+    """
+    if isinstance(model, str):
+        raise ValueError("summary_trigger_tokens needs a model instance, not a model string")
+    current = getattr(model, "profile", None)
+    profile = dict(current) if isinstance(current, dict) else {}
+    profile["max_input_tokens"] = round(trigger_tokens / 0.85)
+    model.profile = profile
+
+
 def _primary_source_path(
     adapter: SimulatorAdapter,
     package_sources: Sequence[PackageSource] | None,
@@ -433,6 +448,89 @@ def _build_minimal_agent(
     )
 
 
+ORCHESTRATOR_SYSTEM_PROMPT = (
+    "You coordinate an analysis of saved simulation output, but you cannot run "
+    "any code yourself. For every question from the user, call the `task` tool "
+    "with subagent_type `analyst`. The analyst is a separate agent that starts "
+    "with an empty context each time, has the full set of Julia and file tools, "
+    "and shares one persistent Julia session with every earlier analyst: data "
+    "and variables loaded for earlier questions are still there, but it does not "
+    "remember the conversation. In the task description, give the user's "
+    "question word for word, including the required answer format, and add any "
+    "earlier results or definitions from this conversation that the question "
+    "depends on (for example a scenario or well identified in an earlier "
+    "answer). Call the analyst once per question, and again only if it returned "
+    "no answer. Then answer the user with the analyst's result, keeping its "
+    "final JSON answer line exactly as given. Do not compute or change any "
+    "numbers yourself."
+)
+
+ANALYST_DESCRIPTION = (
+    "A full analysis agent with run_julia, file tools and skills, working in the "
+    "shared persistent Julia session. Give it one question per call."
+)
+
+ANALYST_TASK_DESCRIPTION = (
+    "Hand one question to the analyst, a fresh agent with an empty context, the "
+    "full Julia toolset and the shared persistent Julia session. It returns its "
+    "final reply, which ends with the JSON answer line."
+)
+
+
+def _build_orchestrator(
+    session: Session,
+    *,
+    model: Any | None,
+    checkpointer: Any | None,
+    approval_mode: ApprovalMode | str | None,
+    package_sources: Sequence[PackageSource] | None,
+    added_dirs: Sequence[str | Path] | None,
+    surface: str | None,
+    extensions: Sequence[Capability],
+    strategies: HarnessStrategies,
+) -> tuple[Any, CompositeBackend]:
+    """The per-question sub-agent condition (``H1-sub``, ``H1-map-sub``).
+
+    The analyst is the agent the other switches describe, built without a
+    checkpointer so every ``task`` call starts from an empty context. It shares
+    ``session``, and with it the one persistent Julia session and trace. The
+    orchestrator has only the ``task`` tool, so all Julia work happens in fresh
+    contexts and only the analyst's final reply enters the orchestrator's.
+    """
+    from deepagents.middleware.subagents import SubAgentMiddleware
+    from langchain.agents import create_agent
+
+    analyst, backend = build_agent(
+        session,
+        model=model,
+        checkpointer=None,
+        approval_mode=approval_mode,
+        package_sources=package_sources,
+        added_dirs=added_dirs,
+        surface=surface,
+        extensions=extensions,
+        harness_strategies=replace(strategies, subagent_per_question=False),
+    )
+    orchestrator = create_agent(
+        model=_resolve_model_for_agent(resolve_model(model)),
+        tools=[],
+        system_prompt=ORCHESTRATOR_SYSTEM_PROMPT,
+        middleware=[
+            SubAgentMiddleware(
+                backend=backend,
+                subagents=[
+                    {"name": "analyst", "description": ANALYST_DESCRIPTION, "runnable": analyst}
+                ],
+                task_description=ANALYST_TASK_DESCRIPTION,
+            ),
+            InvalidToolCallRecoveryMiddleware(),
+            TraceRecorder(session.trace),
+        ],
+        checkpointer=checkpointer,
+    )
+    return orchestrator.with_config({"recursion_limit": 9_999}), backend
+
+
 def build_agent(
     session: Session,
     *,
@@ -462,6 +560,18 @@ def build_agent(
     if surface is None:
         surface = session.surface
     strategies = harness_strategies or HarnessStrategies()
+    if strategies.subagent_per_question:
+        return _build_orchestrator(
+            session,
+            model=model,
+            checkpointer=checkpointer,
+            approval_mode=approval_mode,
+            package_sources=package_sources,
+            added_dirs=added_dirs,
+            surface=surface,
+            extensions=extensions,
+            strategies=strategies,
+        )
 
     register_provider_profiles()
     # The file tools run on real paths; on Windows, let deepagents' path validation
@@ -510,6 +620,8 @@ def build_agent(
         tools.append(make_describe_output_tool(session))
     if strategies.output_skill:
         skills.append((str(CONDITION_SKILLS_DIR), "Benchmark condition"))
+    if strategies.summary_trigger_tokens:
+        _set_summary_trigger(resolved_model, strategies.summary_trigger_tokens)
     agent = create_deep_agent(
         model=resolved_model,
         backend=backend,
@@ -543,6 +655,11 @@ def build_agent(
                 build_memory_middleware(backend, memory_dir),
                 build_context_editing_middleware(
                     model_id=model_spec if isinstance(model_spec, str) else None,
+                    trigger_tokens=strategies.mask_trigger_tokens,
+                    keep=strategies.mask_keep if strategies.mask_trigger_tokens else None,
+                    recoverable_dir=session.output_dir / "cleared_outputs"
+                    if strategies.mask_recoverable
+                    else None,
                 )
                 if strategies.clear_tool_results
                 else None,

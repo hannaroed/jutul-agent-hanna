@@ -1,0 +1,1204 @@
+[
+  {
+    "model": "Qwen/Qwen3.8-27B-FP8",
+    "harness": "H1",
+    "id": "construct-ensemble",
+    "tier": "hard",
+    "solved": false,
+    "share": 0.0,
+    "failed": [
+      "no result"
+    ],
+    "error": false,
+    "tools": 63,
+    "minutes": 8.5
+  },
+  {
+    "model": "Qwen/Qwen3.8-27B-FP8",
+    "harness": "H1",
+    "id": "construct-gaussian",
+    "tier": "medium",
+    "solved": false,
+    "share": 0.0,
+    "failed": [
+      "no result"
+    ],
+    "error": false,
+    "tools": 63,
+    "minutes": 7.9
+  },
+  {
+    "model": "Qwen/Qwen3.8-27B-FP8",
+    "harness": "H1",
+    "id": "construct-layered",
+    "tier": "medium",
+    "solved": true,
+    "share": 1.0,
+    "failed": [],
+    "error": false,
+    "tools": 53,
+    "minutes": 6.7
+  },
+  {
+    "model": "Qwen/Qwen3.8-27B-FP8",
+    "harness": "H1",
+    "id": "construct-uniform",
+    "tier": "easy",
+    "solved": true,
+    "share": 1.0,
+    "failed": [],
+    "error": false,
+    "tools": 31,
+    "minutes": 2.1
+  },
+  {
+    "model": "Qwen/Qwen3.8-27B-FP8",
+    "harness": "H1",
+    "id": "construct-waterflood",
+    "tier": "hard",
+    "solved": true,
+    "share": 1.0,
+    "failed": [],
+    "error": false,
+    "tools": 27,
+    "minutes": 4.9
+  },
+  {
+    "model": "Qwen/Qwen3.8-27B-FP8",
+    "harness": "H1",
+    "id": "construct-ensemble",
+    "tier": "hard",
+    "solved": false,
+    "share": 0.0,
+    "failed": [
+      "no result"
+    ],
+    "error": false,
+    "tools": 61,
+    "minutes": 8.9
+  },
+  {
+    "model": "Qwen/Qwen3.8-27B-FP8",
+    "harness": "H1",
+    "id": "construct-gaussian",
+    "tier": "medium",
+    "solved": false,
+    "share": 0.0,
+    "failed": [
+      "no result"
+    ],
+    "error": false,
+    "tools": 64,
+    "minutes": 5.9
+  },
+  {
+    "model": "Qwen/Qwen3.8-27B-FP8",
+    "harness": "H1",
+    "id": "construct-layered",
+    "tier": "medium",
+    "solved": false,
+    "share": 0.7777777777777778,
+    "failed": [
+      "layer_perm_top_to_bottom",
+      "layer_poro_top_to_bottom"
+    ],
+    "error": false,
+    "tools": 45,
+    "minutes": 7.5
+  },
+  {
+    "model": "Qwen/Qwen3.8-27B-FP8",
+    "harness": "H1",
+    "id": "construct-uniform",
+    "tier": "easy",
+    "solved": true,
+    "share": 1.0,
+    "failed": [],
+    "error": false,
+    "tools": 48,
+    "minutes": 9.8
+  },
+  {
+    "model": "Qwen/Qwen3.8-27B-FP8",
+    "harness": "H1",
+    "id": "construct-waterflood",
+    "tier": "hard",
+    "solved": true,
+    "share": 1.0,
+    "failed": [],
+    "error": false,
+    "tools": 23,
+    "minutes": 3.1
+  },
+  {
+    "model": "Qwen/Qwen3.8-27B-FP8",
+    "harness": "H1",
+    "id": "construct-ensemble",
+    "tier": "hard",
+    "solved": false,
+    "share": 0.0,
+    "failed": [
+      "no result"
+    ],
+    "error": false,
+    "tools": 63,
+    "minutes": 6.7
+  },
+  {
+    "model": "Qwen/Qwen3.8-27B-FP8",
+    "harness": "H1",
+    "id": "construct-gaussian",
+    "tier": "medium",
+    "solved": false,
+    "share": 0.0,
+    "failed": [
+      "no result"
+    ],
+    "error": false,
+    "tools": 61,
+    "minutes": 6.8
+  },
+  {
+    "model": "Qwen/Qwen3.8-27B-FP8",
+    "harness": "H1",
+    "id": "construct-layered",
+    "tier": "medium",
+    "solved": false,
+    "share": 0.0,
+    "failed": [
+      "no result"
+    ],
+    "error": false,
+    "tools": 62,
+    "minutes": 25.5
+  },
+  {
+    "model": "Qwen/Qwen3.8-27B-FP8",
+    "harness": "H1",
+    "id": "construct-uniform",
+    "tier": "easy",
+    "solved": true,
+    "share": 1.0,
+    "failed": [],
+    "error": false,
+    "tools": 63,
+    "minutes": 8.3
+  },
+  {
+    "model": "Qwen/Qwen3.8-27B-FP8",
+    "harness": "H1",
+    "id": "construct-waterflood",
+    "tier": "hard",
+    "solved": true,
+    "share": 1.0,
+    "failed": [],
+    "error": false,
+    "tools": 24,
+    "minutes": 2.5
+  },
+  {
+    "model": "moonshotai/Kimi-K2.6",
+    "harness": "H1",
+    "id": "construct-ensemble",
+    "tier": "hard",
+    "solved": false,
+    "share": 0.0,
+    "failed": [
+      "no result"
+    ],
+    "error": false,
+    "tools": 60,
+    "minutes": 20.3
+  },
+  {
+    "model": "moonshotai/Kimi-K2.6",
+    "harness": "H1",
+    "id": "construct-gaussian",
+    "tier": "medium",
+    "solved": false,
+    "share": 0.0,
+    "failed": [
+      "no result"
+    ],
+    "error": false,
+    "tools": 59,
+    "minutes": 29.3
+  },
+  {
+    "model": "moonshotai/Kimi-K2.6",
+    "harness": "H1",
+    "id": "construct-layered",
+    "tier": "medium",
+    "solved": true,
+    "share": 1.0,
+    "failed": [],
+    "error": false,
+    "tools": 34,
+    "minutes": 4.6
+  },
+  {
+    "model": "moonshotai/Kimi-K2.6",
+    "harness": "H1",
+    "id": "construct-uniform",
+    "tier": "easy",
+    "solved": true,
+    "share": 1.0,
+    "failed": [],
+    "error": false,
+    "tools": 32,
+    "minutes": 3.6
+  },
+  {
+    "model": "moonshotai/Kimi-K2.6",
+    "harness": "H1",
+    "id": "construct-waterflood",
+    "tier": "hard",
+    "solved": true,
+    "share": 1.0,
+    "failed": [],
+    "error": false,
+    "tools": 10,
+    "minutes": 4.2
+  },
+  {
+    "model": "moonshotai/Kimi-K2.6",
+    "harness": "H1",
+    "id": "construct-ensemble",
+    "tier": "hard",
+    "solved": true,
+    "share": 1.0,
+    "failed": [],
+    "error": false,
+    "tools": 44,
+    "minutes": 16.3
+  },
+  {
+    "model": "moonshotai/Kimi-K2.6",
+    "harness": "H1",
+    "id": "construct-gaussian",
+    "tier": "medium",
+    "solved": true,
+    "share": 1.0,
+    "failed": [],
+    "error": false,
+    "tools": 61,
+    "minutes": 29.1
+  },
+  {
+    "model": "moonshotai/Kimi-K2.6",
+    "harness": "H1",
+    "id": "construct-layered",
+    "tier": "medium",
+    "solved": true,
+    "share": 1.0,
+    "failed": [],
+    "error": false,
+    "tools": 30,
+    "minutes": 7.0
+  },
+  {
+    "model": "moonshotai/Kimi-K2.6",
+    "harness": "H1",
+    "id": "construct-uniform",
+    "tier": "easy",
+    "solved": true,
+    "share": 1.0,
+    "failed": [],
+    "error": false,
+    "tools": 30,
+    "minutes": 26.0
+  },
+  {
+    "model": "moonshotai/Kimi-K2.6",
+    "harness": "H1",
+    "id": "construct-waterflood",
+    "tier": "hard",
+    "solved": true,
+    "share": 1.0,
+    "failed": [],
+    "error": false,
+    "tools": 10,
+    "minutes": 1.9
+  },
+  {
+    "model": "moonshotai/Kimi-K2.6",
+    "harness": "H1",
+    "id": "construct-ensemble",
+    "tier": "hard",
+    "solved": true,
+    "share": 1.0,
+    "failed": [],
+    "error": false,
+    "tools": 43,
+    "minutes": 12.8
+  },
+  {
+    "model": "moonshotai/Kimi-K2.6",
+    "harness": "H1",
+    "id": "construct-gaussian",
+    "tier": "medium",
+    "solved": false,
+    "share": 0.9166666666666666,
+    "failed": [
+      "kozeny_carman"
+    ],
+    "error": false,
+    "tools": 59,
+    "minutes": 14.6
+  },
+  {
+    "model": "moonshotai/Kimi-K2.6",
+    "harness": "H1",
+    "id": "construct-layered",
+    "tier": "medium",
+    "solved": true,
+    "share": 1.0,
+    "failed": [],
+    "error": false,
+    "tools": 25,
+    "minutes": 3.9
+  },
+  {
+    "model": "moonshotai/Kimi-K2.6",
+    "harness": "H1",
+    "id": "construct-uniform",
+    "tier": "easy",
+    "solved": true,
+    "share": 1.0,
+    "failed": [],
+    "error": false,
+    "tools": 41,
+    "minutes": 5.2
+  },
+  {
+    "model": "moonshotai/Kimi-K2.6",
+    "harness": "H1",
+    "id": "construct-waterflood",
+    "tier": "hard",
+    "solved": true,
+    "share": 1.0,
+    "failed": [],
+    "error": false,
+    "tools": 7,
+    "minutes": 1.4
+  },
+  {
+    "model": "Qwen/Qwen3.8-27B-FP8",
+    "harness": "H0",
+    "id": "construct-ensemble",
+    "tier": "hard",
+    "solved": false,
+    "share": 0.0,
+    "failed": [
+      "no result"
+    ],
+    "error": false,
+    "tools": 59,
+    "minutes": 4.1
+  },
+  {
+    "model": "Qwen/Qwen3.8-27B-FP8",
+    "harness": "H0",
+    "id": "construct-gaussian",
+    "tier": "medium",
+    "solved": false,
+    "share": 0.0,
+    "failed": [
+      "no result"
+    ],
+    "error": false,
+    "tools": 59,
+    "minutes": 7.3
+  },
+  {
+    "model": "Qwen/Qwen3.8-27B-FP8",
+    "harness": "H0",
+    "id": "construct-layered",
+    "tier": "medium",
+    "solved": false,
+    "share": 0.0,
+    "failed": [
+      "no result"
+    ],
+    "error": false,
+    "tools": 59,
+    "minutes": 57.2
+  },
+  {
+    "model": "Qwen/Qwen3.8-27B-FP8",
+    "harness": "H0",
+    "id": "construct-uniform",
+    "tier": "easy",
+    "solved": false,
+    "share": 0.0,
+    "failed": [
+      "no result"
+    ],
+    "error": false,
+    "tools": 64,
+    "minutes": 5.4
+  },
+  {
+    "model": "Qwen/Qwen3.8-27B-FP8",
+    "harness": "H0",
+    "id": "construct-waterflood",
+    "tier": "hard",
+    "solved": false,
+    "share": 0.0,
+    "failed": [
+      "no result"
+    ],
+    "error": false,
+    "tools": 60,
+    "minutes": 2.2
+  },
+  {
+    "model": "Qwen/Qwen3.8-27B-FP8",
+    "harness": "H0",
+    "id": "construct-ensemble",
+    "tier": "hard",
+    "solved": false,
+    "share": 0.0,
+    "failed": [
+      "no result"
+    ],
+    "error": true,
+    "tools": 0,
+    "minutes": 2.4
+  },
+  {
+    "model": "Qwen/Qwen3.8-27B-FP8",
+    "harness": "H0",
+    "id": "construct-gaussian",
+    "tier": "medium",
+    "solved": false,
+    "share": 0.0,
+    "failed": [
+      "no result"
+    ],
+    "error": false,
+    "tools": 61,
+    "minutes": 9.8
+  },
+  {
+    "model": "Qwen/Qwen3.8-27B-FP8",
+    "harness": "H0",
+    "id": "construct-layered",
+    "tier": "medium",
+    "solved": true,
+    "share": 1.0,
+    "failed": [],
+    "error": false,
+    "tools": 51,
+    "minutes": 2.5
+  },
+  {
+    "model": "Qwen/Qwen3.8-27B-FP8",
+    "harness": "H0",
+    "id": "construct-uniform",
+    "tier": "easy",
+    "solved": true,
+    "share": 1.0,
+    "failed": [],
+    "error": false,
+    "tools": 59,
+    "minutes": 3.3
+  },
+  {
+    "model": "Qwen/Qwen3.8-27B-FP8",
+    "harness": "H0",
+    "id": "construct-waterflood",
+    "tier": "hard",
+    "solved": false,
+    "share": 0.0,
+    "failed": [
+      "no result"
+    ],
+    "error": false,
+    "tools": 59,
+    "minutes": 3.9
+  },
+  {
+    "model": "Qwen/Qwen3.8-27B-FP8",
+    "harness": "H0",
+    "id": "construct-ensemble",
+    "tier": "hard",
+    "solved": false,
+    "share": 0.0,
+    "failed": [
+      "no result"
+    ],
+    "error": false,
+    "tools": 62,
+    "minutes": 6.3
+  },
+  {
+    "model": "Qwen/Qwen3.8-27B-FP8",
+    "harness": "H0",
+    "id": "construct-gaussian",
+    "tier": "medium",
+    "solved": false,
+    "share": 0.0,
+    "failed": [
+      "no result"
+    ],
+    "error": true,
+    "tools": 0,
+    "minutes": 2.9
+  },
+  {
+    "model": "Qwen/Qwen3.8-27B-FP8",
+    "harness": "H0",
+    "id": "construct-layered",
+    "tier": "medium",
+    "solved": true,
+    "share": 1.0,
+    "failed": [],
+    "error": false,
+    "tools": 56,
+    "minutes": 54.7
+  },
+  {
+    "model": "Qwen/Qwen3.8-27B-FP8",
+    "harness": "H0",
+    "id": "construct-uniform",
+    "tier": "easy",
+    "solved": false,
+    "share": 0.0,
+    "failed": [
+      "no result"
+    ],
+    "error": false,
+    "tools": 63,
+    "minutes": 2.6
+  },
+  {
+    "model": "Qwen/Qwen3.8-27B-FP8",
+    "harness": "H0",
+    "id": "construct-waterflood",
+    "tier": "hard",
+    "solved": false,
+    "share": 0.0,
+    "failed": [
+      "no result"
+    ],
+    "error": false,
+    "tools": 63,
+    "minutes": 3.3
+  },
+  {
+    "model": "mistralai/Mistral-Medium-3.5-128B",
+    "harness": "H1",
+    "id": "construct-ensemble",
+    "tier": "hard",
+    "solved": false,
+    "share": 0.0,
+    "failed": [
+      "no result"
+    ],
+    "error": false,
+    "tools": 58,
+    "minutes": 11.2
+  },
+  {
+    "model": "mistralai/Mistral-Medium-3.5-128B",
+    "harness": "H1",
+    "id": "construct-gaussian",
+    "tier": "medium",
+    "solved": false,
+    "share": 0.0,
+    "failed": [
+      "no result"
+    ],
+    "error": false,
+    "tools": 58,
+    "minutes": 4.4
+  },
+  {
+    "model": "mistralai/Mistral-Medium-3.5-128B",
+    "harness": "H1",
+    "id": "construct-layered",
+    "tier": "medium",
+    "solved": false,
+    "share": 0.0,
+    "failed": [
+      "no result"
+    ],
+    "error": false,
+    "tools": 58,
+    "minutes": 5.0
+  },
+  {
+    "model": "mistralai/Mistral-Medium-3.5-128B",
+    "harness": "H1",
+    "id": "construct-uniform",
+    "tier": "easy",
+    "solved": false,
+    "share": 0.8888888888888888,
+    "failed": [
+      "time_spans_schedule"
+    ],
+    "error": false,
+    "tools": 42,
+    "minutes": 9.3
+  },
+  {
+    "model": "mistralai/Mistral-Medium-3.5-128B",
+    "harness": "H1",
+    "id": "construct-waterflood",
+    "tier": "hard",
+    "solved": true,
+    "share": 1.0,
+    "failed": [],
+    "error": false,
+    "tools": 15,
+    "minutes": 2.8
+  },
+  {
+    "model": "mistralai/Mistral-Medium-3.5-128B",
+    "harness": "H1",
+    "id": "construct-ensemble",
+    "tier": "hard",
+    "solved": false,
+    "share": 0.0,
+    "failed": [
+      "no result"
+    ],
+    "error": false,
+    "tools": 58,
+    "minutes": 8.7
+  },
+  {
+    "model": "mistralai/Mistral-Medium-3.5-128B",
+    "harness": "H1",
+    "id": "construct-gaussian",
+    "tier": "medium",
+    "solved": false,
+    "share": 0.0,
+    "failed": [
+      "no result"
+    ],
+    "error": false,
+    "tools": 58,
+    "minutes": 11.3
+  },
+  {
+    "model": "mistralai/Mistral-Medium-3.5-128B",
+    "harness": "H1",
+    "id": "construct-layered",
+    "tier": "medium",
+    "solved": false,
+    "share": 0.0,
+    "failed": [
+      "no result"
+    ],
+    "error": false,
+    "tools": 58,
+    "minutes": 5.8
+  },
+  {
+    "model": "mistralai/Mistral-Medium-3.5-128B",
+    "harness": "H1",
+    "id": "construct-uniform",
+    "tier": "easy",
+    "solved": false,
+    "share": 0.0,
+    "failed": [
+      "no result"
+    ],
+    "error": false,
+    "tools": 58,
+    "minutes": 12.7
+  },
+  {
+    "model": "mistralai/Mistral-Medium-3.5-128B",
+    "harness": "H1",
+    "id": "construct-waterflood",
+    "tier": "hard",
+    "solved": false,
+    "share": 0.875,
+    "failed": [
+      "water_breaks_through"
+    ],
+    "error": false,
+    "tools": 58,
+    "minutes": 4.7
+  },
+  {
+    "model": "mistralai/Mistral-Medium-3.5-128B",
+    "harness": "H1",
+    "id": "construct-ensemble",
+    "tier": "hard",
+    "solved": false,
+    "share": 0.0,
+    "failed": [
+      "no result"
+    ],
+    "error": false,
+    "tools": 58,
+    "minutes": 13.7
+  },
+  {
+    "model": "mistralai/Mistral-Medium-3.5-128B",
+    "harness": "H1",
+    "id": "construct-gaussian",
+    "tier": "medium",
+    "solved": false,
+    "share": 0.0,
+    "failed": [
+      "no result"
+    ],
+    "error": false,
+    "tools": 59,
+    "minutes": 34.2
+  },
+  {
+    "model": "mistralai/Mistral-Medium-3.5-128B",
+    "harness": "H1",
+    "id": "construct-layered",
+    "tier": "medium",
+    "solved": false,
+    "share": 0.0,
+    "failed": [
+      "no result"
+    ],
+    "error": false,
+    "tools": 58,
+    "minutes": 4.3
+  },
+  {
+    "model": "mistralai/Mistral-Medium-3.5-128B",
+    "harness": "H1",
+    "id": "construct-uniform",
+    "tier": "easy",
+    "solved": false,
+    "share": 0.0,
+    "failed": [
+      "no result"
+    ],
+    "error": false,
+    "tools": 58,
+    "minutes": 59.6
+  },
+  {
+    "model": "mistralai/Mistral-Medium-3.5-128B",
+    "harness": "H1",
+    "id": "construct-waterflood",
+    "tier": "hard",
+    "solved": false,
+    "share": 0.75,
+    "failed": [
+      "no_water_at_start",
+      "wcut_increases"
+    ],
+    "error": false,
+    "tools": 46,
+    "minutes": 4.9
+  },
+  {
+    "model": "moonshotai/Kimi-K2.6",
+    "harness": "H0",
+    "id": "construct-gaussian",
+    "tier": "medium",
+    "solved": false,
+    "share": 0.0,
+    "failed": [
+      "no result"
+    ],
+    "error": false,
+    "tools": 59,
+    "minutes": 54.4
+  },
+  {
+    "model": "moonshotai/Kimi-K2.6",
+    "harness": "H0",
+    "id": "construct-layered",
+    "tier": "medium",
+    "solved": false,
+    "share": 0.0,
+    "failed": [
+      "no result"
+    ],
+    "error": false,
+    "tools": 59,
+    "minutes": 7.0
+  },
+  {
+    "model": "moonshotai/Kimi-K2.6",
+    "harness": "H0",
+    "id": "construct-uniform",
+    "tier": "easy",
+    "solved": false,
+    "share": 0.0,
+    "failed": [
+      "no result"
+    ],
+    "error": false,
+    "tools": 59,
+    "minutes": 10.6
+  },
+  {
+    "model": "moonshotai/Kimi-K2.6",
+    "harness": "H0",
+    "id": "construct-waterflood",
+    "tier": "hard",
+    "solved": false,
+    "share": 0.0,
+    "failed": [
+      "no result"
+    ],
+    "error": false,
+    "tools": 59,
+    "minutes": 24.5
+  },
+  {
+    "model": "moonshotai/Kimi-K2.6",
+    "harness": "H0",
+    "id": "construct-ensemble",
+    "tier": "hard",
+    "solved": false,
+    "share": 0.8666666666666667,
+    "failed": [
+      "lower_perm_higher_bhp",
+      "spatially_correlated"
+    ],
+    "error": false,
+    "tools": 56,
+    "minutes": 9.6
+  },
+  {
+    "model": "moonshotai/Kimi-K2.6",
+    "harness": "H0",
+    "id": "construct-gaussian",
+    "tier": "medium",
+    "solved": true,
+    "share": 1.0,
+    "failed": [],
+    "error": false,
+    "tools": 59,
+    "minutes": 11.2
+  },
+  {
+    "model": "moonshotai/Kimi-K2.6",
+    "harness": "H0",
+    "id": "construct-layered",
+    "tier": "medium",
+    "solved": false,
+    "share": 0.0,
+    "failed": [
+      "no result"
+    ],
+    "error": false,
+    "tools": 59,
+    "minutes": 3.4
+  },
+  {
+    "model": "moonshotai/Kimi-K2.6",
+    "harness": "H0",
+    "id": "construct-uniform",
+    "tier": "easy",
+    "solved": true,
+    "share": 1.0,
+    "failed": [],
+    "error": false,
+    "tools": 57,
+    "minutes": 10.0
+  },
+  {
+    "model": "moonshotai/Kimi-K2.6",
+    "harness": "H0",
+    "id": "construct-waterflood",
+    "tier": "hard",
+    "solved": true,
+    "share": 1.0,
+    "failed": [],
+    "error": false,
+    "tools": 37,
+    "minutes": 2.5
+  },
+  {
+    "model": "moonshotai/Kimi-K2.6",
+    "harness": "H0",
+    "id": "construct-ensemble",
+    "tier": "hard",
+    "solved": false,
+    "share": 0.0,
+    "failed": [
+      "no result"
+    ],
+    "error": false,
+    "tools": 59,
+    "minutes": 11.1
+  },
+  {
+    "model": "moonshotai/Kimi-K2.6",
+    "harness": "H0",
+    "id": "construct-gaussian",
+    "tier": "medium",
+    "solved": false,
+    "share": 0.0,
+    "failed": [
+      "no result"
+    ],
+    "error": false,
+    "tools": 59,
+    "minutes": 11.0
+  },
+  {
+    "model": "moonshotai/Kimi-K2.6",
+    "harness": "H0",
+    "id": "construct-layered",
+    "tier": "medium",
+    "solved": false,
+    "share": 0.0,
+    "failed": [
+      "no result"
+    ],
+    "error": false,
+    "tools": 59,
+    "minutes": 35.6
+  },
+  {
+    "model": "moonshotai/Kimi-K2.6",
+    "harness": "H0",
+    "id": "construct-waterflood",
+    "tier": "hard",
+    "solved": true,
+    "share": 1.0,
+    "failed": [],
+    "error": false,
+    "tools": 33,
+    "minutes": 2.7
+  },
+  {
+    "model": "Qwen/Qwen3.8-27B-FP8-instant",
+    "harness": "H1",
+    "id": "construct-ensemble",
+    "tier": "hard",
+    "solved": false,
+    "share": 0.0,
+    "failed": [
+      "no result"
+    ],
+    "error": false,
+    "tools": 60,
+    "minutes": 2.0
+  },
+  {
+    "model": "Qwen/Qwen3.8-27B-FP8-instant",
+    "harness": "H1",
+    "id": "construct-gaussian",
+    "tier": "medium",
+    "solved": false,
+    "share": 0.0,
+    "failed": [
+      "no result"
+    ],
+    "error": false,
+    "tools": 59,
+    "minutes": 5.1
+  },
+  {
+    "model": "Qwen/Qwen3.8-27B-FP8-instant",
+    "harness": "H1",
+    "id": "construct-layered",
+    "tier": "medium",
+    "solved": false,
+    "share": 0.0,
+    "failed": [
+      "no result"
+    ],
+    "error": false,
+    "tools": 59,
+    "minutes": 1.8
+  },
+  {
+    "model": "Qwen/Qwen3.8-27B-FP8-instant",
+    "harness": "H1",
+    "id": "construct-uniform",
+    "tier": "easy",
+    "solved": true,
+    "share": 1.0,
+    "failed": [],
+    "error": false,
+    "tools": 41,
+    "minutes": 2.7
+  },
+  {
+    "model": "Qwen/Qwen3.8-27B-FP8-instant",
+    "harness": "H1",
+    "id": "construct-waterflood",
+    "tier": "hard",
+    "solved": false,
+    "share": 0.0,
+    "failed": [
+      "no result"
+    ],
+    "error": false,
+    "tools": 60,
+    "minutes": 4.5
+  },
+  {
+    "model": "Qwen/Qwen3.8-27B-FP8-instant",
+    "harness": "H1",
+    "id": "construct-ensemble",
+    "tier": "hard",
+    "solved": false,
+    "share": 0.0,
+    "failed": [
+      "no result"
+    ],
+    "error": false,
+    "tools": 60,
+    "minutes": 3.4
+  },
+  {
+    "model": "Qwen/Qwen3.8-27B-FP8-instant",
+    "harness": "H1",
+    "id": "construct-gaussian",
+    "tier": "medium",
+    "solved": true,
+    "share": 1.0,
+    "failed": [],
+    "error": false,
+    "tools": 60,
+    "minutes": 8.1
+  },
+  {
+    "model": "Qwen/Qwen3.8-27B-FP8-instant",
+    "harness": "H1",
+    "id": "construct-layered",
+    "tier": "medium",
+    "solved": false,
+    "share": 0.0,
+    "failed": [
+      "no result"
+    ],
+    "error": false,
+    "tools": 60,
+    "minutes": 10.2
+  },
+  {
+    "model": "Qwen/Qwen3.8-27B-FP8-instant",
+    "harness": "H1",
+    "id": "construct-uniform",
+    "tier": "easy",
+    "solved": false,
+    "share": 0.0,
+    "failed": [
+      "no result"
+    ],
+    "error": false,
+    "tools": 62,
+    "minutes": 52.6
+  },
+  {
+    "model": "Qwen/Qwen3.8-27B-FP8-instant",
+    "harness": "H1",
+    "id": "construct-waterflood",
+    "tier": "hard",
+    "solved": true,
+    "share": 1.0,
+    "failed": [],
+    "error": false,
+    "tools": 14,
+    "minutes": 0.9
+  },
+  {
+    "model": "Qwen/Qwen3.8-27B-FP8-instant",
+    "harness": "H1",
+    "id": "construct-ensemble",
+    "tier": "hard",
+    "solved": false,
+    "share": 0.0,
+    "failed": [
+      "no result"
+    ],
+    "error": false,
+    "tools": 61,
+    "minutes": 2.7
+  },
+  {
+    "model": "Qwen/Qwen3.8-27B-FP8-instant",
+    "harness": "H1",
+    "id": "construct-gaussian",
+    "tier": "medium",
+    "solved": false,
+    "share": 0.0,
+    "failed": [
+      "no result"
+    ],
+    "error": false,
+    "tools": 61,
+    "minutes": 2.4
+  },
+  {
+    "model": "Qwen/Qwen3.8-27B-FP8-instant",
+    "harness": "H1",
+    "id": "construct-layered",
+    "tier": "medium",
+    "solved": false,
+    "share": 0.0,
+    "failed": [
+      "no result"
+    ],
+    "error": false,
+    "tools": 65,
+    "minutes": 3.0
+  },
+  {
+    "model": "Qwen/Qwen3.8-27B-FP8-instant",
+    "harness": "H1",
+    "id": "construct-uniform",
+    "tier": "easy",
+    "solved": false,
+    "share": 0.0,
+    "failed": [
+      "no result"
+    ],
+    "error": false,
+    "tools": 61,
+    "minutes": 2.3
+  },
+  {
+    "model": "Qwen/Qwen3.8-27B-FP8-instant",
+    "harness": "H1",
+    "id": "construct-waterflood",
+    "tier": "hard",
+    "solved": true,
+    "share": 1.0,
+    "failed": [],
+    "error": false,
+    "tools": 31,
+    "minutes": 1.7
+  },
+  {
+    "model": "moonshotai/Kimi-K2.6",
+    "harness": "H0",
+    "id": "construct-ensemble",
+    "tier": "hard",
+    "solved": false,
+    "share": 0.8666666666666667,
+    "failed": [
+      "geomean_near_100mD",
+      "time_spans_schedule"
+    ],
+    "error": false,
+    "tools": 53,
+    "minutes": 12.4
+  },
+  {
+    "model": "moonshotai/Kimi-K2.6",
+    "harness": "H0",
+    "id": "construct-uniform",
+    "tier": "easy",
+    "solved": false,
+    "share": 0.0,
+    "failed": [
+      "no result"
+    ],
+    "error": false,
+    "tools": 59,
+    "minutes": 3.1
+  }
+]
