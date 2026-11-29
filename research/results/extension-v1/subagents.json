@@ -1,0 +1,65 @@
+{
+  "Kimi-K2.6 | H1-map-sub": {
+    "sessions": 2,
+    "orchestrator_share": 0.333,
+    "cached_share": 0.954,
+    "orchestrator_peak_median": 50344.0,
+    "analyst_peak_median": 77951.5,
+    "analyst_prompt_median": 10761.0,
+    "input_per_question": 153603
+  },
+  "Kimi-K2.6 | H1-sub": {
+    "sessions": 2,
+    "orchestrator_share": 0.295,
+    "cached_share": 0.956,
+    "orchestrator_peak_median": 39736.5,
+    "analyst_peak_median": 32244.5,
+    "analyst_prompt_median": 10548.75,
+    "input_per_question": 136893
+  },
+  "Mistral-Medium-3.5-128B | H1-sub": {
+    "sessions": 2,
+    "orchestrator_share": 0.108,
+    "cached_share": 0.949,
+    "orchestrator_peak_median": 32453.5,
+    "analyst_peak_median": 113043.0,
+    "analyst_prompt_median": 13462.5,
+    "input_per_question": 317680
+  },
+  "Qwen3.8-27B-FP8 | H1-map-sub": {
+    "sessions": 5,
+    "orchestrator_share": 0.304,
+    "cached_share": 0.887,
+    "orchestrator_peak_median": 52793,
+    "analyst_peak_median": 102863,
+    "analyst_prompt_median": 12673,
+    "input_per_question": 181012
+  },
+  "Qwen3.8-27B-FP8 | H1-sub": {
+    "sessions": 5,
+    "orchestrator_share": 0.271,
+    "cached_share": 0.882,
+    "orchestrator_peak_median": 52859,
+    "analyst_peak_median": 51660,
+    "analyst_prompt_median": 12013,
+    "input_per_question": 192135
+  },
+  "Qwen3.8-27B-FP8-instant | H1-map-sub": {
+    "sessions": 5,
+    "orchestrator_share": 0.275,
+    "cached_share": 0.885,
+    "orchestrator_peak_median": 48257,
+    "analyst_peak_median": 57837,
+    "analyst_prompt_median": 12902,
+    "input_per_question": 174919
+  },
+  "Qwen3.8-27B-FP8-instant | H1-sub": {
+    "sessions": 5,
+    "orchestrator_share": 0.207,
+    "cached_share": 0.897,
+    "orchestrator_peak_median": 48835,
+    "analyst_peak_median": 117672,
+    "analyst_prompt_median": 12131.0,
+    "input_per_question": 239353
+  }
+}

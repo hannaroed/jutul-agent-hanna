@@ -57,6 +57,7 @@ class SessionHost:
         workspace: Path | None = None,
         package_sources: Sequence[Any] = (),
         add_dirs: Sequence[Path] = (),
+        harness_strategies: Any | None = None,
     ) -> None:
         self.session = session
         self.agent = agent
@@ -81,6 +82,9 @@ class SessionHost:
         )
         self._surface = surface
         self._extensions = list(extensions)
+        # The report's controlled-comparison switches (agent.strategies); None is
+        # the stock harness. Kept so an in-place rebuild keeps the condition.
+        self._harness_strategies = harness_strategies
         # The resolved env package sources: kept so an in-place rebuild keeps the
         # read-only depot guard and the simulator's source-path prompt note.
         self._package_sources = list(package_sources)
@@ -221,6 +225,7 @@ class SessionHost:
             extensions=self._extensions,
             added_dirs=carried or None,
             package_sources=self._package_sources or None,
+            harness_strategies=self._harness_strategies,
         )
         self.agent, self.backend = agent, backend
         self._model = new_model
@@ -485,6 +490,7 @@ class SessionHost:
         with_agent: bool = True,
         extensions: Sequence[Capability] = (),
         sysimage: bool | None = None,
+        harness_strategies: Any | None = None,
     ) -> SessionHost:
         """Stand up a real session: prepare the env, start the kernel, build the agent.
 
@@ -691,6 +697,7 @@ class SessionHost:
                     extensions=all_extensions,
                     added_dirs=add_dirs or None,
                     package_sources=package_sources,
+                    harness_strategies=harness_strategies,
                 )
         except BaseException:
             await stack.aclose()
@@ -717,6 +724,7 @@ class SessionHost:
             workspace=ws,
             package_sources=package_sources,
             add_dirs=add_dirs,
+            harness_strategies=harness_strategies,
         )
         if warmup:
             # Load the warm packages and prepare the surface's plot backend.

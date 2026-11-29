@@ -1,0 +1,116 @@
+{
+ "Qwen3.8-27B-FP8|H0": {
+  "n_q": 40,
+  "sessions": 12,
+  "alone": 0.8125,
+  "session": 0.6375,
+  "diff_p": {
+   "n": 40,
+   "mean_difference": -0.175,
+   "p": 0.006399360063993601
+  },
+  "big_session": 0.4375,
+  "big_alone": 0.6875,
+  "tok_per_q_alone": 119926.9,
+  "tok_per_q_session": 57060.3625,
+  "peak_session": 247917,
+  "median_last_peak_11": 0.0,
+  "ended_early": 5,
+  "n_sessions_core": 10
+ },
+ "Qwen3.8-27B-FP8|H1": {
+  "n_q": 40,
+  "sessions": 12,
+  "alone": 0.9375,
+  "session": 0.8625,
+  "diff_p": {
+   "n": 40,
+   "mean_difference": -0.075,
+   "p": 0.10738926107389261
+  },
+  "big_session": 0.9375,
+  "big_alone": 0.8125,
+  "tok_per_q_alone": 226808.525,
+  "tok_per_q_session": 91232.8125,
+  "peak_session": 108608,
+  "median_last_peak_11": 25512.0,
+  "ended_early": 0,
+  "n_sessions_core": 10
+ },
+ "Qwen3.8-27B-FP8|H2": {
+  "n_q": 40,
+  "sessions": 12,
+  "alone": 0.95,
+  "session": 0.9375,
+  "diff_p": {
+   "n": 40,
+   "mean_difference": -0.0125,
+   "p": 1.0
+  },
+  "big_session": 0.9375,
+  "big_alone": 1.0,
+  "tok_per_q_alone": 125353.4375,
+  "tok_per_q_session": 60034.15,
+  "peak_session": 31897,
+  "median_last_peak_11": 21427.5,
+  "ended_early": 0,
+  "n_sessions_core": 10
+ },
+ "Qwen3.8-27B-FP8|H1-map": {
+  "n_q": 40,
+  "sessions": 12,
+  "alone": 0.975,
+  "session": 0.975,
+  "diff_p": {
+   "n": 40,
+   "mean_difference": 0.0,
+   "p": 1.0
+  },
+  "big_session": 0.875,
+  "big_alone": null,
+  "tok_per_q_alone": 138709.125,
+  "tok_per_q_session": 76435.3125,
+  "peak_session": 61070,
+  "median_last_peak_11": 23740.5,
+  "ended_early": 0,
+  "n_sessions_core": 10
+ },
+ "Qwen3.8-27B-FP8-instant|H1": {
+  "n_q": 11,
+  "sessions": 1,
+  "alone": 0.9090909090909091,
+  "session": 0.9090909090909091,
+  "diff_p": {
+   "n": 11,
+   "mean_difference": 1.0092936587501423e-17,
+   "p": 1.0
+  },
+  "big_session": null,
+  "big_alone": null,
+  "tok_per_q_alone": 188518.25,
+  "tok_per_q_session": 209456.0,
+  "peak_session": 79710,
+  "median_last_peak_11": 79710,
+  "ended_early": 0,
+  "n_sessions_core": 1
+ },
+ "Qwen3.8-27B-FP8-instant|H2": {
+  "n_q": 11,
+  "sessions": 1,
+  "alone": 0.9696969696969696,
+  "session": 0.9090909090909091,
+  "diff_p": {
+   "n": 11,
+   "mean_difference": -0.0606060606060606,
+   "p": 1.0
+  },
+  "big_session": null,
+  "big_alone": null,
+  "tok_per_q_alone": 198128.1851851852,
+  "tok_per_q_session": 104981.0,
+  "peak_session": 32592,
+  "median_last_peak_11": 32592,
+  "ended_early": 0,
+  "n_sessions_core": 1
+ }
+}

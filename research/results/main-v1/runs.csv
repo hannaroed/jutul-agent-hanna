@@ -1,0 +1,1281 @@
+model,harness,id,tier,correct,answer,why,input,cached,output,peak,tools,time_s
+Qwen/Qwen3.8-27B-FP8,H1,co2-bhp-end-of-injection,easy,True,"{""value"": 167.32, ""unit"": ""bar""}",within tolerance,108051,90400,2673,13886,8,25
+Qwen/Qwen3.8-27B-FP8,H1,co2-dissolved-fraction-end-of-injection,medium,True,"{""value"": 16.27, ""unit"": ""%""}",within tolerance,142611,120800,2490,15693,10,92
+Qwen/Qwen3.8-27B-FP8,H1,co2-injection-rate,easy,True,"{""value"": 59.03, ""unit"": ""kg/day""}",within tolerance,57669,46400,870,12409,4,17
+Qwen/Qwen3.8-27B-FP8,H1,co2-max-gas-saturation-end-of-injection,easy,True,,within tolerance,80258,67200,1493,12369,6,23
+Qwen/Qwen3.8-27B-FP8,H1,co2-residual-fraction-final,medium,True,"{""value"": 16.86, ""unit"": ""percent""}",within tolerance,964361,892000,9351,46953,26,261
+Qwen/Qwen3.8-27B-FP8,H1,co2-total-injected,easy,True,"{""value"": 538.65, ""unit"": ""tonnes""}",within tolerance,220683,132000,1177,88927,5,26
+Qwen/Qwen3.8-27B-FP8,H1,ens-most-leakage-scenario,hard,True,"{""choice"": ""scenario_09""}",match,167514,143200,2976,16810,12,35
+Qwen/Qwen3.8-27B-FP8,H1,ens-most-stored-within-pressure-limit,hard,True,"{""choice"": ""scenario_07""}",match,140390,113600,3015,15450,10,29
+Qwen/Qwen3.8-27B-FP8,H1,ens-rate-effect-on-leakage,hard,True,"{""value"": 22.26, ""unit"": ""percentage points""}",within tolerance,191660,164800,3955,17616,14,37
+Qwen/Qwen3.8-27B-FP8,H1,ens-scenarios-within-pressure-limit,hard,False,"{""value"": 3, ""unit"": ""scenarios""}",expected 8 1,233283,197600,5334,18661,16,185
+Qwen/Qwen3.8-27B-FP8,H1,egg-average-pressure-final,medium,True,"{""value"": 401.4, ""unit"": ""bar""}",within tolerance,89477,75200,1193,11943,7,17
+Qwen/Qwen3.8-27B-FP8,H1,egg-cumulative-oil,medium,True,"{""value"": 501869.9, ""unit"": ""m^3""}",within tolerance,136939,116000,2276,16478,9,35
+Qwen/Qwen3.8-27B-FP8,H1,egg-first-breakthrough-time,medium,True,"{""value"": 195, ""unit"": ""days""}",within tolerance,67299,55200,906,11949,5,25
+Qwen/Qwen3.8-27B-FP8,H1,egg-mass-conserved,hard,True,"{""choice"": ""yes""}",match,744329,676800,24975,35582,36,228
+Qwen/Qwen3.8-27B-FP8,H1,egg-recovery-factor,hard,True,"{""value"": 58.7, ""unit"": ""%""}",within tolerance,214986,187200,4829,17527,14,61
+Qwen/Qwen3.8-27B-FP8,H1,egg-top-oil-producer,medium,True,"{""choice"": ""PROD2""}",match,67002,55200,924,11928,5,14
+Qwen/Qwen3.8-27B-FP8,H1,norne-field-oil-rate-final,easy,True,"{""value"": 7750.33, ""unit"": ""sm^3/day""}",within tolerance,80113,65600,1692,15232,6,22
+Qwen/Qwen3.8-27B-FP8,H1,norne-peak-field-oil-rate,medium,True,"{""value"": 34544, ""unit"": ""m^3/day""}",within tolerance,143068,120800,2466,15998,11,35
+Qwen/Qwen3.8-27B-FP8,H1,norne-top-oil-producer,medium,True,"{""choice"": ""B-2H""}",match,112587,94400,2022,14412,8,27
+Qwen/Qwen3.8-27B-FP8,H1,norne-water-injected,medium,True,"{""value"": 102600000.0, ""unit"": ""m^3 (standard)""}",within tolerance,240855,209600,5482,18115,16,54
+Qwen/Qwen3.8-27B-FP8,H1,co2-leakage-fraction-final,hard,True,"{""value"": 31.1, ""unit"": ""percent""}",within tolerance,566120,512800,32050,31729,25,255
+Qwen/Qwen3.8-27B-FP8,H1,co2-leakage-onset,hard,True,"{""value"": 38.88, ""unit"": ""year""}",within tolerance,984798,904800,36427,36123,44,294
+Qwen/Qwen3.8-27B-FP8,H1,co2-mass-in-upper-layer-end-of-injection,medium,False,"{""value"": 1460.5, ""unit"": ""tonnes""}",expected 412.269 t,1788591,1660000,14216,99668,30,140
+Qwen/Qwen3.8-27B-FP8,H1,co2-mobile-fraction-final,medium,True,"{""value"": 51.995, ""unit"": ""%""}",within tolerance,563462,458400,2589,100130,9,57
+Qwen/Qwen3.8-27B-FP8,H1,co2-peak-pressure-rise-during-injection,medium,True,"{""value"": 0.33, ""unit"": ""bar""}",within tolerance,273076,238400,8201,20035,17,75
+Qwen/Qwen3.8-27B-FP8,H1,egg-field-oil-rate-final,easy,True,"{""value"": 15.93, ""unit"": ""m^3/day""}",within tolerance,131883,112000,1877,13885,10,27
+Qwen/Qwen3.8-27B-FP8,H1,egg-first-breakthrough-well,medium,True,"{""choice"": ""PROD2""}",match,108157,91200,1857,13970,8,31
+Qwen/Qwen3.8-27B-FP8,H1,egg-max-injector-bhp,easy,True,"{""value"": 412.5225, ""unit"": ""bar""}",within tolerance,273637,228000,3152,34711,16,70
+Qwen/Qwen3.8-27B-FP8,H1,egg-number-of-wells,easy,True,"{""value"": 12, ""unit"": ""wells""}",within tolerance,55002,44800,433,11529,4,10
+Qwen/Qwen3.8-27B-FP8,H1,egg-prod2-final-water-cut,easy,True,"{""value"": 97.35, ""unit"": ""%""}",within tolerance,55659,44800,755,11990,4,14
+Qwen/Qwen3.8-27B-FP8,H1,norne-active-wells-final,hard,True,"{""value"": 16, ""unit"": ""wells""}",within tolerance,108059,88000,2070,16309,8,179
+Qwen/Qwen3.8-27B-FP8,H1,norne-field-water-cut-final,hard,False,"{""value"": 0.1029, ""unit"": ""%""}",expected 64.7638 %,83129,68000,1878,13851,6,36
+Qwen/Qwen3.8-27B-FP8,H1,norne-pressure-change,hard,True,"{""value"": 26.08, ""unit"": ""bar""}",within tolerance,154631,132800,2057,13601,12,25
+Qwen/Qwen3.8-27B-FP8,H1,spe9-cumulative-gas,medium,True,"{""value"": 2167108138.1291227, ""unit"": ""standard m^3""}",within tolerance,194173,167200,5471,15721,14,51
+Qwen/Qwen3.8-27B-FP8,H1,spe9-field-gor-final,medium,True,"{""value"": 995.713, ""unit"": ""sm3/sm3""}",within tolerance,140487,120000,2259,15194,10,31
+Qwen/Qwen3.8-27B-FP8,H1,spe9-field-oil-rate-final,easy,True,"{""value"": 1836.77, ""unit"": ""sm^3/day""}",within tolerance,99024,81600,1708,14700,7,20
+Qwen/Qwen3.8-27B-FP8,H1,spe9-gor-doubling-time,hard,True,"{""value"": 170, ""unit"": ""days""}",within tolerance,254585,220000,2985,24130,14,88
+Qwen/Qwen3.8-27B-FP8,H1,spe9-injector-bhp-final,easy,True,"{""value"": 275.79, ""unit"": ""bar""}",within tolerance,113722,96000,1587,12236,9,21
+Qwen/Qwen3.8-27B-FP8,H1,spe9-pressure-decline,medium,True,"{""value"": 85.25, ""unit"": ""bar""}",within tolerance,120758,101600,2220,13590,9,24
+Qwen/Qwen3.8-27B-FP8,H1,spe9-producers-on-bhp-final,hard,True,"{""value"": 24, ""unit"": ""producers""}",within tolerance,94674,79200,1483,13421,7,24
+Qwen/Qwen3.8-27B-FP8,H2,co2-bhp-end-of-injection,easy,True,"{""value"": 167.32, ""unit"": ""bar""}",within tolerance,52114,40000,620,14027,4,14
+Qwen/Qwen3.8-27B-FP8,H2,co2-dissolved-fraction-end-of-injection,medium,True,"{""value"": 16.27, ""unit"": ""%""}",within tolerance,146449,124000,2511,16726,10,29
+Qwen/Qwen3.8-27B-FP8,H2,co2-injection-rate,easy,True,"{""value"": 59.03, ""unit"": ""kg/day""}",within tolerance,52337,40000,1380,14066,4,18
+Qwen/Qwen3.8-27B-FP8,H2,co2-max-gas-saturation-end-of-injection,easy,True,"{""value"": 1.0, ""unit"": ""dimensionless fraction""}",within tolerance,82016,66400,2217,15054,6,27
+Qwen/Qwen3.8-27B-FP8,H2,co2-residual-fraction-final,medium,True,"{""value"": 16.86, ""unit"": ""%""}",within tolerance,81659,66400,1694,14933,6,21
+Qwen/Qwen3.8-27B-FP8,H2,co2-total-injected,easy,True,"{""value"": 538.65, ""unit"": ""tonnes""}",within tolerance,90787,75200,1815,13859,6,24
+Qwen/Qwen3.8-27B-FP8,H2,ens-most-leakage-scenario,hard,True,"{""choice"": ""scenario_09""}",match,96698,75200,2041,21213,6,24
+Qwen/Qwen3.8-27B-FP8,H2,ens-most-stored-within-pressure-limit,hard,True,"{""choice"": ""scenario_07""}",match,153737,128800,2812,20834,8,34
+Qwen/Qwen3.8-27B-FP8,H2,ens-rate-effect-on-leakage,hard,True,"{""value"": 22.26, ""unit"": ""percentage points""}",within tolerance,107737,89600,2059,14882,7,23
+Qwen/Qwen3.8-27B-FP8,H2,ens-scenarios-within-pressure-limit,hard,True,"{""value"": 8, ""unit"": ""scenarios""}",within tolerance,109497,80000,2156,22439,6,47
+Qwen/Qwen3.8-27B-FP8,H2,co2-leakage-fraction-final,hard,True,"{""value"": 31.1, ""unit"": ""%""}",within tolerance,197729,166400,5555,22371,12,60
+Qwen/Qwen3.8-27B-FP8,H2,co2-leakage-onset,hard,True,"{""value"": 39, ""unit"": ""years""}",within tolerance,152226,128800,4391,17564,10,42
+Qwen/Qwen3.8-27B-FP8,H2,co2-mass-in-upper-layer-end-of-injection,medium,False,"{""value"": 419.36, ""unit"": ""tonnes""}",expected 412.269 t,356379,314400,15362,23605,20,137
+Qwen/Qwen3.8-27B-FP8,H2,co2-mobile-fraction-final,medium,True,"{""value"": 52.0, ""unit"": ""%""}",within tolerance,93898,76000,2257,17602,7,43
+Qwen/Qwen3.8-27B-FP8,H2,co2-peak-pressure-rise-during-injection,medium,True,"{""value"": 0.3322, ""unit"": ""bar""}",within tolerance,212151,184000,3755,17206,14,43
+Qwen/Qwen3.8-27B-FP8,H2,egg-field-oil-rate-final,easy,True,"{""value"": 15.934511440005975, ""unit"": ""m^3/day""}",within tolerance,63131,50400,1169,13808,4,18
+Qwen/Qwen3.8-27B-FP8,H2,egg-first-breakthrough-well,medium,True,"{""choice"": ""PROD2""}",match,66076,52000,1240,14587,5,16
+Qwen/Qwen3.8-27B-FP8,H2,egg-max-injector-bhp,easy,True,"{""value"": 412.52, ""unit"": ""bar""}",within tolerance,65297,52000,1080,14327,5,17
+Qwen/Qwen3.8-27B-FP8,H2,egg-number-of-wells,easy,True,"{""value"": 12, ""unit"": ""wells""}",within tolerance,22891,15200,177,12112,1,9
+Qwen/Qwen3.8-27B-FP8,H2,egg-prod2-final-water-cut,easy,True,"{""value"": 97.35, ""unit"": ""%""}",within tolerance,37197,27200,484,13358,3,13
+Qwen/Qwen3.8-27B-FP8,H2,egg-average-pressure-final,medium,True,"{""value"": 401.4, ""unit"": ""bar""}",within tolerance,47825,37600,565,12605,3,13
+Qwen/Qwen3.8-27B-FP8,H2,egg-cumulative-oil,medium,True,"{""value"": 496953.12, ""unit"": ""m^3""}",within tolerance,263176,227200,4778,29737,11,49
+Qwen/Qwen3.8-27B-FP8,H2,egg-first-breakthrough-time,medium,True,"{""value"": 195, ""unit"": ""days""}",within tolerance,52421,40000,1069,14471,4,29
+Qwen/Qwen3.8-27B-FP8,H2,egg-mass-conserved,hard,True,"{""choice"": ""yes""}",match,309508,268800,7169,28014,15,75
+Qwen/Qwen3.8-27B-FP8,H2,egg-recovery-factor,hard,True,"{""value"": 58.11, ""unit"": ""%""}",within tolerance,315866,279200,6370,19027,19,64
+Qwen/Qwen3.8-27B-FP8,H2,egg-top-oil-producer,medium,True,"{""choice"": ""PROD2""}",match,126654,107200,1796,14274,10,25
+Qwen/Qwen3.8-27B-FP8,H2,norne-field-oil-rate-final,easy,True,"{""value"": 7750, ""unit"": ""standard cubic metres per day""}",within tolerance,80492,64800,998,15069,5,23
+Qwen/Qwen3.8-27B-FP8,H2,norne-peak-field-oil-rate,medium,True,"{""value"": 34544, ""unit"": ""m^3/day""}",within tolerance,134958,112800,3086,17798,9,42
+Qwen/Qwen3.8-27B-FP8,H2,norne-top-oil-producer,medium,True,"{""choice"": ""B-2H""}",match,50252,38400,1349,13711,3,25
+Qwen/Qwen3.8-27B-FP8,H2,norne-water-injected,medium,False,"{""value"": 27443665.13, ""unit"": ""m^3""}",expected 1.02818e+08 m3,114978,96000,2099,16230,8,30
+Qwen/Qwen3.8-27B-FP8,H2,norne-active-wells-final,hard,True,"{""value"": 16, ""unit"": ""wells""}",within tolerance,117278,97600,2646,17089,8,36
+Qwen/Qwen3.8-27B-FP8,H2,norne-field-water-cut-final,hard,False,"{""value"": 10.29, ""unit"": ""percent""}",expected 64.7638 %,225278,195200,3944,20482,14,65
+Qwen/Qwen3.8-27B-FP8,H2,norne-pressure-change,hard,True,"{""value"": 26.0, ""unit"": ""bar""}",within tolerance,128868,108800,2358,16005,9,31
+Qwen/Qwen3.8-27B-FP8,H2,spe9-cumulative-gas,medium,True,"{""value"": 2170104484.5, ""unit"": ""m^3 (standard)""}",within tolerance,397663,351200,9231,31699,20,104
+Qwen/Qwen3.8-27B-FP8,H2,spe9-field-gor-final,medium,True,"{""value"": 995.71, ""unit"": ""sm3/sm3""}",within tolerance,219830,190400,3335,17753,14,43
+Qwen/Qwen3.8-27B-FP8,H2,spe9-field-oil-rate-final,easy,True,"{""value"": 1836.77, ""unit"": ""scm^3/day""}",within tolerance,274366,236800,5124,27265,17,60
+Qwen/Qwen3.8-27B-FP8,H2,spe9-gor-doubling-time,hard,True,"{""value"": 170, ""unit"": ""days""}",within tolerance,92849,76800,2480,14727,6,28
+Qwen/Qwen3.8-27B-FP8,H2,spe9-injector-bhp-final,easy,True,"{""value"": 275.79, ""unit"": ""bar""}",within tolerance,36167,26400,480,12873,2,16
+Qwen/Qwen3.8-27B-FP8,H2,spe9-pressure-decline,medium,True,"{""value"": 85.248, ""unit"": ""bar""}",within tolerance,89385,73600,1220,13710,6,18
+Qwen/Qwen3.8-27B-FP8,H2,spe9-producers-on-bhp-final,hard,True,"{""value"": 24, ""unit"": ""producers""}",within tolerance,81406,66400,1498,14803,6,25
+Qwen/Qwen3.8-27B-FP8,H0,co2-bhp-end-of-injection,easy,True,"{""value"": 167.32, ""unit"": ""bar""}",within tolerance,86956,39200,1229,39921,7,23
+Qwen/Qwen3.8-27B-FP8,H0,co2-injection-rate,easy,True,"{""value"": 59.03, ""unit"": ""kg/day""}",within tolerance,157986,113600,1231,39608,5,24
+Qwen/Qwen3.8-27B-FP8,H0,co2-max-gas-saturation-end-of-injection,easy,False,,error: ContextWindowExceeded,1362,0,141,756,0,17
+Qwen/Qwen3.8-27B-FP8,H0,co2-residual-fraction-final,medium,True,"{""value"": 16.86, ""unit"": ""%""}",within tolerance,711356,646400,5964,44927,18,62
+Qwen/Qwen3.8-27B-FP8,H0,co2-total-injected,easy,True,"{""value"": 538.65, ""unit"": ""tonnes""}",within tolerance,23902,9600,1869,4819,8,26
+Qwen/Qwen3.8-27B-FP8,H0,ens-most-leakage-scenario,hard,True,"{""choice"": ""scenario_09""}",match,19566,7200,1949,4044,8,27
+Qwen/Qwen3.8-27B-FP8,H0,ens-most-stored-within-pressure-limit,hard,False,,error: ContextWindowExceeded,2347,0,295,922,0,18
+Qwen/Qwen3.8-27B-FP8,H0,ens-rate-effect-on-leakage,hard,True,"{""value"": 22.26, ""unit"": ""percentage points""}",within tolerance,369251,302400,1844,56443,10,32
+Qwen/Qwen3.8-27B-FP8,H0,ens-scenarios-within-pressure-limit,hard,False,"{""value"": 3, ""unit"": ""scenarios""}",expected 8 1,15209,4000,1538,3709,7,34
+Qwen/Qwen3.8-27B-FP8,H0,co2-leakage-fraction-final,hard,True,"{""value"": 31.1, ""unit"": ""%""}",within tolerance,249176,159200,2514,80844,8,37
+Qwen/Qwen3.8-27B-FP8,H0,co2-leakage-onset,hard,False,,error: ContextWindowExceeded,1364,0,205,753,0,18
+Qwen/Qwen3.8-27B-FP8,H0,co2-mass-in-upper-layer-end-of-injection,medium,False,"{""value"": 2271.4, ""unit"": ""tonnes""}",expected 412.269 t,54306,33600,6172,7633,14,62
+Qwen/Qwen3.8-27B-FP8,H0,co2-mobile-fraction-final,medium,False,,error: ContextWindowExceeded,4113,0,386,1593,0,43
+Qwen/Qwen3.8-27B-FP8,H0,co2-peak-pressure-rise-during-injection,medium,False,"{""value"": 9.5, ""unit"": ""bar""}",expected 0.332228 bar,67476,48000,1857,9282,9,27
+Qwen/Qwen3.8-27B-FP8,H0,egg-field-oil-rate-final,easy,True,"{""value"": 15.9345, ""unit"": ""m^3/day""}",within tolerance,9931,1600,1066,2364,7,19
+Qwen/Qwen3.8-27B-FP8,H0,egg-first-breakthrough-well,medium,True,"{""choice"": ""PROD2""}",match,9368,1600,907,2539,5,17
+Qwen/Qwen3.8-27B-FP8,H0,egg-max-injector-bhp,easy,True,"{""value"": 412.52, ""unit"": ""bar""}",within tolerance,7628,800,873,2279,5,16
+Qwen/Qwen3.8-27B-FP8,H0,egg-number-of-wells,easy,True,"{""value"": 12, ""unit"": ""wells""}",within tolerance,2066,0,249,821,2,8
+Qwen/Qwen3.8-27B-FP8,H0,egg-prod2-final-water-cut,easy,True,"{""value"": 97.34959343356296, ""unit"": ""%""}",within tolerance,4887,0,530,1732,4,13
+Qwen/Qwen3.8-27B-FP8,H0,egg-average-pressure-final,medium,True,"{""value"": 401.4, ""unit"": ""bar""}",within tolerance,54623,36800,1084,11160,6,61
+Qwen/Qwen3.8-27B-FP8,H0,egg-cumulative-oil,medium,False,,error: ContextWindowExceeded,8842,1600,829,4336,0,44
+Qwen/Qwen3.8-27B-FP8,H0,egg-first-breakthrough-time,medium,True,"{""value"": 195, ""unit"": ""days""}",within tolerance,14168,3200,1499,3294,7,36
+Qwen/Qwen3.8-27B-FP8,H0,egg-mass-conserved,hard,True,"{""choice"": ""yes""}",match,420279,338400,3971,73270,8,48
+Qwen/Qwen3.8-27B-FP8,H0,egg-recovery-factor,hard,True,"{""value"": 58.7, ""unit"": ""%""}",within tolerance,1707413,1531200,8518,156209,18,113
+Qwen/Qwen3.8-27B-FP8,H0,egg-top-oil-producer,medium,False,,error: ContextWindowExceeded,2189,0,285,910,0,38
+Qwen/Qwen3.8-27B-FP8,H0,norne-field-oil-rate-final,easy,True,"{""value"": 7750.33, ""unit"": ""m^3/day""}",within tolerance,8420,800,665,1878,6,15
+Qwen/Qwen3.8-27B-FP8,H0,norne-peak-field-oil-rate,medium,True,"{""value"": 34544, ""unit"": ""m^3/day""}",within tolerance,21832,8000,1858,3809,9,27
+Qwen/Qwen3.8-27B-FP8,H0,norne-top-oil-producer,medium,True,"{""choice"": ""B-2H""}",match,6329,0,851,2280,4,14
+Qwen/Qwen3.8-27B-FP8,H0,norne-water-injected,medium,True,"{""value"": 102715544, ""unit"": ""sm3""}",within tolerance,441943,366400,6214,49847,21,135
+Qwen/Qwen3.8-27B-FP8,H0,norne-active-wells-final,hard,True,"{""value"": 16, ""unit"": ""wells""}",within tolerance,13099,3200,1115,3626,6,21
+Qwen/Qwen3.8-27B-FP8,H0,norne-field-water-cut-final,hard,False,"{""value"": 0.103, ""unit"": ""%""}",expected 64.7638 %,20186,7200,2520,4980,7,53
+Qwen/Qwen3.8-27B-FP8,H0,norne-pressure-change,hard,True,"{""value"": 26.08, ""unit"": ""bar""}",within tolerance,16970,4800,1845,3317,8,34
+Qwen/Qwen3.8-27B-FP8,H0,spe9-cumulative-gas,medium,True,"{""value"": 2167108138, ""unit"": ""standard m^3""}",within tolerance,34272,16800,3357,4146,13,56
+Qwen/Qwen3.8-27B-FP8,H0,spe9-field-gor-final,medium,True,"{""value"": 995.7, ""unit"": ""sm3/sm3""}",within tolerance,155704,108000,2152,39989,7,30
+Qwen/Qwen3.8-27B-FP8,H0,spe9-field-oil-rate-final,easy,True,"{""value"": 1836.77, ""unit"": ""standard m^3/day""}",within tolerance,17613,7200,1401,3518,7,23
+Qwen/Qwen3.8-27B-FP8,H0,spe9-gor-doubling-time,hard,True,"{""value"": 170, ""unit"": ""days""}",within tolerance,20172,7200,2029,5429,8,26
+Qwen/Qwen3.8-27B-FP8,H0,spe9-injector-bhp-final,easy,True,"{""value"": 275.79, ""unit"": ""bar""}",within tolerance,8749,0,817,1725,7,14
+Qwen/Qwen3.8-27B-FP8,H0,spe9-pressure-decline,medium,True,"{""value"": 85.25, ""unit"": ""bar""}",within tolerance,14290,4800,1193,3017,6,18
+Qwen/Qwen3.8-27B-FP8,H0,spe9-producers-on-bhp-final,hard,True,"{""value"": 24, ""unit"": ""wells""}",within tolerance,7714,0,847,2847,5,21
+mistralai/Mistral-Medium-3.5-128B,H1,co2-bhp-end-of-injection,easy,True,"{""value"": 167.32257645431298, ""unit"": ""bar""}",within tolerance,47830,32784,1531,15710,3,41
+mistralai/Mistral-Medium-3.5-128B,H1,co2-dissolved-fraction-end-of-injection,medium,True,"{""value"": 16.272583587676845, ""unit"": ""%""}",within tolerance,698486,628288,4315,70766,14,284
+mistralai/Mistral-Medium-3.5-128B,H1,co2-injection-rate,easy,True,"{""value"": 59.03013698630138, ""unit"": ""kg/day""}",within tolerance,130975,75840,4921,55183,3,132
+mistralai/Mistral-Medium-3.5-128B,H1,co2-max-gas-saturation-end-of-injection,easy,True,"{""value"": 1.0, ""unit"": ""-""}",within tolerance,377760,310032,5932,69052,13,188
+mistralai/Mistral-Medium-3.5-128B,H1,co2-residual-fraction-final,medium,True,"{""value"": 16.8633, ""unit"": ""%""}",within tolerance,244631,213184,1972,31829,9,92
+mistralai/Mistral-Medium-3.5-128B,H1,co2-total-injected,easy,True,"{""value"": 538.65, ""unit"": ""tonnes""}",within tolerance,350850,325824,6079,28760,14,179
+mistralai/Mistral-Medium-3.5-128B,H1,ens-most-leakage-scenario,hard,True,"{""choice"": ""scenario_09""}",match,1276911,1158704,5529,120949,17,252
+mistralai/Mistral-Medium-3.5-128B,H1,ens-most-stored-within-pressure-limit,hard,False,"{""choice"": ""scenario_09""}",expected 'scenario_07',786172,741344,9064,51029,20,350
+mistralai/Mistral-Medium-3.5-128B,H1,ens-rate-effect-on-leakage,hard,True,"{""value"": 22.26256058880922, ""unit"": ""percentage points""}",within tolerance,160740,146288,5862,14887,12,136
+mistralai/Mistral-Medium-3.5-128B,H1,ens-scenarios-within-pressure-limit,hard,False,"{""value"": 3, ""unit"": ""scenarios""}",expected 8 1,503283,470752,4898,34145,17,229
+mistralai/Mistral-Medium-3.5-128B,H1,co2-leakage-fraction-final,hard,True,"{""value"": 31.09598, ""unit"": ""%""}",within tolerance,74790,60624,3013,14965,5,71
+mistralai/Mistral-Medium-3.5-128B,H1,co2-leakage-onset,hard,True,"{""value"": 38.97330595482546, ""unit"": ""year""}",within tolerance,222480,207504,1911,15533,17,55
+mistralai/Mistral-Medium-3.5-128B,H1,co2-mass-in-upper-layer-end-of-injection,medium,False,"{""value"": 2291.947491448963, ""unit"": ""tonnes""}",expected 412.269 t,819430,733424,7691,87035,14,324
+mistralai/Mistral-Medium-3.5-128B,H1,co2-mobile-fraction-final,medium,True,"{""value"": 51.99517, ""unit"": ""%""}",within tolerance,268478,230784,2290,38096,9,163
+mistralai/Mistral-Medium-3.5-128B,H1,co2-peak-pressure-rise-during-injection,medium,True,"{""value"": 0.3322283331901394, ""unit"": ""bar""}",within tolerance,286128,252464,3095,34241,10,154
+mistralai/Mistral-Medium-3.5-128B,H1,egg-field-oil-rate-final,easy,True,"{""value"": 15.934511440005977, ""unit"": ""m^3/day""}",within tolerance,167514,154592,3035,13190,13,77
+mistralai/Mistral-Medium-3.5-128B,H1,egg-first-breakthrough-well,medium,True,"{""choice"": ""PROD2""}",match,68179,56144,1265,12352,5,48
+mistralai/Mistral-Medium-3.5-128B,H1,egg-max-injector-bhp,easy,True,"{""value"": 412.5225064774555, ""unit"": ""bar""}",within tolerance,90383,78608,2500,12175,7,63
+mistralai/Mistral-Medium-3.5-128B,H1,egg-number-of-wells,easy,True,"{""value"": 12, ""unit"": """"}",within tolerance,43534,32304,868,11300,3,27
+mistralai/Mistral-Medium-3.5-128B,H1,egg-prod2-final-water-cut,easy,True,"{""value"": 97.34959343356296, ""unit"": ""%""}",within tolerance,124084,103376,972,20905,6,63
+mistralai/Mistral-Medium-3.5-128B,H1,egg-average-pressure-final,medium,True,"{""value"": 401.4015319494772, ""unit"": ""bar""}",within tolerance,203511,179712,2396,24790,9,129
+mistralai/Mistral-Medium-3.5-128B,H1,egg-cumulative-oil,medium,True,"{""value"": 496953.1245869589, ""unit"": ""m^3""}",within tolerance,252765,238480,9055,15580,19,222
+mistralai/Mistral-Medium-3.5-128B,H1,egg-first-breakthrough-time,medium,True,"{""value"": 195, ""unit"": ""day""}",within tolerance,120999,102064,2839,20070,7,86
+mistralai/Mistral-Medium-3.5-128B,H1,egg-mass-conserved,hard,False,"{""choice"": ""no""}",expected 'yes',459993,436736,4302,24356,21,153
+mistralai/Mistral-Medium-3.5-128B,H1,egg-recovery-factor,hard,True,"{""value"": 58.1284590966963, ""unit"": ""%""}",within tolerance,161844,145680,5532,17314,11,132
+mistralai/Mistral-Medium-3.5-128B,H1,egg-top-oil-producer,medium,True,"{""choice"": ""PROD2""}",match,114849,99504,3799,17480,7,93
+mistralai/Mistral-Medium-3.5-128B,H1,norne-field-oil-rate-final,easy,True,"{""value"": 7750.3314371933775, ""unit"": ""m^3/day""}",within tolerance,372114,357280,9110,15085,29,220
+mistralai/Mistral-Medium-3.5-128B,H1,norne-peak-field-oil-rate,medium,True,"{""value"": 34544.11376832633, ""unit"": ""m^3/day""}",within tolerance,221425,204144,5174,18417,15,124
+mistralai/Mistral-Medium-3.5-128B,H1,norne-top-oil-producer,medium,True,"{""choice"": ""B-2H""}",match,665163,630656,5317,35664,22,225
+mistralai/Mistral-Medium-3.5-128B,H1,norne-water-injected,medium,True,"{""value"": 102818168.6003865, ""unit"": ""m^3""}",within tolerance,426433,392592,5579,35100,14,207
+mistralai/Mistral-Medium-3.5-128B,H1,norne-active-wells-final,hard,True,"{""value"": 16, ""unit"": ""wells""}",within tolerance,67541,55264,1254,12420,5,36
+mistralai/Mistral-Medium-3.5-128B,H1,norne-field-water-cut-final,hard,False,"{""value"": 100, ""unit"": ""%""}",expected 64.7638 %,1297330,1241664,11494,58912,28,399
+mistralai/Mistral-Medium-3.5-128B,H1,norne-pressure-change,hard,True,"{""value"": 26.082467288502528, ""unit"": ""bar""}",within tolerance,376982,337280,2283,40092,11,167
+mistralai/Mistral-Medium-3.5-128B,H1,spe9-cumulative-gas,medium,True,"{""value"": 2167108138.1291227, ""unit"": ""m^3""}",within tolerance,125416,111696,3426,15327,9,83
+mistralai/Mistral-Medium-3.5-128B,H1,spe9-field-gor-final,medium,False,"{""value"": 328.3770622550395, ""unit"": ""sm3/sm3""}",expected 995.713 1,186603,170832,5749,17138,13,135
+mistralai/Mistral-Medium-3.5-128B,H1,spe9-field-oil-rate-final,easy,True,"{""value"": 1836.7685680200284, ""unit"": ""m^3/day""}",within tolerance,194916,178400,5193,17387,14,173
+mistralai/Mistral-Medium-3.5-128B,H1,spe9-gor-doubling-time,hard,True,"{""value"": 170, ""unit"": ""day""}",within tolerance,474080,441968,3466,32521,16,143
+mistralai/Mistral-Medium-3.5-128B,H1,spe9-injector-bhp-final,easy,True,"{""value"": 275.7902917267344, ""unit"": ""bar""}",within tolerance,317688,277984,1625,40027,9,144
+mistralai/Mistral-Medium-3.5-128B,H1,spe9-pressure-decline,medium,True,"{""value"": 84.93109473817707, ""unit"": ""bar""}",within tolerance,418593,378784,2021,40787,12,150
+mistralai/Mistral-Medium-3.5-128B,H1,spe9-producers-on-bhp-final,hard,True,"{""value"": 24, ""unit"": """"}",within tolerance,723592,688160,4412,36840,24,189
+mistralai/Mistral-Medium-3.5-128B,H2,co2-bhp-end-of-injection,easy,True,"{""value"": 167.32257645431298, ""unit"": ""bar""}",within tolerance,151600,123904,2990,28641,6,83
+mistralai/Mistral-Medium-3.5-128B,H2,co2-dissolved-fraction-end-of-injection,medium,True,"{""value"": 16.272583587676845, ""unit"": ""%""}",within tolerance,278253,261280,4001,18254,18,102
+mistralai/Mistral-Medium-3.5-128B,H2,co2-injection-rate,easy,True,"{""value"": 59.03013698630138, ""unit"": ""kg/day""}",within tolerance,71079,52128,1526,19143,4,43
+mistralai/Mistral-Medium-3.5-128B,H2,co2-max-gas-saturation-end-of-injection,easy,True,"{""value"": 1.0, ""unit"": ""-""}",within tolerance,312066,275584,6689,38380,13,229
+mistralai/Mistral-Medium-3.5-128B,H2,co2-residual-fraction-final,medium,True,"{""value"": 16.8633, ""unit"": ""%""}",within tolerance,71111,53072,2235,18800,4,58
+mistralai/Mistral-Medium-3.5-128B,H2,co2-total-injected,easy,True,"{""value"": 538.65, ""unit"": ""tonnes""}",within tolerance,316552,290048,11506,29962,13,260
+mistralai/Mistral-Medium-3.5-128B,H2,ens-most-leakage-scenario,hard,True,"{""choice"": ""scenario_09""}",match,208102,180880,3624,27518,10,140
+mistralai/Mistral-Medium-3.5-128B,H2,ens-most-stored-within-pressure-limit,hard,True,"{""choice"": ""scenario_07""}",match,426270,389840,6264,37709,19,190
+mistralai/Mistral-Medium-3.5-128B,H2,ens-rate-effect-on-leakage,hard,True,"{""value"": 22.26256058880922, ""unit"": ""percentage points""}",within tolerance,174399,156144,4329,20226,10,134
+mistralai/Mistral-Medium-3.5-128B,H2,ens-scenarios-within-pressure-limit,hard,True,"{""value"": 8, ""unit"": """"}",within tolerance,211038,195312,5067,18702,13,139
+mistralai/Mistral-Medium-3.5-128B,H2,co2-leakage-fraction-final,hard,True,"{""value"": 31.096, ""unit"": ""%""}",within tolerance,135229,118000,2370,17823,8,93
+mistralai/Mistral-Medium-3.5-128B,H2,co2-leakage-onset,hard,True,"{""value"": 38.97330595482546, ""unit"": ""year""}",within tolerance,180490,151936,4529,29225,7,111
+mistralai/Mistral-Medium-3.5-128B,H2,co2-mass-in-upper-layer-end-of-injection,medium,False,"{""value"": 432.7873892243005, ""unit"": ""tonne""}",expected 412.269 t,1146700,1105216,34727,47903,37,849
+mistralai/Mistral-Medium-3.5-128B,H2,co2-mobile-fraction-final,medium,True,"{""value"": 52.0, ""unit"": ""%""}",within tolerance,123263,105936,1987,17774,7,101
+mistralai/Mistral-Medium-3.5-128B,H2,co2-peak-pressure-rise-during-injection,medium,True,"{""value"": 0.3322283331901394, ""unit"": ""bar""}",within tolerance,89781,76720,2087,13913,6,54
+mistralai/Mistral-Medium-3.5-128B,H2,egg-field-oil-rate-final,easy,True,"{""value"": 15.934511440005975, ""unit"": ""m^3/day""}",within tolerance,270446,243520,7726,27496,12,266
+mistralai/Mistral-Medium-3.5-128B,H2,egg-first-breakthrough-well,medium,True,"{""choice"": ""PROD2""}",match,142196,122448,2262,20450,8,95
+mistralai/Mistral-Medium-3.5-128B,H2,egg-max-injector-bhp,easy,True,"{""value"": 412.5225064774555, ""unit"": ""bar""}",within tolerance,265119,239200,4755,26839,12,196
+mistralai/Mistral-Medium-3.5-128B,H2,egg-number-of-wells,easy,True,"{""value"": 12, ""unit"": """"}",within tolerance,80652,64448,1020,16275,5,61
+mistralai/Mistral-Medium-3.5-128B,H2,egg-prod2-final-water-cut,easy,True,"{""value"": 97.34959343356296, ""unit"": ""%""}",within tolerance,93652,75648,1685,18375,6,50
+mistralai/Mistral-Medium-3.5-128B,H2,egg-average-pressure-final,medium,True,"{""value"": 401.4015319494772, ""unit"": ""bar""}",within tolerance,95811,76256,2171,20212,6,60
+mistralai/Mistral-Medium-3.5-128B,H2,egg-cumulative-oil,medium,True,,within tolerance,646001,620224,11135,30233,28,302
+mistralai/Mistral-Medium-3.5-128B,H2,egg-first-breakthrough-time,medium,True,"{""value"": 195.0, ""unit"": ""day""}",within tolerance,157745,137520,3275,20261,9,126
+mistralai/Mistral-Medium-3.5-128B,H2,egg-mass-conserved,hard,True,"{""choice"": ""yes""}",match,321586,302800,10010,21288,20,225
+mistralai/Mistral-Medium-3.5-128B,H2,egg-recovery-factor,hard,False,"{""value"": 59.39, ""unit"": ""%""}",expected 58.1285 %,225201,206064,5256,21488,13,121
+mistralai/Mistral-Medium-3.5-128B,H2,egg-top-oil-producer,medium,True,"{""choice"": ""PROD2""}",match,174913,156112,3569,19409,10,122
+mistralai/Mistral-Medium-3.5-128B,H2,norne-field-oil-rate-final,easy,True,"{""value"": 7750.3314371933775, ""unit"": ""m^3/day""}",within tolerance,279448,255408,4966,26088,13,128
+mistralai/Mistral-Medium-3.5-128B,H2,norne-peak-field-oil-rate,medium,True,"{""value"": 34544.11376832633, ""unit"": ""m^3/day""}",within tolerance,98962,85616,2947,14705,7,72
+mistralai/Mistral-Medium-3.5-128B,H2,norne-top-oil-producer,medium,True,"{""choice"": ""B-2H""}",match,224820,205072,5070,20838,14,128
+mistralai/Mistral-Medium-3.5-128B,H2,norne-water-injected,medium,True,"{""value"": 102818168.60038649, ""unit"": ""m^3""}",within tolerance,729049,692240,11893,40140,25,349
+mistralai/Mistral-Medium-3.5-128B,H2,norne-active-wells-final,hard,True,"{""value"": 16, ""unit"": ""-""}",within tolerance,123619,110096,3539,13976,9,88
+mistralai/Mistral-Medium-3.5-128B,H2,norne-field-water-cut-final,hard,True,"{""value"": 64.76375778173907, ""unit"": ""%""}",within tolerance,248577,230976,5932,18596,17,167
+mistralai/Mistral-Medium-3.5-128B,H2,norne-pressure-change,hard,True,"{""value"": 26.082467288502926, ""unit"": ""bar""}",within tolerance,197108,180512,2481,17271,12,97
+mistralai/Mistral-Medium-3.5-128B,H2,spe9-cumulative-gas,medium,True,"{""value"": 2170104484.5326376, ""unit"": ""m^3""}",within tolerance,477288,456336,7944,25681,24,206
+mistralai/Mistral-Medium-3.5-128B,H2,spe9-field-gor-final,medium,True,"{""value"": 995.7130023292594, ""unit"": ""sm3/sm3""}",within tolerance,261781,244432,5375,19900,16,128
+mistralai/Mistral-Medium-3.5-128B,H2,spe9-field-oil-rate-final,easy,True,"{""value"": 1836.7685680200284, ""unit"": ""m^3/day""}",within tolerance,248427,228112,4556,21174,14,143
+mistralai/Mistral-Medium-3.5-128B,H2,spe9-gor-doubling-time,hard,True,"{""value"": 170, ""unit"": ""day""}",within tolerance,188537,164448,4537,25155,10,172
+mistralai/Mistral-Medium-3.5-128B,H2,spe9-injector-bhp-final,easy,True,"{""value"": 275.7902917267344, ""unit"": ""bar""}",within tolerance,104508,92496,1445,12343,8,39
+mistralai/Mistral-Medium-3.5-128B,H2,spe9-pressure-decline,medium,True,"{""value"": 84.93109473817707, ""unit"": ""bar""}",within tolerance,83379,70672,2213,13155,6,62
+mistralai/Mistral-Medium-3.5-128B,H2,spe9-producers-on-bhp-final,hard,True,"{""value"": 24, ""unit"": ""producers""}",within tolerance,89296,75264,3316,14941,6,86
+mistralai/Mistral-Medium-3.5-128B,H0,co2-bhp-end-of-injection,easy,True,"{""value"": 167.32257645431298, ""unit"": ""bar""}",within tolerance,25982,23744,6895,3543,13,150
+mistralai/Mistral-Medium-3.5-128B,H0,co2-dissolved-fraction-end-of-injection,medium,False,,error: ContextWindowExceeded,50294,33456,1350,17391,0,110
+mistralai/Mistral-Medium-3.5-128B,H0,co2-injection-rate,easy,True,"{""value"": 59.03013698630138, ""unit"": ""kg/day""}",within tolerance,167231,118800,4154,48742,6,133
+mistralai/Mistral-Medium-3.5-128B,H0,co2-max-gas-saturation-end-of-injection,easy,True,"{""value"": 1.0, ""unit"": ""-""}",within tolerance,160030,148400,3111,12517,15,100
+mistralai/Mistral-Medium-3.5-128B,H0,co2-residual-fraction-final,medium,False,"{""value"": 65.01, ""unit"": ""%""}",expected 16.8633 %,400405,381248,16793,23107,31,392
+mistralai/Mistral-Medium-3.5-128B,H0,co2-total-injected,easy,True,"{""value"": 538.65, ""unit"": ""tonnes""}",within tolerance,320194,240720,5715,80013,7,160
+mistralai/Mistral-Medium-3.5-128B,H0,ens-most-leakage-scenario,hard,True,"{""choice"": ""scenario_09""}",match,188276,136400,4070,53189,10,739
+mistralai/Mistral-Medium-3.5-128B,H0,ens-most-stored-within-pressure-limit,hard,False,"{""choice"": ""scenario_01""}",expected 'scenario_07',442269,417392,6776,26618,21,210
+mistralai/Mistral-Medium-3.5-128B,H0,ens-rate-effect-on-leakage,hard,True,"{""value"": 22.2626, ""unit"": ""percentage points""}",within tolerance,259024,236032,3473,23649,14,145
+mistralai/Mistral-Medium-3.5-128B,H0,ens-scenarios-within-pressure-limit,hard,True,"{""value"": 8, ""unit"": """"}",within tolerance,19904,17168,3045,2779,13,86
+mistralai/Mistral-Medium-3.5-128B,H0,co2-leakage-fraction-final,hard,True,"{""value"": 31.096, ""unit"": ""%""}",within tolerance,408030,292528,3897,116249,13,170
+mistralai/Mistral-Medium-3.5-128B,H0,co2-leakage-onset,hard,True,"{""value"": 38.97330595482546, ""unit"": ""year""}",within tolerance,89486,83056,6823,7387,29,154
+mistralai/Mistral-Medium-3.5-128B,H0,co2-mass-in-upper-layer-end-of-injection,medium,False,"{""value"": 15.875057096775421, ""unit"": ""tonnes""}",expected 412.269 t,296005,271408,19812,26090,16,496
+mistralai/Mistral-Medium-3.5-128B,H0,co2-mobile-fraction-final,medium,False,"{""value"": 68.85847, ""unit"": ""%""}",expected 51.9952 %,627993,600928,11802,30412,28,407
+mistralai/Mistral-Medium-3.5-128B,H0,co2-peak-pressure-rise-during-injection,medium,False,,error: ContextWindowExceeded,21882,11872,745,10355,0,53
+mistralai/Mistral-Medium-3.5-128B,H0,egg-field-oil-rate-final,easy,True,"{""value"": 15.934511440005977, ""unit"": ""cubic metres per day""}",within tolerance,88718,81072,6485,9350,16,144
+mistralai/Mistral-Medium-3.5-128B,H0,egg-first-breakthrough-well,medium,True,"{""choice"": ""PROD2""}",match,76253,65328,1550,11593,8,67
+mistralai/Mistral-Medium-3.5-128B,H0,egg-max-injector-bhp,easy,True,"{""value"": 412.5225064774555, ""unit"": ""bar""}",within tolerance,8944,6704,2526,2525,6,60
+mistralai/Mistral-Medium-3.5-128B,H0,egg-number-of-wells,easy,True,"{""value"": 12, ""unit"": """"}",within tolerance,2048,1008,545,1208,2,17
+mistralai/Mistral-Medium-3.5-128B,H0,egg-prod2-final-water-cut,easy,True,"{""value"": 97.34959343356296, ""unit"": ""%""}",within tolerance,64831,54336,1099,11113,7,63
+mistralai/Mistral-Medium-3.5-128B,H0,egg-average-pressure-final,medium,True,"{""value"": 401.4015319494772, ""unit"": ""bar""}",within tolerance,71027,58400,2650,13052,7,95
+mistralai/Mistral-Medium-3.5-128B,H0,egg-cumulative-oil,medium,True,"{""value"": 496953.1245869592, ""unit"": ""m^3""}",within tolerance,147798,134640,4193,14798,13,729
+mistralai/Mistral-Medium-3.5-128B,H0,egg-first-breakthrough-time,medium,True,"{""value"": 195, ""unit"": ""day""}",within tolerance,103910,91440,1668,13251,10,86
+mistralai/Mistral-Medium-3.5-128B,H0,egg-mass-conserved,hard,True,"{""choice"": ""yes""}",match,726363,696656,14879,35285,28,384
+mistralai/Mistral-Medium-3.5-128B,H0,egg-recovery-factor,hard,True,"{""value"": 58.1284590966963, ""unit"": ""%""}",within tolerance,72362,64624,7236,9736,13,159
+mistralai/Mistral-Medium-3.5-128B,H0,egg-top-oil-producer,medium,True,"{""choice"": ""PROD2""}",match,9608,7728,2438,2161,8,56
+mistralai/Mistral-Medium-3.5-128B,H0,norne-field-oil-rate-final,easy,True,"{""value"": 7750.3314371933775, ""unit"": ""m^3/day""}",within tolerance,242767,229456,4000,14356,21,127
+mistralai/Mistral-Medium-3.5-128B,H0,norne-peak-field-oil-rate,medium,True,"{""value"": 34544.11376832633, ""unit"": ""m^3/day""}",within tolerance,319624,293248,3919,28032,14,201
+mistralai/Mistral-Medium-3.5-128B,H0,norne-top-oil-producer,medium,True,"{""choice"": ""B-2H""}",match,181270,159392,4639,23201,12,136
+mistralai/Mistral-Medium-3.5-128B,H0,norne-water-injected,medium,True,"{""value"": 102818168.6003865, ""unit"": ""standard cubic metres""}",within tolerance,130963,124160,19302,8062,37,398
+mistralai/Mistral-Medium-3.5-128B,H0,norne-active-wells-final,hard,True,"{""value"": 16, ""unit"": ""wells""}",within tolerance,124451,112928,2348,12303,12,91
+mistralai/Mistral-Medium-3.5-128B,H0,norne-field-water-cut-final,hard,True,"{""value"": 64.76375778173907, ""unit"": ""%""}",within tolerance,62550,53648,7508,9345,21,801
+mistralai/Mistral-Medium-3.5-128B,H0,norne-pressure-change,hard,True,"{""value"": 26.082467288502528, ""unit"": ""bar""}",within tolerance,98915,87840,3371,11448,10,104
+mistralai/Mistral-Medium-3.5-128B,H0,spe9-cumulative-gas,medium,True,"{""value"": 2170104484.5326385, ""unit"": ""m^3""}",within tolerance,247854,230880,10121,18562,20,230
+mistralai/Mistral-Medium-3.5-128B,H0,spe9-field-gor-final,medium,True,"{""value"": 995.7130023292594, ""unit"": ""sm3/sm3""}",within tolerance,41164,38256,5962,3759,20,133
+mistralai/Mistral-Medium-3.5-128B,H0,spe9-field-oil-rate-final,easy,True,"{""value"": 1836.768568020028, ""unit"": ""Sm\u00b3/day""}",within tolerance,43814,35712,8114,9092,11,178
+mistralai/Mistral-Medium-3.5-128B,H0,spe9-gor-doubling-time,hard,True,"{""value"": 170.0, ""unit"": ""day""}",within tolerance,178198,162944,5273,16465,16,153
+mistralai/Mistral-Medium-3.5-128B,H0,spe9-injector-bhp-final,easy,True,"{""value"": 275.7902917267344, ""unit"": ""bar""}",within tolerance,6458,4544,1439,2265,4,36
+mistralai/Mistral-Medium-3.5-128B,H0,spe9-pressure-decline,medium,True,"{""value"": 85.2477484463441, ""unit"": ""bar""}",within tolerance,120404,109216,2931,11699,12,101
+mistralai/Mistral-Medium-3.5-128B,H0,spe9-producers-on-bhp-final,hard,True,"{""value"": 24, ""unit"": """"}",within tolerance,88596,74384,4081,14852,8,130
+moonshotai/Kimi-K2.6,H1,co2-bhp-end-of-injection,easy,True,"{""value"": 167.32257645431298, ""unit"": ""bar""}",within tolerance,125162,117184,5493,13182,10,299
+moonshotai/Kimi-K2.6,H1,co2-dissolved-fraction-end-of-injection,medium,True,"{""value"": 16.29, ""unit"": ""%""}",within tolerance,270345,258592,14097,16820,21,167
+moonshotai/Kimi-K2.6,H1,co2-injection-rate,easy,True,"{""value"": 59.03, ""unit"": ""kg/day""}",within tolerance,291175,274176,13543,22070,19,169
+moonshotai/Kimi-K2.6,H1,co2-max-gas-saturation-end-of-injection,easy,True,"{""value"": 1.0, ""unit"": """"}",within tolerance,62128,55488,2307,11938,5,35
+moonshotai/Kimi-K2.6,H1,co2-residual-fraction-final,medium,True,"{""value"": 16.86, ""unit"": ""%""}",within tolerance,128093,121056,5424,12181,11,75
+moonshotai/Kimi-K2.6,H1,co2-total-injected,easy,True,"{""value"": 538.65, ""unit"": ""tonnes""}",within tolerance,112129,104320,7288,13073,9,84
+moonshotai/Kimi-K2.6,H1,ens-most-leakage-scenario,hard,True,"{""choice"": ""scenario_09""}",match,224008,213504,4095,15609,18,177
+moonshotai/Kimi-K2.6,H1,ens-most-stored-within-pressure-limit,hard,True,"{""choice"": ""scenario_07""}",match,264280,239296,5138,30152,12,77
+moonshotai/Kimi-K2.6,H1,ens-rate-effect-on-leakage,hard,True,"{""value"": 22.26, ""unit"": ""percentage points""}",within tolerance,171803,160832,4879,16165,12,203
+moonshotai/Kimi-K2.6,H1,ens-scenarios-within-pressure-limit,hard,True,"{""value"": 8, ""unit"": ""scenarios""}",within tolerance,210774,191232,3977,19265,14,81
+moonshotai/Kimi-K2.6,H1,co2-leakage-fraction-final,hard,True,"{""value"": 31.09597965177277, ""unit"": ""%""}",within tolerance,66972,59456,2435,12802,5,33
+moonshotai/Kimi-K2.6,H1,co2-leakage-onset,hard,True,"{""value"": 38.88, ""unit"": ""yr""}",within tolerance,306305,291200,21401,20096,21,221
+moonshotai/Kimi-K2.6,H1,co2-mass-in-upper-layer-end-of-injection,medium,True,"{""value"": 412.27, ""unit"": ""tonnes""}",within tolerance,80998,72576,5741,13713,6,64
+moonshotai/Kimi-K2.6,H1,co2-mobile-fraction-final,medium,True,"{""value"": 51.99517410851311, ""unit"": ""%""}",within tolerance,156759,145152,3291,16786,12,65
+moonshotai/Kimi-K2.6,H1,co2-peak-pressure-rise-during-injection,medium,True,"{""value"": 0.3322283331901394, ""unit"": ""bar""}",within tolerance,341758,289088,4669,57871,10,68
+moonshotai/Kimi-K2.6,H1,egg-field-oil-rate-final,easy,True,"{""value"": 15.934511440005975, ""unit"": ""m\u00b3/day""}",within tolerance,123292,112992,3739,15453,9,182
+moonshotai/Kimi-K2.6,H1,egg-first-breakthrough-well,medium,True,"{""choice"": ""PROD2""}",match,60722,55040,1331,10996,5,21
+moonshotai/Kimi-K2.6,H1,egg-max-injector-bhp,easy,True,"{""value"": 412.5225064774555, ""unit"": ""bar""}",within tolerance,68851,63712,867,10456,6,23
+moonshotai/Kimi-K2.6,H1,egg-number-of-wells,easy,True,"{""value"": 12, ""unit"": ""wells""}",within tolerance,37632,33248,701,9701,3,14
+moonshotai/Kimi-K2.6,H1,egg-prod2-final-water-cut,easy,True,"{""value"": 97.35, ""unit"": ""percent""}",within tolerance,57166,52672,1079,9783,5,25
+moonshotai/Kimi-K2.6,H1,egg-average-pressure-final,medium,True,"{""value"": 401.4015319494772, ""unit"": ""bar""}",within tolerance,93311,86880,2253,11664,8,41
+moonshotai/Kimi-K2.6,H1,egg-cumulative-oil,medium,True,"{""value"": 501870, ""unit"": ""m^3""}",within tolerance,75220,68064,2398,12452,6,46
+moonshotai/Kimi-K2.6,H1,egg-first-breakthrough-time,medium,True,"{""value"": 195.0, ""unit"": ""days""}",within tolerance,60058,54272,1975,11107,5,44
+moonshotai/Kimi-K2.6,H1,egg-mass-conserved,hard,True,"{""choice"": ""yes""}",match,114879,105568,6784,14536,9,94
+moonshotai/Kimi-K2.6,H1,egg-recovery-factor,hard,True,"{""value"": 58.74030325979492, ""unit"": ""%""}",within tolerance,184178,172960,5647,16374,14,81
+moonshotai/Kimi-K2.6,H1,egg-top-oil-producer,medium,True,"{""choice"": ""PROD2""}",match,139620,127424,3472,17340,10,158
+moonshotai/Kimi-K2.6,H1,norne-field-oil-rate-final,easy,True,"{""value"": 7750.3314371933775, ""unit"": ""m\u00b3/day""}",within tolerance,198416,178112,6113,25468,12,281
+moonshotai/Kimi-K2.6,H1,norne-peak-field-oil-rate,medium,True,"{""value"": 34544.11376832633, ""unit"": ""Sm\u00b3/day""}",within tolerance,332390,296736,3041,40897,12,125
+moonshotai/Kimi-K2.6,H1,norne-top-oil-producer,medium,True,"{""choice"": ""B-2H""}",match,405653,387328,3982,23300,21,135
+moonshotai/Kimi-K2.6,H1,norne-water-injected,medium,True,"{""value"": 102818169, ""unit"": ""Sm\u00b3""}",within tolerance,322695,304480,18434,23293,19,219
+moonshotai/Kimi-K2.6,H1,norne-active-wells-final,hard,True,"{""value"": 16, ""unit"": ""wells""}",within tolerance,103207,96032,2820,12436,9,43
+moonshotai/Kimi-K2.6,H1,norne-field-water-cut-final,hard,True,"{""value"": 64.76375778173907, ""unit"": ""%""}",within tolerance,119943,111552,3534,13611,10,60
+moonshotai/Kimi-K2.6,H1,norne-pressure-change,hard,True,"{""value"": 26.08246728850253, ""unit"": ""bar""}",within tolerance,115716,104672,3117,16313,8,1250
+moonshotai/Kimi-K2.6,H1,spe9-cumulative-gas,medium,True,"{""value"": 2167108138.129123, ""unit"": ""standard cubic metres""}",within tolerance,188761,178976,6645,14933,15,97
+moonshotai/Kimi-K2.6,H1,spe9-field-gor-final,medium,True,"{""value"": 995.7130023292594, ""unit"": ""sm3/sm3""}",within tolerance,153128,140832,7154,17467,10,101
+moonshotai/Kimi-K2.6,H1,spe9-field-oil-rate-final,easy,True,"{""value"": 1836.768568020028, ""unit"": ""Sm\u00b3/day""}",within tolerance,91863,85600,2625,11508,8,40
+moonshotai/Kimi-K2.6,H1,spe9-gor-doubling-time,hard,True,"{""value"": 170, ""unit"": ""days""}",within tolerance,146952,132800,2639,19422,8,71
+moonshotai/Kimi-K2.6,H1,spe9-injector-bhp-final,easy,True,"{""value"": 275.7902917267344, ""unit"": ""bar""}",within tolerance,58845,53728,1444,10399,5,28
+moonshotai/Kimi-K2.6,H1,spe9-pressure-decline,medium,True,"{""value"": 85.2477484463441, ""unit"": ""bar""}",within tolerance,346719,328608,6408,23189,17,128
+moonshotai/Kimi-K2.6,H1,spe9-producers-on-bhp-final,hard,True,"{""value"": 24, ""unit"": ""producers""}",within tolerance,82600,76032,1356,11829,7,28
+moonshotai/Kimi-K2.6,H2,co2-bhp-end-of-injection,easy,True,"{""value"": 167.32257645431298, ""unit"": ""bar""}",within tolerance,51273,45472,2786,11230,4,48
+moonshotai/Kimi-K2.6,H2,co2-dissolved-fraction-end-of-injection,medium,True,"{""value"": 16.27, ""unit"": ""%""}",within tolerance,53948,47520,1670,11877,4,35
+moonshotai/Kimi-K2.6,H2,co2-injection-rate,easy,True,"{""value"": 59.0301, ""unit"": ""kg/day""}",within tolerance,198847,180832,8511,23318,12,108
+moonshotai/Kimi-K2.6,H2,co2-max-gas-saturation-end-of-injection,easy,True,"{""value"": 1.0, ""unit"": ""1""}",within tolerance,66653,59776,1849,12291,5,40
+moonshotai/Kimi-K2.6,H2,co2-residual-fraction-final,medium,True,"{""value"": 16.86, ""unit"": ""%""}",within tolerance,75322,68672,2367,12069,6,44
+moonshotai/Kimi-K2.6,H2,co2-total-injected,easy,True,"{""value"": 538.65, ""unit"": ""tonnes""}",within tolerance,42878,36736,1323,11582,3,27
+moonshotai/Kimi-K2.6,H2,ens-most-leakage-scenario,hard,True,"{""choice"": ""scenario_09""}",match,176883,163872,6313,18351,11,150
+moonshotai/Kimi-K2.6,H2,ens-most-stored-within-pressure-limit,hard,True,"{""choice"": ""scenario_07""}",match,153550,142592,4595,16289,11,67
+moonshotai/Kimi-K2.6,H2,ens-rate-effect-on-leakage,hard,True,"{""value"": 22.26, ""unit"": ""percentage points""}",within tolerance,32161,26016,1968,11635,2,34
+moonshotai/Kimi-K2.6,H2,ens-scenarios-within-pressure-limit,hard,True,"{""value"": 8, ""unit"": ""scenarios""}",within tolerance,99659,91904,2489,12960,8,60
+moonshotai/Kimi-K2.6,H2,co2-leakage-fraction-final,hard,True,"{""value"": 31.1, ""unit"": ""%""}",within tolerance,67286,60480,2050,12208,5,35
+moonshotai/Kimi-K2.6,H2,co2-leakage-onset,hard,True,"{""value"": 38.97, ""unit"": ""years""}",within tolerance,175327,163520,8302,17150,12,120
+moonshotai/Kimi-K2.6,H2,co2-mass-in-upper-layer-end-of-injection,medium,True,"{""value"": 412.27, ""unit"": ""tonnes""}",within tolerance,110342,98080,5512,17707,7,80
+moonshotai/Kimi-K2.6,H2,co2-mobile-fraction-final,medium,False,,no JSON answer found,310297,293888,5787,21628,17,232
+moonshotai/Kimi-K2.6,H2,co2-peak-pressure-rise-during-injection,medium,True,"{""value"": 0.3322283331901394, ""unit"": ""bar""}",within tolerance,339912,318208,24320,26922,20,299
+moonshotai/Kimi-K2.6,H2,egg-field-oil-rate-final,easy,True,"{""value"": 15.934511440005975, ""unit"": ""m\u00b3/day""}",within tolerance,73595,64992,1212,14056,5,57
+moonshotai/Kimi-K2.6,H2,egg-first-breakthrough-well,medium,True,"{""choice"": ""PROD2""}",match,30728,25376,748,10824,2,20
+moonshotai/Kimi-K2.6,H2,egg-max-injector-bhp,easy,True,"{""value"": 412.52, ""unit"": ""bar""}",within tolerance,42671,36512,1031,11613,3,20
+moonshotai/Kimi-K2.6,H2,egg-number-of-wells,easy,True,"{""value"": 12, ""unit"": ""wells""}",within tolerance,58401,50656,873,13187,4,50
+moonshotai/Kimi-K2.6,H2,egg-prod2-final-water-cut,easy,True,"{""value"": 97.34959343356296, ""unit"": ""%""}",within tolerance,40216,35168,863,10545,3,19
+moonshotai/Kimi-K2.6,H2,egg-average-pressure-final,medium,True,"{""value"": 401.4015319494772, ""unit"": ""bar""}",within tolerance,59745,54656,1478,10527,5,25
+moonshotai/Kimi-K2.6,H2,egg-cumulative-oil,medium,True,"{""value"": 496953.124586959, ""unit"": ""m\u00b3""}",within tolerance,215620,200896,5892,20034,13,141
+moonshotai/Kimi-K2.6,H2,egg-first-breakthrough-time,medium,True,"{""value"": 195.0, ""unit"": ""days""}",within tolerance,107922,100608,2972,12670,9,69
+moonshotai/Kimi-K2.6,H2,egg-mass-conserved,hard,True,"{""choice"": ""yes""}",match,151594,140256,5463,16711,10,114
+moonshotai/Kimi-K2.6,H2,egg-recovery-factor,hard,True,"{""value"": 58.10569933420615, ""unit"": ""%""}",within tolerance,318719,302912,17084,20965,21,234
+moonshotai/Kimi-K2.6,H2,egg-top-oil-producer,medium,True,"{""choice"": ""PROD2""}",match,43190,36640,1575,11989,3,33
+moonshotai/Kimi-K2.6,H2,norne-field-oil-rate-final,easy,True,"{""value"": 7750.3314371933775, ""unit"": ""standard cubic metres per day""}",within tolerance,90033,82784,2865,12666,8,77
+moonshotai/Kimi-K2.6,H2,norne-peak-field-oil-rate,medium,True,"{""value"": 34544.11376832633, ""unit"": ""m^3/day""}",within tolerance,88101,78080,4454,15429,6,71
+moonshotai/Kimi-K2.6,H2,norne-top-oil-producer,medium,True,"{""choice"": ""B-2H""}",match,54100,47136,1661,12409,4,33
+moonshotai/Kimi-K2.6,H2,norne-water-injected,medium,True,"{""value"": 102818168.60038657, ""unit"": ""standard cubic metres""}",within tolerance,325478,311328,13973,19314,23,195
+moonshotai/Kimi-K2.6,H0,co2-bhp-end-of-injection,easy,True,"{""value"": 167.32257645431298, ""unit"": ""bar""}",within tolerance,11922,9376,1731,2725,8,41
+moonshotai/Kimi-K2.6,H0,co2-dissolved-fraction-end-of-injection,medium,True,"{""value"": 16.27, ""unit"": ""%""}",within tolerance,14051,10624,2598,3663,6,71
+moonshotai/Kimi-K2.6,H0,co2-injection-rate,easy,True,"{""value"": 59.03, ""unit"": ""kg/day""}",within tolerance,22581,18304,6682,4473,7,102
+moonshotai/Kimi-K2.6,H0,co2-max-gas-saturation-end-of-injection,easy,True,"{""value"": 1.0, ""unit"": ""-""}",within tolerance,677508,578176,15237,99413,16,279
+moonshotai/Kimi-K2.6,H0,co2-residual-fraction-final,medium,False,,no JSON answer found,22015,17248,4297,4954,8,111
+moonshotai/Kimi-K2.6,H0,co2-total-injected,easy,True,"{""value"": 538.65, ""unit"": ""tonnes""}",within tolerance,323888,277440,4046,46602,11,100
+moonshotai/Kimi-K2.6,H0,ens-most-leakage-scenario,hard,True,"{""choice"": ""scenario_09""}",match,76720,63136,4033,13804,8,58
+moonshotai/Kimi-K2.6,H0,ens-most-stored-within-pressure-limit,hard,True,"{""choice"": ""scenario_07""}",match,144850,109312,4422,35768,8,67
+moonshotai/Kimi-K2.6,H0,ens-rate-effect-on-leakage,hard,True,"{""value"": 22.26256058880922, ""unit"": ""percentage points""}",within tolerance,35237,31200,5284,4077,15,83
+moonshotai/Kimi-K2.6,H0,ens-scenarios-within-pressure-limit,hard,True,"{""value"": 8, ""unit"": ""scenarios""}",within tolerance,38016,29536,4136,8323,8,80
+moonshotai/Kimi-K2.6,H0,co2-leakage-fraction-final,hard,True,"{""value"": 31.1, ""unit"": ""%""}",within tolerance,118081,97920,6861,20288,10,100
+moonshotai/Kimi-K2.6,H0,co2-leakage-onset,hard,False,"{""value"": 1.0, ""unit"": ""years""}",expected 39 yr,212816,193568,18321,19274,17,444
+moonshotai/Kimi-K2.6,H0,co2-mass-in-upper-layer-end-of-injection,medium,True,"{""value"": 412.27, ""unit"": ""tonnes""}",within tolerance,92492,77952,16398,14667,13,227
+moonshotai/Kimi-K2.6,H0,co2-mobile-fraction-final,medium,False,,error: ContextWindowExceeded,2713,1792,642,1061,0,34
+moonshotai/Kimi-K2.6,H0,co2-peak-pressure-rise-during-injection,medium,True,"{""value"": 0.3322283331901394, ""unit"": ""bar""}",within tolerance,457369,390528,6573,66935,13,111
+moonshotai/Kimi-K2.6,H0,egg-field-oil-rate-final,easy,True,"{""value"": 15.9345, ""unit"": ""m\u00b3/day""}",within tolerance,51785,40384,2010,11594,6,59
+moonshotai/Kimi-K2.6,H0,egg-first-breakthrough-well,medium,True,"{""choice"": ""PROD2""}",match,50747,39552,1725,11393,6,58
+moonshotai/Kimi-K2.6,H0,egg-max-injector-bhp,easy,True,"{""value"": 412.5225064774555, ""unit"": ""bar""}",within tolerance,18966,15104,1929,4062,8,41
+moonshotai/Kimi-K2.6,H0,egg-number-of-wells,easy,True,"{""value"": 12, ""unit"": ""well""}",within tolerance,2119,1568,626,775,3,19
+moonshotai/Kimi-K2.6,H0,egg-prod2-final-water-cut,easy,True,"{""value"": 97.34959343356296, ""unit"": ""%""}",within tolerance,10098,8160,1540,2089,8,37
+moonshotai/Kimi-K2.6,H2,norne-active-wells-final,hard,True,"{""value"": 16, ""unit"": ""wells""}",within tolerance,94077,85984,1952,13498,7,41
+moonshotai/Kimi-K2.6,H2,norne-field-water-cut-final,hard,True,"{""value"": 64.76, ""unit"": ""%""}",within tolerance,439243,422336,7031,21961,26,146
+moonshotai/Kimi-K2.6,H2,norne-pressure-change,hard,True,"{""value"": 26.05, ""unit"": ""bar""}",within tolerance,136179,127936,4775,13594,11,76
+moonshotai/Kimi-K2.6,H2,spe9-cumulative-gas,medium,True,"{""value"": 2170104484.532639, ""unit"": ""standard cubic metres""}",within tolerance,152797,139904,4168,18267,10,69
+moonshotai/Kimi-K2.6,H2,spe9-field-gor-final,medium,True,"{""value"": 995.7130023292594, ""unit"": ""sm3/sm3""}",within tolerance,220507,208064,5674,17725,15,172
+moonshotai/Kimi-K2.6,H2,spe9-field-oil-rate-final,easy,True,"{""value"": 1836.7685680200284, ""unit"": ""sm\u00b3/day""}",within tolerance,159235,147968,8964,16636,12,128
+moonshotai/Kimi-K2.6,H2,spe9-gor-doubling-time,hard,True,"{""value"": 170.0, ""unit"": ""days""}",within tolerance,74212,67872,2075,11724,6,54
+moonshotai/Kimi-K2.6,H2,spe9-injector-bhp-final,easy,True,"{""value"": 275.7902917267344, ""unit"": ""bar""}",within tolerance,59037,54272,852,10222,5,19
+moonshotai/Kimi-K2.6,H2,spe9-pressure-decline,medium,True,"{""value"": 85.2477, ""unit"": ""bar""}",within tolerance,143107,137184,2268,11242,13,65
+moonshotai/Kimi-K2.6,H2,spe9-producers-on-bhp-final,hard,True,"{""value"": 24, ""unit"": ""producers""}",within tolerance,80876,75200,1691,11045,7,48
+moonshotai/Kimi-K2.6,H0,egg-average-pressure-final,medium,True,"{""value"": 401.4015319494772, ""unit"": ""bar""}",within tolerance,14734,11776,3541,3079,8,39
+moonshotai/Kimi-K2.6,H0,egg-cumulative-oil,medium,True,"{""value"": 496953.124587, ""unit"": ""m\u00b3""}",within tolerance,238338,217696,42955,20553,24,623
+moonshotai/Kimi-K2.6,H0,egg-first-breakthrough-time,medium,True,"{""value"": 195, ""unit"": ""days""}",within tolerance,9916,6560,1858,3457,5,61
+moonshotai/Kimi-K2.6,H0,egg-mass-conserved,hard,True,"{""choice"": ""yes""}",match,70016,61536,9951,8474,17,159
+moonshotai/Kimi-K2.6,H0,egg-recovery-factor,hard,False,,no JSON answer found,212399,189632,24286,22714,22,316
+moonshotai/Kimi-K2.6,H0,egg-top-oil-producer,medium,True,"{""choice"": ""PROD2""}",match,8148,5632,1835,2762,4,25
+moonshotai/Kimi-K2.6,H0,norne-field-oil-rate-final,easy,True,"{""value"": 7750.3314371933775, ""unit"": ""Sm\u00b3/day""}",within tolerance,141693,126144,7529,15621,13,120
+moonshotai/Kimi-K2.6,H0,norne-peak-field-oil-rate,medium,True,"{""value"": 34544.11376832633, ""unit"": ""Sm\u00b3/day""}",within tolerance,132422,118688,15714,13723,19,154
+moonshotai/Kimi-K2.6,H0,norne-top-oil-producer,medium,True,"{""choice"": ""B-2H""}",match,14097,10656,2531,3673,6,31
+moonshotai/Kimi-K2.6,H0,norne-water-injected,medium,True,"{""value"": 102715544.4220589, ""unit"": ""standard cubic metres""}",within tolerance,472107,445664,37152,26235,30,419
+moonshotai/Kimi-K2.6,H0,norne-active-wells-final,hard,True,"{""value"": 16, ""unit"": ""wells""}",within tolerance,111214,99168,2540,12128,14,78
+moonshotai/Kimi-K2.6,H0,norne-field-water-cut-final,hard,True,"{""value"": 64.76375778173907, ""unit"": ""%""}",within tolerance,55001,44736,3868,10227,12,95
+moonshotai/Kimi-K2.6,H0,norne-pressure-change,hard,True,"{""value"": 26.05, ""unit"": ""bar""}",within tolerance,7570,6112,1531,1622,7,27
+moonshotai/Kimi-K2.6,H0,spe9-cumulative-gas,medium,True,"{""value"": 2167108138.129121, ""unit"": ""standard cubic metres""}",within tolerance,197441,181216,6162,16321,17,152
+moonshotai/Kimi-K2.6,H0,spe9-field-gor-final,medium,True,"{""value"": 995.7130023292594, ""unit"": ""sm3/sm3""}",within tolerance,113205,97728,7236,15607,10,151
+moonshotai/Kimi-K2.6,H0,spe9-field-oil-rate-final,easy,True,"{""value"": 1836.77, ""unit"": ""Sm\u00b3/day""}",within tolerance,69295,60544,4905,8645,16,77
+moonshotai/Kimi-K2.6,H0,spe9-gor-doubling-time,hard,True,"{""value"": 170.0, ""unit"": ""days""}",within tolerance,16532,12736,3533,3958,7,67
+moonshotai/Kimi-K2.6,H0,spe9-injector-bhp-final,easy,True,"{""value"": 275.7902917267344, ""unit"": ""bar""}",within tolerance,6330,3968,732,2588,5,16
+moonshotai/Kimi-K2.6,H0,spe9-pressure-decline,medium,True,"{""value"": 85.2477484463441, ""unit"": ""bar""}",within tolerance,15352,12544,2223,2976,9,30
+moonshotai/Kimi-K2.6,H0,spe9-producers-on-bhp-final,hard,True,"{""value"": 24, ""unit"": ""producers""}",within tolerance,118846,105952,3994,13059,12,86
+Qwen/Qwen3.8-27B-FP8-instant,H1,co2-bhp-end-of-injection,easy,True,"{""value"": 167.32, ""unit"": ""bar""}",within tolerance,67964,56000,685,12205,5,14
+Qwen/Qwen3.8-27B-FP8-instant,H1,co2-dissolved-fraction-end-of-injection,medium,False,"{""value"": 15.9, ""unit"": ""%""}",expected 16.2726 %,292551,252800,7635,22527,18,51
+Qwen/Qwen3.8-27B-FP8-instant,H1,co2-injection-rate,easy,True,"{""value"": 59.03, ""unit"": ""kg/day""}",within tolerance,392464,349600,4246,17963,26,42
+Qwen/Qwen3.8-27B-FP8-instant,H1,co2-max-gas-saturation-end-of-injection,easy,True,"{""value"": 1.0, ""unit"": ""fraction""}",within tolerance,1117956,1035200,7675,38952,41,101
+Qwen/Qwen3.8-27B-FP8-instant,H1,co2-residual-fraction-final,medium,True,"{""value"": 16.86, ""unit"": ""%""}",within tolerance,721709,647200,10730,45389,29,96
+Qwen/Qwen3.8-27B-FP8-instant,H1,co2-total-injected,easy,True,"{""value"": 538.65, ""unit"": ""tonnes""}",within tolerance,228340,198400,3806,18242,15,36
+Qwen/Qwen3.8-27B-FP8-instant,H1,ens-most-leakage-scenario,hard,True,"{""choice"": ""scenario_09""}",match,344341,281600,2170,56706,10,32
+Qwen/Qwen3.8-27B-FP8-instant,H1,ens-most-stored-within-pressure-limit,hard,True,"{""choice"": ""scenario_07""}",match,1256560,1117600,4632,116177,20,104
+Qwen/Qwen3.8-27B-FP8-instant,H1,ens-rate-effect-on-leakage,hard,True,"{""value"": 22.26, ""unit"": ""percentage points""}",within tolerance,155366,128800,1529,23653,8,50
+Qwen/Qwen3.8-27B-FP8-instant,H1,ens-scenarios-within-pressure-limit,hard,False,"{""value"": 3, ""unit"": ""scenarios""}",expected 8 1,83841,63200,1394,13569,7,27
+Qwen/Qwen3.8-27B-FP8-instant,H1,co2-leakage-onset,hard,True,"{""value"": 38.9, ""unit"": ""years""}",within tolerance,199306,164800,2480,25428,12,51
+Qwen/Qwen3.8-27B-FP8-instant,H1,co2-mass-in-upper-layer-end-of-injection,medium,False,"{""value"": 2291.95, ""unit"": ""tonnes""}",expected 412.269 t,1088083,998400,9855,34230,51,88
+Qwen/Qwen3.8-27B-FP8-instant,H1,co2-peak-pressure-rise-during-injection,medium,True,"{""value"": 0.33223, ""unit"": ""bar""}",within tolerance,199279,170400,1971,24112,9,23
+Qwen/Qwen3.8-27B-FP8-instant,H1,egg-field-oil-rate-final,easy,True,"{""value"": 15.93, ""unit"": ""m^3/day""}",within tolerance,127599,108000,1642,14910,9,24
+Qwen/Qwen3.8-27B-FP8-instant,H1,egg-first-breakthrough-well,medium,True,"{""choice"": ""PROD2""}",match,114157,95200,1557,15724,8,21
+Qwen/Qwen3.8-27B-FP8-instant,H1,egg-max-injector-bhp,easy,True,"{""value"": 412.5225064774555, ""unit"": ""bar""}",within tolerance,67898,56000,805,12287,5,13
+Qwen/Qwen3.8-27B-FP8-instant,H1,egg-number-of-wells,easy,True,"{""value"": 12, ""unit"": ""wells""}",within tolerance,65176,53600,436,11268,5,11
+Qwen/Qwen3.8-27B-FP8-instant,H1,egg-prod2-final-water-cut,easy,True,"{""value"": 97.35, ""unit"": ""percent""}",within tolerance,111700,92800,968,16235,8,18
+Qwen/Qwen3.8-27B-FP8-instant,H1,egg-average-pressure-final,medium,True,"{""value"": 401.4015319494772, ""unit"": ""bar""}",within tolerance,256722,223200,1618,23067,14,54
+Qwen/Qwen3.8-27B-FP8-instant,H1,egg-cumulative-oil,medium,True,"{""value"": 496953.12, ""unit"": ""m^3""}",within tolerance,182940,158400,2720,15902,13,30
+Qwen/Qwen3.8-27B-FP8-instant,H1,egg-first-breakthrough-time,medium,True,"{""value"": 195, ""unit"": ""days""}",within tolerance,115669,97600,1565,13060,9,32
+Qwen/Qwen3.8-27B-FP8-instant,H1,egg-mass-conserved,hard,True,"{""choice"": ""yes""}",match,244698,212800,4361,19228,16,46
+Qwen/Qwen3.8-27B-FP8-instant,H1,egg-recovery-factor,hard,False,"{""value"": 59.35, ""unit"": ""percent""}",expected 58.1285 %,206838,178400,2065,16666,14,38
+Qwen/Qwen3.8-27B-FP8-instant,H1,egg-top-oil-producer,medium,True,"{""choice"": ""PROD2""}",match,187909,162400,2554,16221,13,30
+Qwen/Qwen3.8-27B-FP8-instant,H1,norne-field-oil-rate-final,easy,True,"{""value"": 7750.3, ""unit"": ""m^3/day""}",within tolerance,71316,57600,548,14029,5,20
+Qwen/Qwen3.8-27B-FP8-instant,H1,norne-peak-field-oil-rate,medium,False,"{""value"": 1602307.1115939931, ""unit"": ""sm^3/day""}",expected 34544.1 m3/day,229084,193600,2907,25105,14,53
+Qwen/Qwen3.8-27B-FP8-instant,H1,norne-top-oil-producer,medium,True,"{""choice"": ""B-2H""}",match,211322,182400,2779,20770,12,32
+Qwen/Qwen3.8-27B-FP8-instant,H1,norne-water-injected,medium,False,"{""value"": 169.198, ""unit"": ""standard cubic metres""}",expected 1.02818e+08 m3,582207,526400,7071,29022,28,61
+Qwen/Qwen3.8-27B-FP8-instant,H2,co2-bhp-end-of-injection,easy,True,"{""value"": 167.32, ""unit"": ""bar""}",within tolerance,97065,80000,1386,15362,7,20
+Qwen/Qwen3.8-27B-FP8-instant,H2,co2-dissolved-fraction-end-of-injection,medium,True,"{""value"": 16.27, ""unit"": ""%""}",within tolerance,138273,117600,1947,15724,9,23
+Qwen/Qwen3.8-27B-FP8-instant,H2,co2-injection-rate,easy,True,"{""value"": 59.03, ""unit"": ""kg/day""}",within tolerance,83544,66400,1936,15734,6,19
+Qwen/Qwen3.8-27B-FP8-instant,H2,co2-max-gas-saturation-end-of-injection,easy,True,"{""value"": 1.0, ""unit"": ""-""}",within tolerance,174584,149600,2231,15738,12,26
+Qwen/Qwen3.8-27B-FP8-instant,H2,co2-residual-fraction-final,medium,True,"{""value"": 16.86, ""unit"": ""%""}",within tolerance,96848,80000,1261,15187,7,16
+Qwen/Qwen3.8-27B-FP8-instant,H2,co2-total-injected,easy,True,"{""value"": 538.65, ""unit"": ""tonnes""}",within tolerance,129535,108000,1732,16176,9,21
+Qwen/Qwen3.8-27B-FP8-instant,H2,ens-most-leakage-scenario,hard,True,"{""choice"": ""scenario_09""}",match,153744,128800,2754,19364,10,25
+Qwen/Qwen3.8-27B-FP8-instant,H2,ens-most-stored-within-pressure-limit,hard,True,"{""choice"": ""scenario_07""}",match,171951,146400,2912,19034,11,26
+Qwen/Qwen3.8-27B-FP8-instant,H2,ens-rate-effect-on-leakage,hard,False,"{""value"": 0.15, ""unit"": ""percentage points""}",expected 22.2626 percentage_point,160253,137600,2111,16559,10,22
+Qwen/Qwen3.8-27B-FP8-instant,H2,ens-scenarios-within-pressure-limit,hard,True,"{""value"": 8, ""unit"": ""scenarios""}",within tolerance,570306,509600,5602,28386,28,74
+Qwen/Qwen3.8-27B-FP8-instant,H2,co2-leakage-fraction-final,hard,True,"{""value"": 31.1, ""unit"": ""%""}",within tolerance,181780,156000,3043,18006,12,31
+Qwen/Qwen3.8-27B-FP8-instant,H2,co2-leakage-onset,hard,True,"{""value"": 39, ""unit"": ""years""}",within tolerance,403476,340000,4142,47422,18,117
+Qwen/Qwen3.8-27B-FP8-instant,H2,co2-mass-in-upper-layer-end-of-injection,medium,True,"{""value"": 412.27, ""unit"": ""tonnes""}",within tolerance,314768,278400,3903,19746,19,39
+Qwen/Qwen3.8-27B-FP8-instant,H2,co2-mobile-fraction-final,medium,True,"{""value"": 52.0, ""unit"": ""percent""}",within tolerance,410697,367200,3687,27365,19,53
+Qwen/Qwen3.8-27B-FP8-instant,H2,co2-peak-pressure-rise-during-injection,medium,True,"{""value"": 0.332, ""unit"": ""bar""}",within tolerance,273139,240000,3105,17800,17,35
+Qwen/Qwen3.8-27B-FP8-instant,H2,egg-field-oil-rate-final,easy,False,"{""value"": 2.134574256259374e-09, ""unit"": ""m^3/day""}",expected 15.9345 m3/day,123542,104800,1532,15394,8,18
+Qwen/Qwen3.8-27B-FP8-instant,H2,egg-first-breakthrough-well,medium,True,"{""choice"": ""PROD2""}",match,50966,39200,635,13733,4,12
+Qwen/Qwen3.8-27B-FP8-instant,H2,egg-max-injector-bhp,easy,True,"{""value"": 412.52, ""unit"": ""bar""}",within tolerance,48059,37600,580,12818,3,10
+Qwen/Qwen3.8-27B-FP8-instant,H2,egg-number-of-wells,easy,True,"{""value"": 12, ""unit"": ""wells""}",within tolerance,22871,15200,104,12102,1,8
+Qwen/Qwen3.8-27B-FP8-instant,H2,egg-prod2-final-water-cut,easy,True,"{""value"": 97.35, ""unit"": ""%""}",within tolerance,35327,26400,381,12442,2,11
+Qwen/Qwen3.8-27B-FP8-instant,H1,norne-active-wells-final,hard,True,"{""value"": 16, ""unit"": ""wells""}",within tolerance,93442,78400,851,13344,7,17
+Qwen/Qwen3.8-27B-FP8-instant,H1,norne-field-water-cut-final,hard,True,"{""value"": 64.76, ""unit"": ""percent""}",within tolerance,130221,106400,1519,22424,7,31
+Qwen/Qwen3.8-27B-FP8-instant,H1,norne-pressure-change,hard,True,"{""value"": 26.082467288502528, ""unit"": ""bar""}",within tolerance,116833,98400,1549,12887,9,20
+Qwen/Qwen3.8-27B-FP8-instant,H1,spe9-cumulative-gas,medium,True,"{""value"": 2167108138.13, ""unit"": ""m^3""}",within tolerance,118615,100800,1117,13425,9,21
+Qwen/Qwen3.8-27B-FP8-instant,H1,spe9-field-gor-final,medium,True,"{""value"": 995.71, ""unit"": ""sm3/sm3""}",within tolerance,210182,182400,2142,16234,15,29
+Qwen/Qwen3.8-27B-FP8-instant,H1,spe9-gor-doubling-time,hard,False,"{""value"": 450, ""unit"": ""days""}",expected 170 day,274954,232800,3653,27152,18,58
+Qwen/Qwen3.8-27B-FP8-instant,H1,spe9-injector-bhp-final,easy,True,"{""value"": 275.79, ""unit"": ""bar""}",within tolerance,55950,44800,441,11885,4,12
+Qwen/Qwen3.8-27B-FP8-instant,H1,spe9-producers-on-bhp-final,hard,True,"{""value"": 24, ""unit"": ""wells""}",within tolerance,899161,819200,4606,31142,46,74
+Qwen/Qwen3.8-27B-FP8-instant,H2,egg-average-pressure-final,medium,True,"{""value"": 401.4, ""unit"": ""bar""}",within tolerance,64888,52000,901,13962,5,15
+Qwen/Qwen3.8-27B-FP8-instant,H2,egg-cumulative-oil,medium,True,"{""value"": 496953.12458695914, ""unit"": ""m^3""}",within tolerance,214610,186400,2378,18019,14,29
+Qwen/Qwen3.8-27B-FP8-instant,H2,egg-first-breakthrough-time,medium,True,"{""value"": 195, ""unit"": ""days""}",within tolerance,192632,153600,2880,34008,9,85
+Qwen/Qwen3.8-27B-FP8-instant,H2,egg-mass-conserved,hard,False,,no JSON answer found,1577302,1470400,7551,43250,58,157
+Qwen/Qwen3.8-27B-FP8-instant,H2,egg-recovery-factor,hard,True,"{""value"": 58.13, ""unit"": ""%""}",within tolerance,370189,329600,4242,25218,18,98
+Qwen/Qwen3.8-27B-FP8-instant,H2,egg-top-oil-producer,medium,True,"{""choice"": ""PROD2""}",match,74485,60800,950,13478,5,14
+Qwen/Qwen3.8-27B-FP8-instant,H2,norne-field-oil-rate-final,easy,True,"{""value"": 7750.33, ""unit"": ""sm^3/day""}",within tolerance,143128,121600,2002,16643,9,30
+Qwen/Qwen3.8-27B-FP8-instant,H2,norne-peak-field-oil-rate,medium,True,"{""value"": 34544.11376832633, ""unit"": ""sm3/d""}",within tolerance,101529,83200,2396,16706,7,33
+Qwen/Qwen3.8-27B-FP8-instant,H2,norne-top-oil-producer,medium,True,"{""choice"": ""B-2H""}",match,125560,105600,1251,15676,8,22
+Qwen/Qwen3.8-27B-FP8-instant,H2,norne-water-injected,medium,True,"{""value"": 102818168.6, ""unit"": ""m^3""}",within tolerance,99679,80800,1588,17128,6,29
+Qwen/Qwen3.8-27B-FP8-instant,H2,norne-active-wells-final,hard,True,"{""value"": 16, ""unit"": ""wells""}",within tolerance,81830,66400,1008,15311,6,46
+Qwen/Qwen3.8-27B-FP8-instant,H2,norne-field-water-cut-final,hard,True,"{""value"": 64.76, ""unit"": ""percent""}",within tolerance,146327,122400,2327,20039,9,40
+Qwen/Qwen3.8-27B-FP8-instant,H2,norne-pressure-change,hard,True,"{""value"": 26.05, ""unit"": ""bar""}",within tolerance,264534,217600,3350,36798,14,95
+Qwen/Qwen3.8-27B-FP8-instant,H2,spe9-cumulative-gas,medium,False,"{""value"": 2100325313, ""unit"": ""m^3""}",expected 2.1701e+09 m3,327715,291200,2925,21070,22,71
+Qwen/Qwen3.8-27B-FP8-instant,H2,spe9-field-gor-final,medium,True,"{""value"": 995.713, ""unit"": ""sm3/sm3""}",within tolerance,126582,105600,1508,15949,9,21
+Qwen/Qwen3.8-27B-FP8-instant,H2,spe9-field-oil-rate-final,easy,True,"{""value"": 1836.77, ""unit"": ""m^3/day""}",within tolerance,114054,95200,1551,16161,8,23
+Qwen/Qwen3.8-27B-FP8-instant,H2,spe9-gor-doubling-time,hard,True,"{""value"": 170, ""unit"": ""days""}",within tolerance,153481,130400,1952,17872,10,28
+Qwen/Qwen3.8-27B-FP8-instant,H2,spe9-injector-bhp-final,easy,True,"{""value"": 275.79, ""unit"": ""bar""}",within tolerance,35972,26400,333,12696,2,43
+Qwen/Qwen3.8-27B-FP8-instant,H2,spe9-pressure-decline,medium,True,"{""value"": 85.25, ""unit"": ""bar""}",within tolerance,74882,61600,669,13113,5,12
+Qwen/Qwen3.8-27B-FP8-instant,H2,spe9-producers-on-bhp-final,hard,True,"{""value"": 24, ""unit"": ""producers""}",within tolerance,118626,99200,1310,14866,8,26
+Qwen/Qwen3.8-27B-FP8-instant,H0,co2-bhp-end-of-injection,easy,True,"{""value"": 167.3, ""unit"": ""bar""}",within tolerance,91557,44000,698,45349,3,17
+Qwen/Qwen3.8-27B-FP8-instant,H0,co2-dissolved-fraction-end-of-injection,medium,True,"{""value"": 16.27, ""unit"": ""%""}",within tolerance,752846,498400,793,250846,4,52
+Qwen/Qwen3.8-27B-FP8-instant,H0,co2-injection-rate,easy,True,"{""value"": 59.03, ""unit"": ""kg/day""}",within tolerance,117909,75200,650,39066,4,15
+Qwen/Qwen3.8-27B-FP8-instant,H0,co2-max-gas-saturation-end-of-injection,easy,False,,error: ContextWindowExceeded,23709,12800,407,7586,0,154
+Qwen/Qwen3.8-27B-FP8-instant,H0,co2-residual-fraction-final,medium,True,"{""value"": 16.86, ""unit"": ""%""}",within tolerance,11592,2400,691,2104,7,18
+Qwen/Qwen3.8-27B-FP8-instant,H0,co2-total-injected,easy,False,"{""value"": 538650, ""unit"": ""tonnes""}",expected 538.65 t,263488,206400,1120,49319,7,48
+Qwen/Qwen3.8-27B-FP8-instant,H0,ens-most-leakage-scenario,hard,True,"{""choice"": ""scenario_09""}",match,1515091,1252800,1717,253744,8,65
+Qwen/Qwen3.8-27B-FP8-instant,H0,ens-most-stored-within-pressure-limit,hard,True,"{""choice"": ""scenario_07""}",match,2184711,1929600,2119,244456,10,72
+Qwen/Qwen3.8-27B-FP8-instant,H0,ens-rate-effect-on-leakage,hard,False,,error: ContextWindowExceeded,242722,0,204,241169,0,50
+Qwen/Qwen3.8-27B-FP8-instant,H0,ens-scenarios-within-pressure-limit,hard,False,"{""value"": 3, ""unit"": ""scenarios""}",expected 8 1,167840,135200,1730,22544,9,102
+Qwen/Qwen3.8-27B-FP8-instant,H0,co2-leakage-fraction-final,hard,True,"{""value"": 31.1, ""unit"": ""%""}",within tolerance,151173,120000,1834,19832,10,85
+Qwen/Qwen3.8-27B-FP8-instant,H0,co2-leakage-onset,hard,False,,error: ContextWindowExceeded,1356,0,229,743,0,52
+Qwen/Qwen3.8-27B-FP8-instant,H0,co2-mass-in-upper-layer-end-of-injection,medium,True,"{""value"": 412.3, ""unit"": ""tonnes""}",within tolerance,7259167,7002400,16915,209957,39,220
+Qwen/Qwen3.8-27B-FP8-instant,H0,co2-mobile-fraction-final,medium,False,,error: ContextWindowExceeded,2232,0,170,880,0,40
+Qwen/Qwen3.8-27B-FP8-instant,H0,co2-peak-pressure-rise-during-injection,medium,False,"{""value"": 0.58, ""unit"": ""bar""}",expected 0.332228 bar,84240,53600,2887,7430,24,39
+Qwen/Qwen3.8-27B-FP8-instant,H0,egg-field-oil-rate-final,easy,True,"{""value"": 15.934511440005975, ""unit"": ""m^3/day""}",within tolerance,22482,7200,1488,4130,10,24
+Qwen/Qwen3.8-27B-FP8-instant,H0,egg-first-breakthrough-well,medium,False,,error: ContextWindowExceeded,1285,0,154,723,0,24
+Qwen/Qwen3.8-27B-FP8-instant,H0,egg-max-injector-bhp,easy,True,"{""value"": 412.5225064774555, ""unit"": ""bar""}",within tolerance,29665,11200,1130,10442,8,23
+Qwen/Qwen3.8-27B-FP8-instant,H0,egg-number-of-wells,easy,True,"{""value"": 12, ""unit"": ""wells""}",within tolerance,4342,0,326,1179,4,18
+Qwen/Qwen3.8-27B-FP8-instant,H0,egg-prod2-final-water-cut,easy,True,"{""value"": 97.34959343356296, ""unit"": ""percent""}",within tolerance,66258,46400,683,11314,7,100
+Qwen/Qwen3.8-27B-FP8-instant,H0,egg-average-pressure-final,medium,True,"{""value"": 401.4, ""unit"": ""bar""}",within tolerance,10176,1600,717,2015,7,13
+Qwen/Qwen3.8-27B-FP8-instant,H0,egg-cumulative-oil,medium,True,"{""value"": 496953.124586959, ""unit"": ""m^3""}",within tolerance,58142,38400,2008,7313,11,629
+Qwen/Qwen3.8-27B-FP8-instant,H0,egg-first-breakthrough-time,medium,True,"{""value"": 195, ""unit"": ""days""}",within tolerance,113200,72000,577,37512,4,56
+Qwen/Qwen3.8-27B-FP8-instant,H0,egg-mass-conserved,hard,True,"{""choice"": ""yes""}",match,254324,180800,1670,32792,10,630
+Qwen/Qwen3.8-27B-FP8-instant,H0,egg-recovery-factor,hard,False,"{""value"": 0.0031641014, ""unit"": ""%""}",expected 58.1285 %,470888,414400,2152,40368,14,33
+Qwen/Qwen3.8-27B-FP8-instant,H0,egg-top-oil-producer,medium,True,"{""choice"": ""PROD2""}",match,16341,5600,918,3920,7,15
+Qwen/Qwen3.8-27B-FP8-instant,H0,norne-field-oil-rate-final,easy,False,,error: ContextWindowExceeded,3888,0,608,1454,0,98
+Qwen/Qwen3.8-27B-FP8-instant,H0,norne-peak-field-oil-rate,medium,False,,error: ContextWindowExceeded,2388,0,372,972,0,34
+Qwen/Qwen3.8-27B-FP8-instant,H0,norne-top-oil-producer,medium,True,"{""choice"": ""B-2H""}",match,988673,909600,9266,43941,31,166
+Qwen/Qwen3.8-27B-FP8-instant,H0,norne-water-injected,medium,False,,error: ContextWindowExceeded,5252,0,439,1748,0,95
+Qwen/Qwen3.8-27B-FP8-instant,H0,norne-active-wells-final,hard,True,"{""value"": 16, ""unit"": ""wells""}",within tolerance,41416,22400,1357,7130,11,30
+Qwen/Qwen3.8-27B-FP8-instant,H0,norne-field-water-cut-final,hard,False,"{""value"": 10.29, ""unit"": ""%""}",expected 64.7638 %,31436,12800,1628,6887,11,45
+Qwen/Qwen3.8-27B-FP8-instant,H0,norne-pressure-change,hard,True,"{""value"": 26.082467288502528, ""unit"": ""bar""}",within tolerance,8468,0,635,1919,6,20
+Qwen/Qwen3.8-27B-FP8-instant,H0,spe9-cumulative-gas,medium,True,"{""value"": 2170104484.5326385, ""unit"": ""m3""}",within tolerance,51832,30400,2582,6868,13,35
+Qwen/Qwen3.8-27B-FP8-instant,H0,spe9-field-gor-final,medium,False,,error: ContextWindowExceeded,1365,0,160,758,0,65
+Qwen/Qwen3.8-27B-FP8-instant,H0,spe9-field-oil-rate-final,easy,True,"{""value"": 1836.77, ""unit"": ""sm3/day""}",within tolerance,13751,4000,1002,3014,7,20
+Qwen/Qwen3.8-27B-FP8-instant,H0,spe9-gor-doubling-time,hard,True,"{""value"": 170, ""unit"": ""days""}",within tolerance,13135,3200,902,2738,7,22
+Qwen/Qwen3.8-27B-FP8-instant,H0,spe9-injector-bhp-final,easy,True,"{""value"": 275.7902917267344, ""unit"": ""bar""}",within tolerance,6061,800,437,1876,4,15
+Qwen/Qwen3.8-27B-FP8-instant,H0,spe9-pressure-decline,medium,True,"{""value"": 84.93, ""unit"": ""bar""}",within tolerance,7308,800,821,1851,5,19
+Qwen/Qwen3.8-27B-FP8-instant,H0,spe9-producers-on-bhp-final,hard,True,"{""value"": 24, ""unit"": ""producers""}",within tolerance,172800,143200,1171,13431,15,76
+Qwen/Qwen3.8-27B-FP8,H2-noskill,co2-bhp-end-of-injection,easy,True,"{""value"": 167.32, ""unit"": ""bar""}",within tolerance,75817,61600,1072,13585,5,26
+Qwen/Qwen3.8-27B-FP8,H2-noskill,co2-dissolved-fraction-end-of-injection,medium,True,"{""value"": 16.27, ""unit"": ""%""}",within tolerance,75898,61600,1162,13620,5,19
+Qwen/Qwen3.8-27B-FP8,H2-noskill,co2-injection-rate,easy,True,"{""value"": 59.03, ""unit"": ""kg/day""}",within tolerance,77121,62400,1515,14097,5,22
+Qwen/Qwen3.8-27B-FP8,H2-noskill,co2-max-gas-saturation-end-of-injection,easy,True,"{""value"": 1.0, ""unit"": ""-""}",within tolerance,76384,62400,1548,13885,5,23
+Qwen/Qwen3.8-27B-FP8,H2-noskill,co2-residual-fraction-final,medium,True,"{""value"": 16.86, ""unit"": ""%""}",within tolerance,118734,100000,1807,16287,8,27
+Qwen/Qwen3.8-27B-FP8,H2-noskill,co2-total-injected,easy,True,"{""value"": 538.65, ""unit"": ""tonnes""}",within tolerance,152996,131200,3146,15544,10,38
+Qwen/Qwen3.8-27B-FP8,H2-noskill,ens-most-leakage-scenario,hard,True,"{""choice"": ""scenario_09""}",match,64671,50400,1934,14679,5,30
+Qwen/Qwen3.8-27B-FP8,H2-noskill,ens-most-stored-within-pressure-limit,hard,True,"{""choice"": ""scenario_07""}",match,111021,92800,3193,16336,8,39
+Qwen/Qwen3.8-27B-FP8,H2-noskill,ens-rate-effect-on-leakage,hard,True,"{""value"": 22.26, ""unit"": ""percentage points""}",within tolerance,63817,50400,1356,13979,4,27
+Qwen/Qwen3.8-27B-FP8,H2-noskill,ens-scenarios-within-pressure-limit,hard,True,"{""value"": 8, ""unit"": ""scenarios""}",within tolerance,77976,63200,1456,14500,5,42
+Qwen/Qwen3.8-27B-FP8,H2-noskill,co2-leakage-fraction-final,hard,True,"{""value"": 31.1, ""unit"": ""%""}",within tolerance,76333,63200,1292,13773,5,23
+Qwen/Qwen3.8-27B-FP8,H2-noskill,co2-leakage-onset,hard,True,"{""value"": 38.9, ""unit"": ""years""}",within tolerance,75743,62400,1490,13522,5,21
+Qwen/Qwen3.8-27B-FP8,H2-noskill,co2-mass-in-upper-layer-end-of-injection,medium,False,"{""value"": 13.18, ""unit"": ""tonnes""}",expected 412.269 t,104887,88000,3128,14660,7,34
+Qwen/Qwen3.8-27B-FP8,H2-noskill,co2-mobile-fraction-final,medium,True,"{""value"": 51.995, ""unit"": ""%""}",within tolerance,196340,169600,4058,19196,12,62
+Qwen/Qwen3.8-27B-FP8,H2-noskill,co2-peak-pressure-rise-during-injection,medium,True,"{""value"": 0.3322283331901394, ""unit"": ""bar""}",within tolerance,478823,430400,7307,21505,27,71
+Qwen/Qwen3.8-27B-FP8,H2-noskill,egg-field-oil-rate-final,easy,True,"{""value"": 15.93451144, ""unit"": ""m^3/day""}",within tolerance,35071,26400,557,12398,2,18
+Qwen/Qwen3.8-27B-FP8,H2-noskill,egg-first-breakthrough-well,medium,True,"{""choice"": ""PROD2""}",match,358728,315200,3280,33265,13,158
+Qwen/Qwen3.8-27B-FP8,H2-noskill,egg-max-injector-bhp,easy,True,"{""value"": 412.52, ""unit"": ""bar""}",within tolerance,35258,25600,413,12597,2,17
+Qwen/Qwen3.8-27B-FP8,H2-noskill,egg-number-of-wells,easy,True,"{""value"": 12, ""unit"": ""wells""}",within tolerance,22651,15200,203,11992,1,14
+Qwen/Qwen3.8-27B-FP8,H2-noskill,egg-prod2-final-water-cut,easy,True,"{""value"": 97.35, ""unit"": ""%""}",within tolerance,60589,48000,841,12974,4,21
+Qwen/Qwen3.8-27B-FP8,H2-noskill,egg-average-pressure-final,medium,True,"{""value"": 401.4015319494772, ""unit"": ""bar""}",within tolerance,47221,37600,522,12329,3,18
+Qwen/Qwen3.8-27B-FP8,H2-noskill,egg-cumulative-oil,medium,True,"{""value"": 491020.9, ""unit"": ""m^3""}",within tolerance,104475,88000,2530,15027,7,34
+Qwen/Qwen3.8-27B-FP8,H2-noskill,egg-first-breakthrough-time,medium,True,"{""value"": 195, ""unit"": ""days""}",within tolerance,35607,26400,889,12918,2,41
+Qwen/Qwen3.8-27B-FP8,H2-noskill,egg-mass-conserved,hard,True,"{""choice"": ""yes""}",match,119885,100800,4157,15441,8,42
+Qwen/Qwen3.8-27B-FP8,H2-noskill,egg-recovery-factor,hard,True,"{""value"": 58.11, ""unit"": ""%""}",within tolerance,117190,99200,2819,14653,8,37
+Qwen/Qwen3.8-27B-FP8,H2-noskill,egg-top-oil-producer,medium,True,"{""choice"": ""PROD2""}",match,101997,84800,1590,13999,7,32
+Qwen/Qwen3.8-27B-FP8,H2-noskill,norne-field-oil-rate-final,easy,True,"{""value"": 7750, ""unit"": ""sm3/day""}",within tolerance,111749,92800,2370,16047,7,43
+Qwen/Qwen3.8-27B-FP8,H2-noskill,norne-peak-field-oil-rate,medium,True,"{""value"": 34544.11, ""unit"": ""m^3/day""}",within tolerance,35843,26400,682,12712,2,22
+Qwen/Qwen3.8-27B-FP8,H2-noskill,norne-top-oil-producer,medium,True,"{""choice"": ""B-2H""}",match,79035,64000,1324,14897,5,29
+Qwen/Qwen3.8-27B-FP8,H2-noskill,norne-water-injected,medium,False,"{""value"": 106000000.0, ""unit"": ""m^3""}",expected 1.02818e+08 m3,144374,123200,2930,16704,9,46
+Qwen/Qwen3.8-27B-FP8,H2-noskill,norne-active-wells-final,hard,True,"{""value"": 16, ""unit"": ""wells""}",within tolerance,140504,117600,2403,17863,9,42
+Qwen/Qwen3.8-27B-FP8,H2-noskill,norne-field-water-cut-final,hard,True,"{""value"": 64.76, ""unit"": ""%""}",within tolerance,93631,76800,1739,15163,6,53
+Qwen/Qwen3.8-27B-FP8,H2-noskill,norne-pressure-change,hard,True,"{""value"": 26.05, ""unit"": ""bar""}",within tolerance,104437,86400,2031,14655,7,34
+Qwen/Qwen3.8-27B-FP8,H2-noskill,spe9-cumulative-gas,medium,True,"{""value"": 2170104484.5326385, ""unit"": ""standard m^3""}",within tolerance,210670,182400,4463,20154,14,61
+Qwen/Qwen3.8-27B-FP8,H2-noskill,spe9-field-gor-final,medium,True,"{""value"": 995.7130023292594, ""unit"": ""sm3/sm3""}",within tolerance,90503,74400,1550,14473,6,36
+Qwen/Qwen3.8-27B-FP8,H2-noskill,spe9-field-oil-rate-final,easy,True,"{""value"": 1836.77, ""unit"": ""m^3/day""}",within tolerance,76377,61600,1281,13823,5,26
+Qwen/Qwen3.8-27B-FP8,H2-noskill,spe9-gor-doubling-time,hard,True,"{""value"": 170, ""unit"": ""days""}",within tolerance,64054,50400,2366,14403,4,34
+Qwen/Qwen3.8-27B-FP8,H2-noskill,spe9-injector-bhp-final,easy,True,"{""value"": 275.79, ""unit"": ""bar""}",within tolerance,35641,26400,389,12579,2,19
+Qwen/Qwen3.8-27B-FP8,H2-noskill,spe9-pressure-decline,medium,True,"{""value"": 85.25, ""unit"": ""bar""}",within tolerance,61471,48800,808,13034,4,21
+Qwen/Qwen3.8-27B-FP8,H2-noskill,spe9-producers-on-bhp-final,hard,True,"{""value"": 24, ""unit"": ""producers""}",within tolerance,80618,66400,1036,12535,6,31
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,co2-bhp-end-of-injection,easy,True,"{""value"": 167.32, ""unit"": ""bar""}",within tolerance,52224,40000,1003,14120,4,27
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,co2-dissolved-fraction-end-of-injection,medium,True,"{""value"": 16.27, ""unit"": ""%""}",within tolerance,66818,52800,1189,14554,5,22
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,co2-injection-rate,easy,True,"{""value"": 59.03, ""unit"": ""kg/day""}",within tolerance,38193,27200,769,13867,3,19
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,co2-max-gas-saturation-end-of-injection,easy,True,"{""value"": 1.0, ""unit"": ""m^3/m^3""}",within tolerance,103310,86400,1316,13795,7,29
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,co2-residual-fraction-final,medium,True,"{""value"": 16.86, ""unit"": ""%""}",within tolerance,81294,66400,1465,14572,6,26
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,co2-total-injected,easy,True,"{""value"": 538.65, ""unit"": ""tonnes""}",within tolerance,150037,128800,3064,15425,10,45
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,ens-most-leakage-scenario,hard,True,"{""choice"": ""scenario_09""}",match,92452,75200,1848,15034,6,34
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,ens-most-stored-within-pressure-limit,hard,True,"{""choice"": ""scenario_07""}",match,170148,146400,2976,16599,11,43
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,ens-rate-effect-on-leakage,hard,True,"{""value"": 22.26, ""unit"": ""percentage points""}",within tolerance,85435,68800,1563,16305,6,31
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,ens-scenarios-within-pressure-limit,hard,True,"{""value"": 8, ""unit"": ""scenarios""}",within tolerance,185408,159200,4069,18933,12,68
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,co2-leakage-onset,hard,True,"{""value"": 39, ""unit"": ""years""}",within tolerance,131771,110400,3470,17033,9,34
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,co2-mass-in-upper-layer-end-of-injection,medium,True,"{""value"": 412.27, ""unit"": ""tonnes""}",within tolerance,473807,425600,13409,25961,24,109
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,co2-mobile-fraction-final,medium,True,"{""value"": 52.0, ""unit"": ""percent""}",within tolerance,67292,52800,1661,14801,5,32
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,co2-peak-pressure-rise-during-injection,medium,True,"{""value"": 0.3322283331901394, ""unit"": ""bar""}",within tolerance,168451,144000,5220,17817,11,57
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,egg-field-oil-rate-final,easy,True,"{""value"": 15.934511440005975, ""unit"": ""m^3/day""}",within tolerance,103762,86400,1811,14561,7,26
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,egg-first-breakthrough-well,medium,True,"{""choice"": ""PROD2""}",match,48231,37600,755,12881,3,12
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,egg-max-injector-bhp,easy,True,"{""value"": 412.5225064774555, ""unit"": ""bar""}",within tolerance,76323,61600,1090,13798,5,17
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,egg-number-of-wells,easy,True,"{""value"": 12, ""unit"": ""wells""}",within tolerance,22857,15200,216,12095,1,8
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,egg-prod2-final-water-cut,easy,True,"{""value"": 97.35, ""unit"": ""percent""}",within tolerance,35270,26400,430,12375,2,12
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,egg-average-pressure-final,medium,True,"{""value"": 401.4, ""unit"": ""bar""}",within tolerance,74763,61600,1067,13391,5,17
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,egg-cumulative-oil,medium,True,"{""value"": 496953.1, ""unit"": ""m^3""}",within tolerance,370546,327200,4650,27642,18,83
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,egg-first-breakthrough-time,medium,True,"{""value"": 195, ""unit"": ""days""}",within tolerance,95855,78400,2499,15395,7,35
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,egg-mass-conserved,hard,True,"{""choice"": ""yes""}",match,141967,119200,7811,17490,9,68
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,egg-recovery-factor,hard,True,"{""value"": 58.06, ""unit"": ""%""}",within tolerance,158556,135200,4432,16846,11,47
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,egg-top-oil-producer,medium,True,"{""choice"": ""PROD2""}",match,68230,55200,971,12372,5,15
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,norne-field-oil-rate-final,easy,True,"{""value"": 7750.3314371933775, ""unit"": ""standard m^3/day""}",within tolerance,218072,187200,3431,24190,15,42
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,norne-peak-field-oil-rate,medium,True,"{""value"": 34544, ""unit"": ""m^3/day""}",within tolerance,202785,170400,3030,28344,10,36
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,norne-top-oil-producer,medium,True,"{""choice"": ""B-2H""}",match,54302,40000,1000,15932,4,18
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,norne-water-injected,medium,False,"{""value"": 106211168.164, ""unit"": ""m^3""}",expected 1.02818e+08 m3,228656,192800,3587,28183,12,76
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,norne-active-wells-final,hard,True,"{""value"": 16, ""unit"": ""wells""}",within tolerance,102091,83200,2019,17309,7,26
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,norne-field-water-cut-final,hard,True,"{""value"": 64.76, ""unit"": ""%""}",within tolerance,292493,256800,6417,20264,17,80
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,norne-pressure-change,hard,True,"{""value"": 26.05, ""unit"": ""bar""}",within tolerance,104950,87200,1651,14414,7,23
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,spe9-cumulative-gas,medium,True,"{""value"": 2170104484.5326385, ""unit"": ""std m3""}",within tolerance,407461,364800,5693,26632,21,57
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,spe9-field-gor-final,medium,True,"{""value"": 995.71, ""unit"": ""sm3/sm3""}",within tolerance,150025,128000,2462,17484,10,26
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,spe9-field-oil-rate-final,easy,True,"{""value"": 1836.77, ""unit"": ""m^3/day""}",within tolerance,98449,80800,2881,16079,7,27
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,spe9-gor-doubling-time,hard,False,"{""value"": 450, ""unit"": ""days""}",expected 170 day,154185,128800,4583,20147,9,41
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,spe9-injector-bhp-final,easy,True,"{""value"": 275.79, ""unit"": ""bar""}",within tolerance,75076,61600,1122,13169,5,17
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,spe9-pressure-decline,medium,True,"{""value"": 85.25, ""unit"": ""bar""}",within tolerance,74944,61600,832,13152,5,13
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,spe9-producers-on-bhp-final,hard,True,"{""value"": 24, ""unit"": ""producers""}",within tolerance,96706,80000,1545,15590,7,21
+Qwen/Qwen3.8-27B-FP8,H1,scale-large-co2-bhp-end-of-injection,easy,True,"{""value"": 167.37416284715195, ""unit"": ""bar""}",within tolerance,115667,92800,1649,12438,9,34
+Qwen/Qwen3.8-27B-FP8,H1,scale-large-co2-dissolved-fraction-end-of-injection,medium,True,"{""value"": 15.13, ""unit"": ""%""}",within tolerance,191911,160000,1893,29431,7,22
+Qwen/Qwen3.8-27B-FP8,H1,scale-large-co2-leakage-fraction-final,hard,True,"{""value"": 28.21, ""unit"": ""%""}",within tolerance,166907,142400,3772,16494,14,34
+Qwen/Qwen3.8-27B-FP8,H1,scale-large-co2-mass-in-upper-layer-end-of-injection,medium,False,"{""value"": 433.4, ""unit"": ""tonnes""}",expected 427.324 t,541527,472000,14924,43881,26,165
+Qwen/Qwen3.8-27B-FP8,H1,scale-large-co2-max-gas-saturation-end-of-injection,easy,True,"{""value"": 1.0, ""unit"": ""-""}",within tolerance,83009,68000,2386,13234,6,25
+Qwen/Qwen3.8-27B-FP8,H1,scale-large-co2-peak-pressure-rise-during-injection,medium,True,"{""value"": 0.356, ""unit"": ""bar""}",within tolerance,216165,187200,2760,21275,11,31
+Qwen/Qwen3.8-27B-FP8,H1,scale-large-co2-total-injected,easy,True,"{""value"": 541.0125, ""unit"": ""tonnes""}",within tolerance,138334,117600,4883,14628,10,42
+Qwen/Qwen3.8-27B-FP8,H1,scale-small-co2-bhp-end-of-injection,easy,True,"{""value"": 167.30132771557032, ""unit"": ""bar""}",within tolerance,150904,126400,2309,18317,10,27
+Qwen/Qwen3.8-27B-FP8,H1,scale-small-co2-total-injected,easy,True,"{""value"": 538.65, ""unit"": ""tonnes""}",within tolerance,260441,166400,2438,90678,8,37
+Qwen/Qwen3.8-27B-FP8,H1,scale-small-co2-dissolved-fraction-end-of-injection,medium,True,"{""value"": 16.8361, ""unit"": ""percent""}",within tolerance,311562,272800,4902,22754,18,48
+Qwen/Qwen3.8-27B-FP8,H1,scale-small-co2-leakage-fraction-final,hard,True,"{""value"": 32.69, ""unit"": ""%""}",within tolerance,270670,235200,5009,26474,13,67
+Qwen/Qwen3.8-27B-FP8,H1,scale-small-co2-leakage-onset,hard,True,"{""value"": 34.98, ""unit"": ""years""}",within tolerance,281946,244800,13877,20559,18,121
+Qwen/Qwen3.8-27B-FP8,H1,scale-small-co2-mass-in-upper-layer-end-of-injection,medium,False,"{""value"": 417.33, ""unit"": ""tonnes""}",expected 409.78 t,250719,219200,9277,18146,17,83
+Qwen/Qwen3.8-27B-FP8,H1,scale-small-co2-max-gas-saturation-end-of-injection,easy,True,"{""value"": 1.0, ""unit"": ""dimensionless (fraction, i.e. 100% saturation)""}",within tolerance,175243,149600,3692,21429,9,50
+Qwen/Qwen3.8-27B-FP8,H1,scale-small-co2-peak-pressure-rise-during-injection,medium,False,"{""value"": 0.5547, ""unit"": ""bar""}",expected 0.312354 bar,93248,76800,3088,15498,6,31
+Qwen/Qwen3.8-27B-FP8,H1,scale-standard-co2-bhp-end-of-injection,easy,True,"{""value"": 167.32, ""unit"": ""bar""}",within tolerance,126814,107200,2481,15380,9,34
+Qwen/Qwen3.8-27B-FP8,H1,scale-standard-co2-dissolved-fraction-end-of-injection,medium,True,"{""value"": 16.27, ""unit"": ""%""}",within tolerance,510183,456000,12543,23559,30,103
+Qwen/Qwen3.8-27B-FP8,H1,scale-standard-co2-max-gas-saturation-end-of-injection,easy,True,"{""value"": 1.0, ""unit"": ""m^3/m^3""}",within tolerance,479044,424800,18205,31578,26,137
+Qwen/Qwen3.8-27B-FP8,H1,scale-standard-co2-total-injected,easy,True,"{""value"": 538.65, ""unit"": ""tonnes""}",within tolerance,67668,55200,1220,12256,7,16
+Qwen/Qwen3.8-27B-FP8,H1,scale-standard-co2-leakage-fraction-final,hard,True,"{""value"": 31.1, ""unit"": ""%""}",within tolerance,101331,84000,1445,14822,7,19
+Qwen/Qwen3.8-27B-FP8,H1,scale-standard-co2-leakage-onset,hard,True,"{""value"": 38.85, ""unit"": ""years""}",within tolerance,298701,208800,1906,89184,5,30
+Qwen/Qwen3.8-27B-FP8,H1,scale-standard-co2-mass-in-upper-layer-end-of-injection,medium,True,"{""value"": 412.27, ""unit"": ""tonnes""}",within tolerance,1737647,1596000,23065,106149,34,213
+Qwen/Qwen3.8-27B-FP8,H1,scale-standard-co2-peak-pressure-rise-during-injection,medium,True,"{""value"": 0.3322, ""unit"": ""bar""}",within tolerance,689540,590400,4706,92134,11,67
+Qwen/Qwen3.8-27B-FP8,H2,scale-large-co2-bhp-end-of-injection,easy,True,"{""value"": 167.37416284715195, ""unit"": ""bar""}",within tolerance,62945,50400,838,13493,4,33
+Qwen/Qwen3.8-27B-FP8,H2,scale-large-co2-dissolved-fraction-end-of-injection,medium,True,"{""value"": 15.13, ""unit"": ""%""}",within tolerance,67093,52800,1208,14609,5,17
+Qwen/Qwen3.8-27B-FP8,H2,scale-large-co2-leakage-fraction-final,hard,True,"{""value"": 28.21, ""unit"": ""% of injected CO2""}",within tolerance,66812,52800,1133,14400,5,16
+Qwen/Qwen3.8-27B-FP8,H2,scale-large-co2-leakage-onset,hard,True,"{""value"": 41, ""unit"": ""years""}",within tolerance,149170,126400,3222,16971,10,34
+Qwen/Qwen3.8-27B-FP8,H2,scale-large-co2-mass-in-upper-layer-end-of-injection,medium,True,"{""value"": 427.32, ""unit"": ""tonnes""}",within tolerance,443122,394400,16564,29506,23,127
+Qwen/Qwen3.8-27B-FP8,H2,scale-large-co2-max-gas-saturation-end-of-injection,easy,True,"{""value"": 1.0, ""unit"": ""m^3/m^3""}",within tolerance,376999,336000,7205,20810,22,69
+Qwen/Qwen3.8-27B-FP8,H2,scale-large-co2-peak-pressure-rise-during-injection,medium,True,"{""value"": 0.356, ""unit"": ""bar""}",within tolerance,246128,215200,4091,17216,16,41
+Qwen/Qwen3.8-27B-FP8,H2,scale-large-co2-total-injected,easy,True,"{""value"": 541.0, ""unit"": ""tonnes""}",within tolerance,66713,52800,1188,14337,5,18
+Qwen/Qwen3.8-27B-FP8,H2,scale-small-co2-bhp-end-of-injection,easy,True,"{""value"": 167.3, ""unit"": ""bar""}",within tolerance,77005,62400,1402,13820,5,17
+Qwen/Qwen3.8-27B-FP8,H2,scale-small-co2-total-injected,easy,False,"{""value"": 538650, ""unit"": ""tonnes""}",expected 538.65 t,90590,75200,1933,13924,6,21
+Qwen/Qwen3.8-27B-FP8,H2,scale-small-co2-dissolved-fraction-end-of-injection,medium,True,"{""value"": 16.84, ""unit"": ""%""}",within tolerance,198048,171200,6786,17754,13,59
+Qwen/Qwen3.8-27B-FP8,H2,scale-small-co2-leakage-fraction-final,hard,True,"{""value"": 32.7, ""unit"": ""%""}",within tolerance,67589,52800,1708,14898,5,21
+Qwen/Qwen3.8-27B-FP8,H2,scale-small-co2-leakage-onset,hard,False,"{""value"": 1, ""unit"": ""years""}",expected 35 yr,128634,108000,3419,16144,9,33
+Qwen/Qwen3.8-27B-FP8,H2,scale-small-co2-mass-in-upper-layer-end-of-injection,medium,False,"{""value"": 417.3, ""unit"": ""tonnes""}",expected 409.78 t,358416,317600,14114,24146,20,105
+Qwen/Qwen3.8-27B-FP8,H2,scale-small-co2-max-gas-saturation-end-of-injection,easy,True,"{""value"": 1.0, ""unit"": ""1 (fraction)""}",within tolerance,121938,102400,2473,15173,8,39
+Qwen/Qwen3.8-27B-FP8,H2,scale-small-co2-peak-pressure-rise-during-injection,medium,True,"{""value"": 0.312, ""unit"": ""bar""}",within tolerance,112818,93600,2075,15607,8,25
+Qwen/Qwen3.8-27B-FP8,H2,scale-standard-co2-bhp-end-of-injection,easy,True,"{""value"": 167.32, ""unit"": ""bar""}",within tolerance,86843,65600,1368,20713,6,17
+Qwen/Qwen3.8-27B-FP8,H2,scale-standard-co2-dissolved-fraction-end-of-injection,medium,True,"{""value"": 16.27, ""unit"": ""percent""}",within tolerance,67035,52800,1192,14589,5,19
+Qwen/Qwen3.8-27B-FP8,H2,scale-standard-co2-max-gas-saturation-end-of-injection,easy,True,"{""value"": 1.0, ""unit"": ""fraction""}",within tolerance,80967,65600,1011,14404,6,24
+Qwen/Qwen3.8-27B-FP8,H2,scale-standard-co2-total-injected,easy,True,"{""value"": 538.65, ""unit"": ""tonnes""}",within tolerance,66751,52800,2064,14422,5,24
+Qwen/Qwen3.8-27B-FP8,H2,scale-standard-co2-leakage-fraction-final,hard,True,"{""value"": 31.1, ""unit"": ""%""}",within tolerance,149427,126400,3951,17178,10,48
+Qwen/Qwen3.8-27B-FP8,H2,scale-standard-co2-leakage-onset,hard,True,"{""value"": 39, ""unit"": ""years""}",within tolerance,99039,81600,3030,15787,7,34
+Qwen/Qwen3.8-27B-FP8,H2,scale-standard-co2-mass-in-upper-layer-end-of-injection,medium,True,"{""value"": 413.6, ""unit"": ""tonnes""}",within tolerance,347438,305600,11630,23979,19,96
+Qwen/Qwen3.8-27B-FP8,H2,scale-standard-co2-peak-pressure-rise-during-injection,medium,True,"{""value"": 0.3322, ""unit"": ""bar""}",within tolerance,97710,80000,2145,15426,7,34
+Qwen/Qwen3.8-27B-FP8,H0,scale-large-co2-bhp-end-of-injection,easy,True,"{""value"": 167.374, ""unit"": ""bar""}",within tolerance,82686,38400,1168,40989,4,29
+Qwen/Qwen3.8-27B-FP8,H0,scale-large-co2-dissolved-fraction-end-of-injection,medium,False,,error: ContextWindowExceeded,3649,0,297,1256,0,44
+Qwen/Qwen3.8-27B-FP8,H0,scale-large-co2-leakage-fraction-final,hard,False,,error: ContextWindowExceeded,1405,0,158,774,0,55
+Qwen/Qwen3.8-27B-FP8,H0,scale-large-co2-leakage-onset,hard,True,"{""value"": 41, ""unit"": ""years""}",within tolerance,20010,7200,2019,4135,8,30
+Qwen/Qwen3.8-27B-FP8,H0,scale-large-co2-mass-in-upper-layer-end-of-injection,medium,True,"{""value"": 427.32, ""unit"": ""tonnes""}",within tolerance,93776,64000,10066,8809,18,126
+Qwen/Qwen3.8-27B-FP8,H0,scale-large-co2-max-gas-saturation-end-of-injection,easy,True,"{""value"": 1.0, ""unit"": ""-""}",within tolerance,29060,8800,2437,7829,11,25
+Qwen/Qwen3.8-27B-FP8,H0,scale-large-co2-peak-pressure-rise-during-injection,medium,False,,error: ContextWindowExceeded,60669,8000,2678,42207,0,48
+Qwen/Qwen3.8-27B-FP8,H0,scale-large-co2-total-injected,easy,True,"{""value"": 541.0125, ""unit"": ""tonnes""}",within tolerance,304848,204000,1675,95798,5,30
+Qwen/Qwen3.8-27B-FP8,H0,scale-small-co2-bhp-end-of-injection,easy,True,"{""value"": 167.3, ""unit"": ""bar""}",within tolerance,223157,109600,666,110850,3,30
+Qwen/Qwen3.8-27B-FP8,H0,scale-small-co2-total-injected,easy,True,"{""value"": 538.65, ""unit"": ""tonnes""}",within tolerance,14052,3200,2238,3255,7,28
+Qwen/Qwen3.8-27B-FP8,H0,scale-small-co2-dissolved-fraction-end-of-injection,medium,True,"{""value"": 16.84, ""unit"": ""%""}",within tolerance,160159,77600,1198,78873,4,26
+Qwen/Qwen3.8-27B-FP8,H0,scale-small-co2-leakage-fraction-final,hard,True,"{""value"": 32.69, ""unit"": ""%""}",within tolerance,16531,6400,1872,3585,7,21
+Qwen/Qwen3.8-27B-FP8,H0,scale-small-co2-leakage-onset,hard,True,"{""value"": 35, ""unit"": ""years""}",within tolerance,406879,272800,1409,129380,5,58
+Qwen/Qwen3.8-27B-FP8,H0,scale-small-co2-mass-in-upper-layer-end-of-injection,medium,True,"{""value"": 409.78, ""unit"": ""tonnes""}",within tolerance,48261,26400,9282,8065,17,72
+Qwen/Qwen3.8-27B-FP8,H0,scale-small-co2-max-gas-saturation-end-of-injection,easy,True,"{""value"": 1.0, ""unit"": ""1 (dimensionless, volume fraction)""}",within tolerance,86854,32800,1801,46667,7,637
+Qwen/Qwen3.8-27B-FP8,H0,scale-small-co2-peak-pressure-rise-during-injection,medium,False,"{""value"": 0.0328, ""unit"": ""bar""}",expected 0.312354 bar,239928,191200,2099,40635,7,36
+Qwen/Qwen3.8-27B-FP8,H0,scale-standard-co2-bhp-end-of-injection,easy,True,"{""value"": 167.32, ""unit"": ""bar""}",within tolerance,53931,32000,935,17880,4,15
+Qwen/Qwen3.8-27B-FP8,H0,scale-standard-co2-dissolved-fraction-end-of-injection,medium,False,"{""value"": 15.9, ""unit"": ""%""}",expected 16.2726 %,162013,116000,2073,40358,6,25
+Qwen/Qwen3.8-27B-FP8,H0,scale-standard-co2-max-gas-saturation-end-of-injection,easy,True,"{""value"": 1.0, ""unit"": ""m^3/m^3 (volume fraction)""}",within tolerance,70007,49600,2623,9588,10,28
+Qwen/Qwen3.8-27B-FP8,H0,scale-standard-co2-total-injected,easy,True,"{""value"": 538.65, ""unit"": ""tonnes""}",within tolerance,6826,800,1166,2316,4,15
+Qwen/Qwen3.8-27B-FP8,H0,scale-standard-co2-leakage-fraction-final,hard,True,"{""value"": 31.1, ""unit"": ""%""}",within tolerance,165726,80000,2286,79803,6,41
+Qwen/Qwen3.8-27B-FP8,H0,scale-standard-co2-leakage-onset,hard,False,,error: ContextWindowExceeded,1368,0,225,744,0,29
+Qwen/Qwen3.8-27B-FP8,H0,scale-standard-co2-mass-in-upper-layer-end-of-injection,medium,True,"{""value"": 412.3, ""unit"": ""t""}",within tolerance,1639886,1444800,6231,181698,12,90
+Qwen/Qwen3.8-27B-FP8,H0,scale-standard-co2-peak-pressure-rise-during-injection,medium,True,"{""value"": 0.332, ""unit"": ""bar""}",within tolerance,3113983,2837600,4001,261909,13,124
+Qwen/Qwen3.8-27B-FP8,H1,co2-bhp-end-of-injection,easy,True,"{""value"": 167.32, ""unit"": ""bar""}",within tolerance,161321,131200,1455,28892,6,26
+Qwen/Qwen3.8-27B-FP8,H1,co2-dissolved-fraction-end-of-injection,medium,True,"{""value"": 16.27, ""unit"": ""percent""}",within tolerance,388620,297600,1714,89419,6,32
+Qwen/Qwen3.8-27B-FP8,H1,co2-injection-rate,easy,True,"{""value"": 59.03, ""unit"": ""kg/day""}",within tolerance,118682,72000,599,48853,3,26
+Qwen/Qwen3.8-27B-FP8,H1,co2-max-gas-saturation-end-of-injection,easy,True,"{""value"": 1.0, ""unit"": ""m^3/m^3""}",within tolerance,215765,144000,2062,70233,6,40
+Qwen/Qwen3.8-27B-FP8,H1,co2-residual-fraction-final,medium,True,"{""value"": 16.86, ""unit"": ""%""}",within tolerance,700487,600800,6508,82612,19,68
+Qwen/Qwen3.8-27B-FP8,H1,co2-total-injected,easy,True,"{""value"": 538.65, ""unit"": ""tonnes""}",within tolerance,94449,78400,1945,13183,7,27
+Qwen/Qwen3.8-27B-FP8,H1,ens-most-leakage-scenario,hard,True,"{""choice"": ""scenario_09""}",match,125744,104800,2806,15340,10,34
+Qwen/Qwen3.8-27B-FP8,H1,ens-most-stored-within-pressure-limit,hard,True,"{""choice"": ""scenario_07""}",match,247738,215200,4815,23540,13,54
+Qwen/Qwen3.8-27B-FP8,H1,ens-rate-effect-on-leakage,hard,True,"{""value"": 22.26, ""unit"": ""percentage points""}",within tolerance,315800,257600,2914,53738,9,37
+Qwen/Qwen3.8-27B-FP8,H1,ens-scenarios-within-pressure-limit,hard,False,"{""value"": 3, ""unit"": ""scenarios""}",expected 8 1,107746,90400,1714,13394,9,47
+Qwen/Qwen3.8-27B-FP8,H1,co2-leakage-fraction-final,hard,True,"{""value"": 31.1, ""unit"": ""percent of injected CO2""}",within tolerance,312638,258400,3188,44535,13,91
+Qwen/Qwen3.8-27B-FP8,H1,co2-leakage-onset,hard,True,"{""value"": 39, ""unit"": ""years""}",within tolerance,217254,187200,5200,18305,14,58
+Qwen/Qwen3.8-27B-FP8,H1,co2-mass-in-upper-layer-end-of-injection,medium,False,"{""value"": 2635.8, ""unit"": ""tonnes""}",expected 412.269 t,412001,367200,10256,23584,23,93
+Qwen/Qwen3.8-27B-FP8,H1,co2-mobile-fraction-final,medium,True,"{""value"": 52.0, ""unit"": ""%""}",within tolerance,128186,106400,2379,20223,7,45
+Qwen/Qwen3.8-27B-FP8,H1,co2-peak-pressure-rise-during-injection,medium,True,"{""value"": 0.332228, ""unit"": ""bar""}",within tolerance,219544,190400,3808,15605,16,43
+Qwen/Qwen3.8-27B-FP8,H1,egg-field-oil-rate-final,easy,True,"{""value"": 15.934511440005977, ""unit"": ""m^3/day""}",within tolerance,131258,111200,1913,13698,10,23
+Qwen/Qwen3.8-27B-FP8,H1,egg-first-breakthrough-well,medium,True,"{""choice"": ""PROD2""}",match,103379,87200,1288,12561,8,17
+Qwen/Qwen3.8-27B-FP8,H1,egg-max-injector-bhp,easy,True,"{""value"": 412.52, ""unit"": ""bar""}",within tolerance,98587,80800,1290,14903,7,17
+Qwen/Qwen3.8-27B-FP8,H1,egg-number-of-wells,easy,True,"{""value"": 12, ""unit"": ""wells""}",within tolerance,31947,24800,249,10811,2,7
+Qwen/Qwen3.8-27B-FP8,H1,egg-prod2-final-water-cut,easy,True,"{""value"": 97.35, ""unit"": ""%""}",within tolerance,61778,48800,897,13917,4,28
+Qwen/Qwen3.8-27B-FP8,H1,egg-average-pressure-final,medium,True,"{""value"": 401.4015, ""unit"": ""bar""}",within tolerance,243035,209600,2073,25325,12,60
+Qwen/Qwen3.8-27B-FP8,H1,egg-cumulative-oil,medium,True,"{""value"": 496953.1, ""unit"": ""m^3""}",within tolerance,136901,116800,2761,14965,10,30
+Qwen/Qwen3.8-27B-FP8,H1,egg-first-breakthrough-time,medium,True,"{""value"": 195, ""unit"": ""days""}",within tolerance,82270,68000,1495,13089,6,29
+Qwen/Qwen3.8-27B-FP8,H1,egg-mass-conserved,hard,True,"{""choice"": ""yes""}",match,201883,172000,8403,21000,12,65
+Qwen/Qwen3.8-27B-FP8,H1,egg-recovery-factor,hard,True,"{""value"": 58.78, ""unit"": ""%""}",within tolerance,220297,190400,5764,17844,15,55
+Qwen/Qwen3.8-27B-FP8,H1,egg-top-oil-producer,medium,True,"{""choice"": ""PROD2""}",match,74195,60000,1129,14479,5,29
+Qwen/Qwen3.8-27B-FP8,H1,norne-field-oil-rate-final,easy,True,"{""value"": 7750.33, ""unit"": ""sm3/day""}",within tolerance,78813,65600,1078,12096,6,16
+Qwen/Qwen3.8-27B-FP8,H1,norne-peak-field-oil-rate,medium,True,"{""value"": 34544.11, ""unit"": ""standard cubic metres per day""}",within tolerance,90175,75200,1414,12320,7,20
+Qwen/Qwen3.8-27B-FP8,H1,norne-top-oil-producer,medium,True,"{""choice"": ""B-2H""}",match,213590,184800,3579,20506,12,38
+Qwen/Qwen3.8-27B-FP8,H1,norne-active-wells-final,hard,True,"{""value"": 16, ""unit"": ""wells""}",within tolerance,78275,64000,1166,12721,6,16
+Qwen/Qwen3.8-27B-FP8,H1,norne-field-water-cut-final,hard,True,"{""value"": 64.76, ""unit"": ""%""}",within tolerance,71641,57600,1381,13705,5,38
+Qwen/Qwen3.8-27B-FP8,H1,norne-pressure-change,hard,True,"{""value"": 26.08, ""unit"": ""bar""}",within tolerance,114742,97600,1536,12342,9,19
+Qwen/Qwen3.8-27B-FP8,H1,spe9-cumulative-gas,medium,True,"{""value"": 2167108138, ""unit"": ""m^3""}",within tolerance,951220,875200,15221,33256,42,131
+Qwen/Qwen3.8-27B-FP8,H1,spe9-field-gor-final,medium,True,"{""value"": 995.7130023292594, ""unit"": ""sm^3/sm^3""}",within tolerance,179101,152800,2698,16983,13,30
+Qwen/Qwen3.8-27B-FP8,H1,spe9-field-oil-rate-final,easy,True,"{""value"": 1836.77, ""unit"": ""standard cubic meters per day""}",within tolerance,250426,214400,2572,26448,12,64
+Qwen/Qwen3.8-27B-FP8,H1,spe9-gor-doubling-time,hard,True,"{""value"": 170, ""unit"": ""days""}",within tolerance,96948,79200,2132,15536,7,23
+Qwen/Qwen3.8-27B-FP8,H1,spe9-injector-bhp-final,easy,True,"{""value"": 275.7902917267344, ""unit"": ""bar""}",within tolerance,90323,75200,1101,12113,7,18
+Qwen/Qwen3.8-27B-FP8,H1,spe9-pressure-decline,medium,True,"{""value"": 85.25, ""unit"": ""bar""}",within tolerance,134475,113600,2568,14311,10,26
+Qwen/Qwen3.8-27B-FP8,H1,spe9-producers-on-bhp-final,hard,True,"{""value"": 24, ""unit"": ""producers""}",within tolerance,133387,111200,1875,15279,10,24
+Qwen/Qwen3.8-27B-FP8,H2,co2-bhp-end-of-injection,easy,True,"{""value"": 167.32, ""unit"": ""bar""}",within tolerance,97272,80800,1685,15218,7,22
+Qwen/Qwen3.8-27B-FP8,H2,co2-dissolved-fraction-end-of-injection,medium,True,"{""value"": 16.27, ""unit"": ""percent""}",within tolerance,66625,52800,1131,14493,5,15
+Qwen/Qwen3.8-27B-FP8,H2,co2-injection-rate,easy,True,"{""value"": 59.03, ""unit"": ""kg/day""}",within tolerance,62701,50400,1325,13399,4,16
+Qwen/Qwen3.8-27B-FP8,H2,co2-max-gas-saturation-end-of-injection,easy,True,"{""value"": 1.0, ""unit"": ""fraction of pore volume""}",within tolerance,248004,216000,6822,20408,15,58
+Qwen/Qwen3.8-27B-FP8,H2,co2-residual-fraction-final,medium,True,"{""value"": 16.86, ""unit"": ""%""}",within tolerance,81700,65600,1422,14841,6,17
+Qwen/Qwen3.8-27B-FP8,H2,co2-total-injected,easy,True,"{""value"": 538.65, ""unit"": ""tonnes""}",within tolerance,66675,52800,1165,14423,5,16
+Qwen/Qwen3.8-27B-FP8,H2,ens-most-leakage-scenario,hard,True,"{""choice"": ""scenario_09""}",match,117550,98400,2912,17449,8,28
+Qwen/Qwen3.8-27B-FP8,H2,ens-most-stored-within-pressure-limit,hard,True,"{""choice"": ""scenario_07""}",match,127137,104800,3050,17349,8,28
+Qwen/Qwen3.8-27B-FP8,H2,ens-rate-effect-on-leakage,hard,True,"{""value"": 22.26, ""unit"": ""percentage points""}",within tolerance,109384,90400,2558,15416,8,28
+Qwen/Qwen3.8-27B-FP8,H2,ens-scenarios-within-pressure-limit,hard,True,"{""value"": 8, ""unit"": ""scenarios""}",within tolerance,171914,140800,3548,17088,11,44
+Qwen/Qwen3.8-27B-FP8,H2,co2-leakage-fraction-final,hard,True,"{""value"": 31.1, ""unit"": ""%""}",within tolerance,81240,65600,1385,14675,6,19
+Qwen/Qwen3.8-27B-FP8,H2,co2-leakage-onset,hard,True,"{""value"": 39, ""unit"": ""years""}",within tolerance,114442,95200,2394,16220,8,24
+Qwen/Qwen3.8-27B-FP8,H2,co2-mass-in-upper-layer-end-of-injection,medium,True,"{""value"": 412.27, ""unit"": ""tonnes""}",within tolerance,305032,268800,9329,20063,19,78
+Qwen/Qwen3.8-27B-FP8,H2,co2-mobile-fraction-final,medium,True,"{""value"": 52.0, ""unit"": ""%""}",within tolerance,401637,348800,9911,32991,24,94
+Qwen/Qwen3.8-27B-FP8,H2,co2-peak-pressure-rise-during-injection,medium,True,"{""value"": 0.3322, ""unit"": ""bar""}",within tolerance,178292,152800,3885,17024,12,37
+Qwen/Qwen3.8-27B-FP8,H2,egg-field-oil-rate-final,easy,True,"{""value"": 15.9345, ""unit"": ""m^3/day""}",within tolerance,47957,37600,784,12716,3,12
+Qwen/Qwen3.8-27B-FP8,H2,egg-first-breakthrough-well,medium,True,"{""choice"": ""PROD2""}",match,35295,26400,518,12436,2,10
+Qwen/Qwen3.8-27B-FP8,H2,egg-max-injector-bhp,easy,True,"{""value"": 412.5225, ""unit"": ""bar""}",within tolerance,77394,63200,1383,14192,5,19
+Qwen/Qwen3.8-27B-FP8,H2,egg-number-of-wells,easy,True,"{""value"": 12, ""unit"": ""wells""}",within tolerance,22871,15200,202,12102,1,7
+Qwen/Qwen3.8-27B-FP8,H2,egg-prod2-final-water-cut,easy,True,"{""value"": 97.35, ""unit"": ""percent""}",within tolerance,37209,27200,563,13368,3,10
+Qwen/Qwen3.8-27B-FP8,H2,egg-average-pressure-final,medium,True,"{""value"": 401.4, ""unit"": ""bar""}",within tolerance,74697,61600,1065,13417,5,19
+Qwen/Qwen3.8-27B-FP8,H2,egg-cumulative-oil,medium,False,"{""value"": 552.2, ""unit"": ""m^3""}",expected 496953 m3,188109,163200,3062,16446,12,35
+Qwen/Qwen3.8-27B-FP8,H2,egg-first-breakthrough-time,medium,True,"{""value"": 195, ""unit"": ""days""}",within tolerance,35505,26400,579,12602,2,20
+Qwen/Qwen3.8-27B-FP8,H2,egg-mass-conserved,hard,True,"{""choice"": ""yes""}",match,123353,100000,4180,21808,7,35
+Qwen/Qwen3.8-27B-FP8,H2,egg-recovery-factor,hard,True,"{""value"": 58.13, ""unit"": ""%""}",within tolerance,93839,77600,2031,14707,7,23
+Qwen/Qwen3.8-27B-FP8,H2,egg-top-oil-producer,medium,True,"{""choice"": ""PROD2""}",match,48586,37600,939,13204,3,14
+Qwen/Qwen3.8-27B-FP8,H2,norne-field-oil-rate-final,easy,True,"{""value"": 7750.331437193375, ""unit"": ""sm^3/day""}",within tolerance,83403,67200,1746,15339,6,22
+Qwen/Qwen3.8-27B-FP8,H2,norne-peak-field-oil-rate,medium,True,"{""value"": 34544.1, ""unit"": ""standard m^3/day""}",within tolerance,271592,233600,3475,31318,12,38
+Qwen/Qwen3.8-27B-FP8,H2,norne-top-oil-producer,medium,True,"{""choice"": ""B-2H""}",match,36525,26400,615,13182,2,15
+Qwen/Qwen3.8-27B-FP8,H2,norne-water-injected,medium,True,"{""value"": 102818168.6, ""unit"": ""m^3""}",within tolerance,98430,80800,1865,15913,6,22
+Qwen/Qwen3.8-27B-FP8,H2,norne-active-wells-final,hard,True,"{""value"": 16, ""unit"": ""wells""}",within tolerance,92460,76000,1781,15433,6,21
+Qwen/Qwen3.8-27B-FP8,H2,norne-field-water-cut-final,hard,True,"{""value"": 64.76, ""unit"": ""%""}",within tolerance,110389,91200,2093,16077,7,41
+Qwen/Qwen3.8-27B-FP8,H2,norne-pressure-change,hard,True,"{""value"": 26.05, ""unit"": ""bar""}",within tolerance,120995,102400,2306,14958,8,29
+Qwen/Qwen3.8-27B-FP8,H2,spe9-cumulative-gas,medium,True,"{""value"": 2170104484.5326385, ""unit"": ""m^3 (standard)""}",within tolerance,225545,195200,4568,19686,16,44
+Qwen/Qwen3.8-27B-FP8,H2,spe9-field-gor-final,medium,True,"{""value"": 995.71, ""unit"": ""sm3/sm3""}",within tolerance,81583,65600,2583,15048,6,28
+Qwen/Qwen3.8-27B-FP8,H2,spe9-field-oil-rate-final,easy,True,"{""value"": 1836.77, ""unit"": ""standard m^3/day""}",within tolerance,146498,123200,2223,16766,11,24
+Qwen/Qwen3.8-27B-FP8,H2,spe9-gor-doubling-time,hard,True,"{""value"": 170, ""unit"": ""days""}",within tolerance,175514,149600,3496,18367,11,29
+Qwen/Qwen3.8-27B-FP8,H2,spe9-injector-bhp-final,easy,True,"{""value"": 275.79, ""unit"": ""bar""}",within tolerance,51860,40000,756,13946,4,12
+Qwen/Qwen3.8-27B-FP8,H2,spe9-pressure-decline,medium,True,"{""value"": 85.25, ""unit"": ""bar""}",within tolerance,66789,52800,1178,14642,5,16
+Qwen/Qwen3.8-27B-FP8,H2,spe9-producers-on-bhp-final,hard,True,"{""value"": 24, ""unit"": ""producers""}",within tolerance,53046,40000,935,15068,4,14
+Qwen/Qwen3.8-27B-FP8,H0,co2-bhp-end-of-injection,easy,True,"{""value"": 167.32, ""unit"": ""bar""}",within tolerance,5636,0,742,1851,4,13
+Qwen/Qwen3.8-27B-FP8,H0,co2-dissolved-fraction-end-of-injection,medium,True,"{""value"": 16.27, ""unit"": ""%""}",within tolerance,96707,63200,8388,9296,20,63
+Qwen/Qwen3.8-27B-FP8,H0,co2-injection-rate,easy,True,"{""value"": 59.03, ""unit"": ""kg/day""}",within tolerance,78850,37600,1048,38843,3,17
+Qwen/Qwen3.8-27B-FP8,H0,co2-max-gas-saturation-end-of-injection,easy,True,"{""value"": 1.0, ""unit"": ""1 (dimensionless, fraction of pore volume)""}",within tolerance,778958,512800,2733,253486,17,80
+Qwen/Qwen3.8-27B-FP8,H0,co2-residual-fraction-final,medium,True,"{""value"": 16.86, ""unit"": ""%""}",within tolerance,501999,248800,837,250490,3,49
+Qwen/Qwen3.8-27B-FP8,H0,co2-total-injected,easy,True,"{""value"": 538.65, ""unit"": ""tonnes""}",within tolerance,121950,76000,1180,40152,5,22
+Qwen/Qwen3.8-27B-FP8,H0,ens-most-leakage-scenario,hard,True,"{""choice"": ""scenario_09""}",match,562384,426400,2583,129157,6,44
+Qwen/Qwen3.8-27B-FP8,H0,ens-most-stored-within-pressure-limit,hard,False,,error: ContextWindowExceeded,246221,0,870,241635,0,291
+Qwen/Qwen3.8-27B-FP8,H0,ens-rate-effect-on-leakage,hard,False,,error: ContextWindowExceeded,5814,0,808,1667,0,22
+Qwen/Qwen3.8-27B-FP8,H0,ens-scenarios-within-pressure-limit,hard,True,"{""value"": 8, ""unit"": ""scenarios""}",within tolerance,891543,768000,2381,113013,10,51
+Qwen/Qwen3.8-27B-FP8,H0,co2-leakage-fraction-final,hard,True,"{""value"": 31.1, ""unit"": ""%""}",within tolerance,165868,79200,1657,80077,6,32
+Qwen/Qwen3.8-27B-FP8,H0,co2-leakage-onset,hard,True,"{""value"": 39, ""unit"": ""years""}",within tolerance,241632,185600,2798,48858,7,40
+Qwen/Qwen3.8-27B-FP8,H0,co2-mass-in-upper-layer-end-of-injection,medium,True,"{""value"": 412.27, ""unit"": ""tonnes""}",within tolerance,96836,64800,9219,9742,19,100
+Qwen/Qwen3.8-27B-FP8,H0,co2-mobile-fraction-final,medium,True,"{""value"": 52.0, ""unit"": ""%""}",within tolerance,12022,4000,1075,3516,5,34
+Qwen/Qwen3.8-27B-FP8,H0,co2-peak-pressure-rise-during-injection,medium,True,"{""value"": 0.3322, ""unit"": ""bar""}",within tolerance,20838,8000,2316,4189,9,22
+Qwen/Qwen3.8-27B-FP8,H0,egg-field-oil-rate-final,easy,True,"{""value"": 15.9345, ""unit"": ""m^3/day""}",within tolerance,18920,8000,1108,4913,6,21
+Qwen/Qwen3.8-27B-FP8,H0,egg-first-breakthrough-well,medium,True,"{""choice"": ""PROD2""}",match,4743,0,651,1496,4,16
+Qwen/Qwen3.8-27B-FP8,H0,egg-max-injector-bhp,easy,True,"{""value"": 412.52, ""unit"": ""bar""}",within tolerance,17166,7200,1173,4353,6,22
+Qwen/Qwen3.8-27B-FP8,H0,egg-number-of-wells,easy,True,"{""value"": 12, ""unit"": ""wells""}",within tolerance,2086,0,271,845,2,13
+Qwen/Qwen3.8-27B-FP8,H0,egg-prod2-final-water-cut,easy,True,"{""value"": 97.34959343356296, ""unit"": ""percent""}",within tolerance,6691,0,657,1386,6,18
+Qwen/Qwen3.8-27B-FP8,H0,egg-average-pressure-final,medium,True,"{""value"": 401.4, ""unit"": ""bar""}",within tolerance,15589,6400,1180,3798,6,26
+Qwen/Qwen3.8-27B-FP8,H0,egg-cumulative-oil,medium,True,"{""value"": 501869.9, ""unit"": ""m^3""}",within tolerance,16322,5600,1805,3547,7,29
+Qwen/Qwen3.8-27B-FP8,H0,egg-first-breakthrough-time,medium,False,,error: ContextWindowExceeded,25709,10400,694,10859,0,95
+Qwen/Qwen3.8-27B-FP8,H0,egg-mass-conserved,hard,True,"{""choice"": ""yes""}",match,95667,64800,7313,13854,15,60
+Qwen/Qwen3.8-27B-FP8,H0,egg-recovery-factor,hard,True,"{""value"": 58.78, ""unit"": ""%""}",within tolerance,32149,15200,3582,5072,12,42
+Qwen/Qwen3.8-27B-FP8,H0,egg-top-oil-producer,medium,True,"{""choice"": ""PROD2""}",match,9251,800,1149,3065,5,22
+Qwen/Qwen3.8-27B-FP8,H0,norne-field-oil-rate-final,easy,True,"{""value"": 7750.33, ""unit"": ""sm^3/d""}",within tolerance,145889,118400,2672,13350,14,88
+Qwen/Qwen3.8-27B-FP8,H0,norne-peak-field-oil-rate,medium,True,"{""value"": 34544.11, ""unit"": ""m^3/day""}",within tolerance,12848,1600,1358,2364,8,21
+Qwen/Qwen3.8-27B-FP8,H0,norne-top-oil-producer,medium,True,"{""choice"": ""B-2H""}",match,112207,88000,1818,12805,10,60
+Qwen/Qwen3.8-27B-FP8,H0,norne-water-injected,medium,False,"{""value"": 111179592.4, ""unit"": ""m^3 (standard)""}",expected 1.02818e+08 m3,87137,63200,4387,11349,12,81
+Qwen/Qwen3.8-27B-FP8,H0,norne-active-wells-final,hard,True,"{""value"": 16, ""unit"": ""wells""}",within tolerance,82712,39200,871,41031,3,16
+Qwen/Qwen3.8-27B-FP8,H0,norne-field-water-cut-final,hard,True,"{""value"": 64.76, ""unit"": ""%""}",within tolerance,149646,116000,2606,21245,12,69
+Qwen/Qwen3.8-27B-FP8,H0,norne-pressure-change,hard,True,"{""value"": 26.08, ""unit"": ""bar""}",within tolerance,6786,800,1040,1838,5,15
+Qwen/Qwen3.8-27B-FP8,H0,spe9-cumulative-gas,medium,True,"{""value"": 2167108138.0, ""unit"": ""standard m^3""}",within tolerance,24222,11200,2326,4677,8,50
+Qwen/Qwen3.8-27B-FP8,H0,spe9-field-gor-final,medium,True,"{""value"": 995.713, ""unit"": ""sm3/sm3""}",within tolerance,10663,1600,1313,3028,6,16
+Qwen/Qwen3.8-27B-FP8,H0,spe9-field-oil-rate-final,easy,True,"{""value"": 1836.77, ""unit"": ""sm^3/day""}",within tolerance,10208,1600,1332,2291,7,18
+Qwen/Qwen3.8-27B-FP8,H0,spe9-gor-doubling-time,hard,True,"{""value"": 170, ""unit"": ""days""}",within tolerance,17813,5600,1250,3866,7,52
+Qwen/Qwen3.8-27B-FP8,H0,spe9-injector-bhp-final,easy,False,,error: ContextWindowExceeded,5238,0,443,1496,0,57
+Qwen/Qwen3.8-27B-FP8,H0,spe9-pressure-decline,medium,True,"{""value"": 84.93, ""unit"": ""bar""}",within tolerance,7710,0,798,1661,6,12
+Qwen/Qwen3.8-27B-FP8,H0,spe9-producers-on-bhp-final,hard,True,"{""value"": 24, ""unit"": ""producers""}",within tolerance,21612,8800,1778,4453,8,21
+mistralai/Mistral-Medium-3.5-128B,H1,co2-bhp-end-of-injection,easy,True,"{""value"": 167.32257645431298, ""unit"": ""bar""}",within tolerance,296404,229568,8893,66995,6,244
+mistralai/Mistral-Medium-3.5-128B,H1,co2-dissolved-fraction-end-of-injection,medium,True,"{""value"": 16.2726, ""unit"": ""%""}",within tolerance,112138,89200,3545,23170,6,102
+mistralai/Mistral-Medium-3.5-128B,H1,co2-injection-rate,easy,True,"{""value"": 59.03013698630138, ""unit"": ""kg/day""}",within tolerance,1033256,983136,10592,50694,23,408
+mistralai/Mistral-Medium-3.5-128B,H1,co2-max-gas-saturation-end-of-injection,easy,True,"{""value"": 1.0, ""unit"": """"}",within tolerance,174601,151152,5528,24676,8,159
+mistralai/Mistral-Medium-3.5-128B,H1,co2-residual-fraction-final,medium,True,"{""value"": 16.863299802628706, ""unit"": ""%""}",within tolerance,585210,489440,14171,102795,25,1267
+mistralai/Mistral-Medium-3.5-128B,H1,co2-total-injected,easy,True,"{""value"": 538.65, ""unit"": ""tonnes""}",within tolerance,92216,80352,2567,13187,7,67
+mistralai/Mistral-Medium-3.5-128B,H1,ens-most-leakage-scenario,hard,True,"{""choice"": ""scenario_09""}",match,251852,228528,2457,23839,13,102
+mistralai/Mistral-Medium-3.5-128B,H1,ens-most-stored-within-pressure-limit,hard,False,"{""choice"": ""scenario_01""}",expected 'scenario_07',1617046,1557104,14630,64032,35,460
+mistralai/Mistral-Medium-3.5-128B,H1,ens-rate-effect-on-leakage,hard,True,"{""value"": 22.26, ""unit"": ""percentage points""}",within tolerance,348533,320720,6164,29005,15,183
+mistralai/Mistral-Medium-3.5-128B,H1,ens-scenarios-within-pressure-limit,hard,False,"{""value"": 0, ""unit"": """"}",expected 8 1,268636,246400,4700,23225,14,133
+mistralai/Mistral-Medium-3.5-128B,H1,co2-leakage-fraction-final,hard,True,"{""value"": 31.09597965177277, ""unit"": ""%""}",within tolerance,282784,270224,3190,13348,23,90
+mistralai/Mistral-Medium-3.5-128B,H1,co2-leakage-onset,hard,True,"{""value"": 38.85, ""unit"": ""year""}",within tolerance,693786,573456,5231,122534,16,851
+mistralai/Mistral-Medium-3.5-128B,H1,co2-mass-in-upper-layer-end-of-injection,medium,False,"{""value"": 15.87505709677544, ""unit"": ""tonne""}",expected 412.269 t,1032584,990416,28196,50883,28,727
+mistralai/Mistral-Medium-3.5-128B,H1,co2-mobile-fraction-final,medium,True,"{""value"": 51.99517410851311, ""unit"": ""%""}",within tolerance,344535,297808,3050,47446,22,111
+mistralai/Mistral-Medium-3.5-128B,H1,co2-peak-pressure-rise-during-injection,medium,True,"{""value"": 0.332228, ""unit"": ""bar""}",within tolerance,573324,533408,7346,41464,19,262
+mistralai/Mistral-Medium-3.5-128B,H1,egg-field-oil-rate-final,easy,True,"{""value"": 15.934511440005975, ""unit"": ""m^3/day""}",within tolerance,212776,197168,2616,17018,14,93
+mistralai/Mistral-Medium-3.5-128B,H1,egg-first-breakthrough-well,medium,True,"{""choice"": ""PROD2""}",match,742897,361920,2369,120609,10,485
+mistralai/Mistral-Medium-3.5-128B,H1,egg-max-injector-bhp,easy,True,"{""value"": 412.5225064774555, ""unit"": ""bar""}",within tolerance,355574,307344,1154,48449,8,211
+mistralai/Mistral-Medium-3.5-128B,H1,egg-number-of-wells,easy,True,"{""value"": 12, ""unit"": """"}",within tolerance,43564,32304,1177,11307,3,38
+mistralai/Mistral-Medium-3.5-128B,H1,egg-prod2-final-water-cut,easy,True,"{""value"": 97.34959343356296, ""unit"": ""%""}",within tolerance,44817,32352,1260,12636,3,41
+mistralai/Mistral-Medium-3.5-128B,H1,egg-average-pressure-final,medium,True,"{""value"": 401.4015319494772, ""unit"": ""bar""}",within tolerance,97136,80816,3315,16698,6,91
+mistralai/Mistral-Medium-3.5-128B,H1,egg-cumulative-oil,medium,False,"{""value"": 507414.70823590405, ""unit"": ""m^3""}",expected 496953 m3,187443,174064,4220,14766,14,126
+mistralai/Mistral-Medium-3.5-128B,H1,egg-first-breakthrough-time,medium,True,"{""value"": 195.0, ""unit"": ""day""}",within tolerance,383036,348720,2549,34990,13,156
+mistralai/Mistral-Medium-3.5-128B,H1,egg-mass-conserved,hard,True,"{""choice"": ""yes""}",match,525278,496384,16337,29285,23,427
+mistralai/Mistral-Medium-3.5-128B,H1,egg-recovery-factor,hard,True,"{""value"": 58.13, ""unit"": ""%""}",within tolerance,142153,124544,5333,19066,9,135
+mistralai/Mistral-Medium-3.5-128B,H1,egg-top-oil-producer,medium,True,"{""choice"": ""PROD2""}",match,87650,70352,2448,17640,5,70
+mistralai/Mistral-Medium-3.5-128B,H1,norne-field-oil-rate-final,easy,True,"{""value"": 7750.3314371933775, ""unit"": ""m^3/day""}",within tolerance,1122751,1052832,4482,71184,21,356
+mistralai/Mistral-Medium-3.5-128B,H1,norne-peak-field-oil-rate,medium,True,"{""value"": 34544.11376832633, ""unit"": ""m^3/day""}",within tolerance,130350,117584,2237,13577,10,83
+mistralai/Mistral-Medium-3.5-128B,H1,norne-top-oil-producer,medium,True,"{""choice"": ""B-2H""}",match,305460,289600,6034,17529,22,224
+mistralai/Mistral-Medium-3.5-128B,H1,norne-water-injected,medium,True,"{""value"": 102818168.6, ""unit"": ""m^3""}",within tolerance,255714,235360,7073,22438,14,194
+mistralai/Mistral-Medium-3.5-128B,H1,norne-active-wells-final,hard,True,"{""value"": 16, ""unit"": """"}",within tolerance,234773,219168,3375,16861,16,142
+mistralai/Mistral-Medium-3.5-128B,H1,norne-field-water-cut-final,hard,True,"{""value"": 64.76375778173905, ""unit"": ""%""}",within tolerance,919533,374480,4509,120177,21,873
+mistralai/Mistral-Medium-3.5-128B,H1,norne-pressure-change,hard,True,"{""value"": 26.082467288502528, ""unit"": ""bar""}",within tolerance,92299,74448,1866,18355,5,147
+mistralai/Mistral-Medium-3.5-128B,H1,spe9-cumulative-gas,medium,True,"{""value"": 2170104484.5326376, ""unit"": ""standard cubic metres""}",within tolerance,3308857,3213728,9943,101241,36,627
+mistralai/Mistral-Medium-3.5-128B,H1,spe9-field-gor-final,medium,True,"{""value"": 995.7130023292594, ""unit"": ""sm3/sm3""}",within tolerance,183179,167872,4220,16239,13,107
+mistralai/Mistral-Medium-3.5-128B,H1,spe9-field-oil-rate-final,easy,True,"{""value"": 1836.77, ""unit"": ""Sm3/day""}",within tolerance,291661,278256,4299,13915,23,115
+mistralai/Mistral-Medium-3.5-128B,H1,spe9-gor-doubling-time,hard,True,"{""value"": 170.0, ""unit"": ""day""}",within tolerance,172372,156112,4779,18339,11,120
+mistralai/Mistral-Medium-3.5-128B,H1,spe9-injector-bhp-final,easy,True,"{""value"": 275.7902917267344, ""unit"": ""bar""}",within tolerance,653429,562320,2103,91624,10,335
+mistralai/Mistral-Medium-3.5-128B,H1,spe9-pressure-decline,medium,True,"{""value"": 84.93109473817707, ""unit"": ""bar""}",within tolerance,786444,702288,1767,84289,11,234
+mistralai/Mistral-Medium-3.5-128B,H1,spe9-producers-on-bhp-final,hard,True,"{""value"": 24, ""unit"": """"}",within tolerance,163311,147712,4018,16352,11,107
+mistralai/Mistral-Medium-3.5-128B,H2,co2-bhp-end-of-injection,easy,True,"{""value"": 167.32257645431298, ""unit"": ""bar""}",within tolerance,79635,59952,1687,19723,4,52
+mistralai/Mistral-Medium-3.5-128B,H2,co2-dissolved-fraction-end-of-injection,medium,False,"{""value"": 16.955447006827416, ""unit"": ""%""}",expected 16.2726 %,149999,127920,6389,24410,7,149
+mistralai/Mistral-Medium-3.5-128B,H2,co2-injection-rate,easy,True,"{""value"": 59.025, ""unit"": ""kg/day""}",within tolerance,85452,65280,36269,20378,5,992
+mistralai/Mistral-Medium-3.5-128B,H2,co2-max-gas-saturation-end-of-injection,easy,True,"{""value"": 1.0, ""unit"": ""-""}",within tolerance,216628,187824,4727,30339,9,113
+mistralai/Mistral-Medium-3.5-128B,H2,co2-residual-fraction-final,medium,True,"{""value"": 16.8633, ""unit"": ""%""}",within tolerance,282852,248672,2959,35127,13,343
+mistralai/Mistral-Medium-3.5-128B,H2,co2-total-injected,easy,True,"{""value"": 538.65, ""unit"": ""tonnes""}",within tolerance,138840,117904,3298,21586,7,243
+mistralai/Mistral-Medium-3.5-128B,H2,ens-most-leakage-scenario,hard,True,"{""choice"": ""scenario_09""}",match,181283,158384,3644,23900,9,99
+mistralai/Mistral-Medium-3.5-128B,H2,ens-most-stored-within-pressure-limit,hard,True,"{""choice"": ""scenario_07""}",match,93629,78480,2838,16224,6,72
+mistralai/Mistral-Medium-3.5-128B,H2,ens-rate-effect-on-leakage,hard,True,"{""value"": 22.2626, ""unit"": ""percentage points""}",within tolerance,500039,463072,8168,38064,19,559
+mistralai/Mistral-Medium-3.5-128B,H2,ens-scenarios-within-pressure-limit,hard,False,"{""value"": 3, ""unit"": ""scenarios""}",expected 8 1,131642,105088,4460,27324,6,196
+mistralai/Mistral-Medium-3.5-128B,H2,co2-leakage-fraction-final,hard,True,"{""value"": 31.09597965177277, ""unit"": ""%""}",within tolerance,371009,328288,8334,43447,12,287
+mistralai/Mistral-Medium-3.5-128B,H2,co2-leakage-onset,hard,True,"{""value"": 38.97330595482546, ""unit"": ""year""}",within tolerance,206155,191088,4913,16396,15,126
+mistralai/Mistral-Medium-3.5-128B,H2,co2-mass-in-upper-layer-end-of-injection,medium,False,"{""value"": 13.17584807526072, ""unit"": ""tonne""}",expected 412.269 t,675880,646112,20884,36799,31,504
+mistralai/Mistral-Medium-3.5-128B,H2,co2-mobile-fraction-final,medium,True,"{""value"": 51.99517410851311, ""unit"": ""%""}",within tolerance,393854,374496,7425,20888,25,899
+mistralai/Mistral-Medium-3.5-128B,H2,co2-peak-pressure-rise-during-injection,medium,False,"{""value"": 0.5804195290631429, ""unit"": ""bar""}",expected 0.332228 bar,189428,174816,5946,16940,13,148
+mistralai/Mistral-Medium-3.5-128B,H2,egg-field-oil-rate-final,easy,True,"{""value"": 15.934511440005975, ""unit"": ""m^3/day""}",within tolerance,81594,69504,3021,12899,6,74
+mistralai/Mistral-Medium-3.5-128B,H2,egg-first-breakthrough-well,medium,True,"{""choice"": ""PROD2""}",match,212447,188560,2139,24170,10,463
+mistralai/Mistral-Medium-3.5-128B,H2,egg-max-injector-bhp,easy,True,"{""value"": 412.5225064774555, ""unit"": ""bar""}",within tolerance,82332,65376,1688,17012,5,175
+mistralai/Mistral-Medium-3.5-128B,H2,egg-number-of-wells,easy,True,"{""value"": 12, ""unit"": """"}",within tolerance,32691,21792,1670,11123,2,44
+mistralai/Mistral-Medium-3.5-128B,H2,egg-prod2-final-water-cut,easy,True,"{""value"": 97.34959343356296, ""unit"": ""percent""}",within tolerance,49823,35760,1691,14114,3,47
+mistralai/Mistral-Medium-3.5-128B,H2,egg-average-pressure-final,medium,True,"{""value"": 401.4015319494772, ""unit"": ""bar""}",within tolerance,60840,47168,1801,14041,4,46
+mistralai/Mistral-Medium-3.5-128B,H2,egg-cumulative-oil,medium,True,"{""value"": 496953.1245869589, ""unit"": ""m^3""}",within tolerance,315301,296880,5934,20504,18,233
+mistralai/Mistral-Medium-3.5-128B,H2,egg-first-breakthrough-time,medium,True,"{""value"": 195, ""unit"": ""day""}",within tolerance,62114,48384,2471,13871,4,149
+mistralai/Mistral-Medium-3.5-128B,H2,egg-mass-conserved,hard,True,"{""choice"": ""yes""}",match,438446,411472,7548,29878,18,479
+mistralai/Mistral-Medium-3.5-128B,H2,egg-recovery-factor,hard,True,"{""value"": 58.164659097233994, ""unit"": ""%""}",within tolerance,1409551,1377696,12135,40471,44,331
+mistralai/Mistral-Medium-3.5-128B,H2,egg-top-oil-producer,medium,True,"{""choice"": ""PROD2""}",match,208547,186768,2997,22356,11,341
+mistralai/Mistral-Medium-3.5-128B,H2,norne-field-oil-rate-final,easy,True,"{""value"": 7750.3314371933775, ""unit"": ""m^3/day""}",within tolerance,305258,278560,3336,28187,13,96
+mistralai/Mistral-Medium-3.5-128B,H2,norne-peak-field-oil-rate,medium,True,"{""value"": 34544.11376832633, ""unit"": ""m^3/day""}",within tolerance,131630,117280,3545,16170,9,83
+mistralai/Mistral-Medium-3.5-128B,H2,norne-top-oil-producer,medium,True,"{""choice"": ""B-2H""}",match,296102,270912,5788,26802,14,333
+mistralai/Mistral-Medium-3.5-128B,H2,norne-water-injected,medium,True,"{""value"": 102818168.6003865, ""unit"": ""m^3""}",within tolerance,257941,239008,9667,20893,15,268
+mistralai/Mistral-Medium-3.5-128B,H2,norne-active-wells-final,hard,True,"{""value"": 16, ""unit"": """"}",within tolerance,130497,117824,2285,13300,10,68
+mistralai/Mistral-Medium-3.5-128B,H2,norne-field-water-cut-final,hard,True,"{""value"": 64.76375778173907, ""unit"": ""%""}",within tolerance,112588,95568,4398,17696,7,214
+mistralai/Mistral-Medium-3.5-128B,H2,norne-pressure-change,hard,True,"{""value"": 26.082467288502528, ""unit"": ""bar""}",within tolerance,127184,105168,1796,22340,7,180
+mistralai/Mistral-Medium-3.5-128B,H2,spe9-cumulative-gas,medium,True,"{""value"": 2167108138.1291227, ""unit"": ""standard cubic metres""}",within tolerance,258587,238768,7381,21877,16,249
+mistralai/Mistral-Medium-3.5-128B,H2,spe9-field-gor-final,medium,True,"{""value"": 995.7130023292594, ""unit"": ""sm3/sm3""}",within tolerance,254537,221456,5625,33863,10,477
+mistralai/Mistral-Medium-3.5-128B,H2,spe9-field-oil-rate-final,easy,True,"{""value"": 1836.7685680200282, ""unit"": ""m^3/day""}",within tolerance,147364,132320,4066,16660,10,122
+mistralai/Mistral-Medium-3.5-128B,H2,spe9-gor-doubling-time,hard,True,"{""value"": 170.0, ""unit"": ""day""}",within tolerance,183680,160560,10168,23593,10,260
+mistralai/Mistral-Medium-3.5-128B,H2,spe9-injector-bhp-final,easy,True,"{""value"": 275.7902917267344, ""unit"": ""bar""}",within tolerance,80692,68944,2738,12401,6,67
+mistralai/Mistral-Medium-3.5-128B,H2,spe9-pressure-decline,medium,True,"{""value"": 85.2477484463441, ""unit"": ""bar""}",within tolerance,104742,87760,2245,17513,6,180
+mistralai/Mistral-Medium-3.5-128B,H2,spe9-producers-on-bhp-final,hard,True,"{""value"": 24, ""unit"": ""count""}",within tolerance,200429,178384,2651,22838,11,330
+mistralai/Mistral-Medium-3.5-128B,H0,co2-bhp-end-of-injection,easy,True,"{""value"": 167.32257645431298, ""unit"": ""bar""}",within tolerance,279753,224784,3124,55822,7,225
+mistralai/Mistral-Medium-3.5-128B,H0,co2-dissolved-fraction-end-of-injection,medium,False,,no JSON answer found,6610978,6486544,29991,130425,59,1334
+mistralai/Mistral-Medium-3.5-128B,H0,co2-injection-rate,easy,False,,error: ContextWindowExceeded,76064,38896,1371,37510,0,138
+mistralai/Mistral-Medium-3.5-128B,H0,co2-max-gas-saturation-end-of-injection,easy,True,"{""value"": 1.0, ""unit"": """"}",within tolerance,14189,12672,3368,1993,10,92
+mistralai/Mistral-Medium-3.5-128B,H0,co2-residual-fraction-final,medium,True,"{""value"": 16.8633, ""unit"": ""%""}",within tolerance,396188,274576,2938,122452,7,256
+mistralai/Mistral-Medium-3.5-128B,H0,co2-total-injected,easy,True,"{""value"": 538.65, ""unit"": ""tonnes""}",within tolerance,15221,13184,6034,2429,9,145
+mistralai/Mistral-Medium-3.5-128B,H0,ens-most-leakage-scenario,hard,False,,error: ContextWindowExceeded,406028,295904,1347,110613,0,390
+mistralai/Mistral-Medium-3.5-128B,H0,ens-most-stored-within-pressure-limit,hard,False,"{""choice"": ""scenario_09""}",expected 'scenario_07',3094799,2933520,6011,162946,22,565
+mistralai/Mistral-Medium-3.5-128B,H0,ens-rate-effect-on-leakage,hard,False,,error: ContextWindowExceeded,662284,505792,3680,157254,0,433
+mistralai/Mistral-Medium-3.5-128B,H0,ens-scenarios-within-pressure-limit,hard,False,"{""value"": 3, ""unit"": """"}",expected 8 1,40815,32752,3322,8529,8,271
+mistralai/Mistral-Medium-3.5-128B,H0,co2-leakage-fraction-final,hard,True,"{""value"": 31.09597965177277, ""unit"": ""%""}",within tolerance,237876,196592,3882,42463,7,220
+mistralai/Mistral-Medium-3.5-128B,H0,co2-leakage-onset,hard,False,"{""value"": 1, ""unit"": ""year""}",expected 39 yr,1067628,916320,19438,152727,14,795
+mistralai/Mistral-Medium-3.5-128B,H0,co2-mass-in-upper-layer-end-of-injection,medium,False,"{""value"": 13.175848, ""unit"": ""tonne""}",expected 412.269 t,2158483,2057264,23468,106464,25,850
+mistralai/Mistral-Medium-3.5-128B,H0,co2-mobile-fraction-final,medium,False,,error: ContextWindowExceeded,324001,243616,3378,80945,0,246
+mistralai/Mistral-Medium-3.5-128B,H0,co2-peak-pressure-rise-during-injection,medium,True,"{""value"": 0.332228333, ""unit"": ""bar""}",within tolerance,1237918,1193776,9228,46145,31,372
+mistralai/Mistral-Medium-3.5-128B,H0,egg-field-oil-rate-final,easy,True,"{""value"": 15.934511440005975, ""unit"": ""m^3/day""}",within tolerance,792969,716576,4769,76934,12,504
+mistralai/Mistral-Medium-3.5-128B,H0,egg-first-breakthrough-well,medium,True,"{""choice"": ""PROD2""}",match,4418,3536,1423,1203,5,47
+mistralai/Mistral-Medium-3.5-128B,H0,egg-max-injector-bhp,easy,True,"{""value"": 412.5225064774555, ""unit"": ""bar""}",within tolerance,394627,355040,4129,40324,13,272
+mistralai/Mistral-Medium-3.5-128B,H0,egg-number-of-wells,easy,True,"{""value"": 12, ""unit"": """"}",within tolerance,3427,2480,1161,1240,3,78
+mistralai/Mistral-Medium-3.5-128B,H0,egg-prod2-final-water-cut,easy,True,"{""value"": 97.34959343356296, ""unit"": ""%""}",within tolerance,9989,6416,1210,3878,4,38
+mistralai/Mistral-Medium-3.5-128B,H0,egg-average-pressure-final,medium,True,"{""value"": 401.4015319494772, ""unit"": ""bar""}",within tolerance,1030397,920176,2030,110839,11,449
+mistralai/Mistral-Medium-3.5-128B,H0,egg-cumulative-oil,medium,True,"{""value"": 496953.12458695914, ""unit"": ""m\u00b3""}",within tolerance,33208,25456,5482,8513,8,152
+mistralai/Mistral-Medium-3.5-128B,H0,egg-first-breakthrough-time,medium,True,"{""value"": 195.0, ""unit"": ""day""}",within tolerance,9532,8144,2781,1608,10,170
+mistralai/Mistral-Medium-3.5-128B,H0,egg-mass-conserved,hard,True,"{""choice"": ""yes""}",match,414582,370336,6317,46115,11,285
+mistralai/Mistral-Medium-3.5-128B,H0,egg-recovery-factor,hard,False,,error: ContextWindowExceeded,5418,4096,1383,2053,0,57
+mistralai/Mistral-Medium-3.5-128B,H0,egg-top-oil-producer,medium,True,"{""choice"": ""PROD2""}",match,813009,737392,5034,76866,20,405
+mistralai/Mistral-Medium-3.5-128B,H0,norne-field-oil-rate-final,easy,True,"{""value"": 7750.3314371933775, ""unit"": ""m\u00b3/day""}",within tolerance,669741,625072,5792,46302,17,314
+mistralai/Mistral-Medium-3.5-128B,H0,norne-peak-field-oil-rate,medium,True,"{""value"": 34544.11, ""unit"": ""m^3/day""}",within tolerance,1909249,1778720,7424,132471,17,669
+mistralai/Mistral-Medium-3.5-128B,H0,norne-top-oil-producer,medium,True,"{""choice"": ""B-2H""}",match,43334,37424,4521,7413,13,100
+mistralai/Mistral-Medium-3.5-128B,H0,norne-water-injected,medium,False,"{""value"": 22180262.160612892, ""unit"": ""standard cubic metres""}",expected 1.02818e+08 m3,1297277,1220288,10450,78944,21,381
+mistralai/Mistral-Medium-3.5-128B,H0,norne-active-wells-final,hard,True,"{""value"": 16, ""unit"": """"}",within tolerance,209971,164496,3166,46009,6,167
+mistralai/Mistral-Medium-3.5-128B,H0,norne-field-water-cut-final,hard,False,,error: ContextWindowExceeded,382839,344688,2043,39381,0,266
+mistralai/Mistral-Medium-3.5-128B,H0,norne-pressure-change,hard,True,"{""value"": 26.082467288502528, ""unit"": ""bar""}",within tolerance,22808,15360,2266,7990,9,662
+mistralai/Mistral-Medium-3.5-128B,H0,spe9-cumulative-gas,medium,True,"{""value"": 2170104484.5326395, ""unit"": ""sm3""}",within tolerance,1540170,1426544,5340,115527,15,508
+mistralai/Mistral-Medium-3.5-128B,H0,spe9-field-gor-final,medium,True,"{""value"": 995.7130023292594, ""unit"": ""sm3/sm3""}",within tolerance,65835,58544,8637,8924,14,180
+mistralai/Mistral-Medium-3.5-128B,H0,spe9-field-oil-rate-final,easy,True,"{""value"": 1836.768568, ""unit"": ""standard cubic metres per day""}",within tolerance,1656651,1542448,6974,115872,16,568
+mistralai/Mistral-Medium-3.5-128B,H0,spe9-gor-doubling-time,hard,True,"{""value"": 170, ""unit"": ""day""}",within tolerance,1032405,954112,7313,79817,16,352
+mistralai/Mistral-Medium-3.5-128B,H0,spe9-injector-bhp-final,easy,True,"{""value"": 275.7902917267344, ""unit"": ""bar""}",within tolerance,485332,409664,1391,76229,8,224
+mistralai/Mistral-Medium-3.5-128B,H0,spe9-pressure-decline,medium,True,"{""value"": 84.93109473817707, ""unit"": ""bar""}",within tolerance,8011,6320,1872,2163,6,43
+mistralai/Mistral-Medium-3.5-128B,H0,spe9-producers-on-bhp-final,hard,True,"{""value"": 24, ""unit"": """"}",within tolerance,28756,25168,1875,4739,11,47
+moonshotai/Kimi-K2.6,H1,co2-bhp-end-of-injection,easy,True,"{""value"": 167.32, ""unit"": ""bar""}",within tolerance,79910,73888,2356,11292,7,33
+moonshotai/Kimi-K2.6,H1,co2-dissolved-fraction-end-of-injection,medium,True,"{""value"": 16.27, ""unit"": ""%""}",within tolerance,599534,561280,4091,43391,15,219
+moonshotai/Kimi-K2.6,H1,co2-injection-rate,easy,True,"{""value"": 59.03013698630138, ""unit"": ""kg/day""}",within tolerance,158178,147296,4711,16136,12,137
+moonshotai/Kimi-K2.6,H1,co2-max-gas-saturation-end-of-injection,easy,True,"{""value"": 1.0, ""unit"": ""dimensionless""}",within tolerance,123183,116960,2919,11459,11,65
+moonshotai/Kimi-K2.6,H1,co2-residual-fraction-final,medium,True,"{""value"": 16.86, ""unit"": ""%""}",within tolerance,186145,173024,5899,18271,13,169
+moonshotai/Kimi-K2.6,H1,co2-total-injected,easy,True,"{""value"": 538.65, ""unit"": ""tonnes""}",within tolerance,67928,57856,3028,15356,5,49
+moonshotai/Kimi-K2.6,H1,ens-most-leakage-scenario,hard,True,"{""choice"": ""scenario_09""}",match,145758,132640,4498,18325,9,58
+moonshotai/Kimi-K2.6,H1,ens-most-stored-within-pressure-limit,hard,True,"{""choice"": ""scenario_07""}",match,337086,296864,5028,45472,10,204
+moonshotai/Kimi-K2.6,H1,ens-rate-effect-on-leakage,hard,True,"{""value"": 22.26, ""unit"": ""percentage points""}",within tolerance,124591,116288,4298,13535,10,59
+moonshotai/Kimi-K2.6,H1,ens-scenarios-within-pressure-limit,hard,True,"{""value"": 8, ""unit"": ""scenarios""}",within tolerance,546254,490336,4402,55688,12,355
+moonshotai/Kimi-K2.6,H1,co2-leakage-fraction-final,hard,True,"{""value"": 31.09597965177277, ""unit"": ""%""}",within tolerance,71163,65312,2679,11178,6,36
+moonshotai/Kimi-K2.6,H1,co2-leakage-onset,hard,False,"{""value"": 1.0, ""unit"": ""year""}",expected 39 yr,77560,70240,3038,12551,6,47
+moonshotai/Kimi-K2.6,H1,co2-mass-in-upper-layer-end-of-injection,medium,True,"{""value"": 412.27, ""unit"": ""tonnes""}",within tolerance,1084205,1003904,7169,85285,19,234
+moonshotai/Kimi-K2.6,H1,co2-mobile-fraction-final,medium,True,"{""value"": 52.0, ""unit"": ""%""}",within tolerance,53746,46784,2769,12269,4,214
+moonshotai/Kimi-K2.6,H1,co2-peak-pressure-rise-during-injection,medium,True,"{""value"": 0.3322283331901394, ""unit"": ""bar""}",within tolerance,49362,43936,1519,10718,4,28
+moonshotai/Kimi-K2.6,H1,egg-field-oil-rate-final,easy,True,"{""value"": 15.934511440005975, ""unit"": ""m\u00b3/day""}",within tolerance,474241,436288,3419,43118,12,191
+moonshotai/Kimi-K2.6,H1,egg-first-breakthrough-well,medium,True,"{""choice"": ""PROD2""}",match,260628,224736,1630,41183,7,216
+moonshotai/Kimi-K2.6,H1,egg-max-injector-bhp,easy,True,"{""value"": 412.5225064774555, ""unit"": ""bar""}",within tolerance,58221,53088,978,10460,5,18
+moonshotai/Kimi-K2.6,H1,egg-number-of-wells,easy,True,"{""value"": 12, ""unit"": ""wells""}",within tolerance,37474,33152,483,9646,3,13
+moonshotai/Kimi-K2.6,H1,egg-prod2-final-water-cut,easy,True,"{""value"": 97.34959343356296, ""unit"": ""%""}",within tolerance,39044,33984,786,10362,3,16
+moonshotai/Kimi-K2.6,H1,egg-average-pressure-final,medium,True,"{""value"": 401.4015319494772, ""unit"": ""bar""}",within tolerance,180289,144512,1338,41058,5,132
+moonshotai/Kimi-K2.6,H1,egg-cumulative-oil,medium,True,"{""value"": 501869.9039427219, ""unit"": ""m\u00b3""}",within tolerance,88461,81248,2233,12471,7,54
+moonshotai/Kimi-K2.6,H1,egg-first-breakthrough-time,medium,True,"{""value"": 195.0, ""unit"": ""days""}",within tolerance,114468,96768,2745,22941,6,179
+moonshotai/Kimi-K2.6,H1,egg-mass-conserved,hard,True,"{""choice"": ""yes""}",match,393169,354208,4783,44245,10,207
+moonshotai/Kimi-K2.6,H1,egg-recovery-factor,hard,True,"{""value"": 58.7, ""unit"": ""%""}",within tolerance,133707,125696,7432,13252,11,161
+moonshotai/Kimi-K2.6,H1,egg-top-oil-producer,medium,True,"{""choice"": ""PROD2""}",match,69729,64192,1718,10794,6,46
+moonshotai/Kimi-K2.6,H1,norne-field-oil-rate-final,easy,True,"{""value"": 7750.33, ""unit"": ""standard cubic metres per day""}",within tolerance,225598,205856,6484,24977,13,82
+moonshotai/Kimi-K2.6,H1,norne-peak-field-oil-rate,medium,True,"{""value"": 34544.11376832633, ""unit"": ""sm3/day""}",within tolerance,188000,172736,4503,20443,12,65
+moonshotai/Kimi-K2.6,H1,norne-top-oil-producer,medium,True,"{""choice"": ""B-2H""}",match,305250,268032,2486,42489,8,127
+moonshotai/Kimi-K2.6,H1,norne-water-injected,medium,True,"{""value"": 102818169, ""unit"": ""standard cubic metres""}",within tolerance,1963613,1911488,31257,56973,41,605
+moonshotai/Kimi-K2.6,H1,norne-active-wells-final,hard,True,"{""value"": 16, ""unit"": ""wells""}",within tolerance,80685,74752,1361,11213,7,23
+moonshotai/Kimi-K2.6,H1,norne-field-water-cut-final,hard,True,"{""value"": 64.764, ""unit"": ""percent""}",within tolerance,500525,457472,7075,48213,12,353
+moonshotai/Kimi-K2.6,H1,norne-pressure-change,hard,True,"{""value"": 26.047005660588184, ""unit"": ""bar""}",within tolerance,599063,531744,3017,72564,10,272
+moonshotai/Kimi-K2.6,H1,spe9-cumulative-gas,medium,True,"{""value"": 2170104484.532639, ""unit"": ""standard cubic metres""}",within tolerance,467329,450720,16299,21496,32,227
+moonshotai/Kimi-K2.6,H1,spe9-field-gor-final,medium,True,"{""value"": 995.71, ""unit"": ""sm3/sm3""}",within tolerance,350234,312096,4287,43338,9,171
+moonshotai/Kimi-K2.6,H1,spe9-field-oil-rate-final,easy,True,"{""value"": 1836.77, ""unit"": ""sm\u00b3/day""}",within tolerance,85511,78688,2589,12115,7,36
+moonshotai/Kimi-K2.6,H1,spe9-gor-doubling-time,hard,True,"{""value"": 170, ""unit"": ""days""}",within tolerance,99380,91648,5325,12966,8,105
+moonshotai/Kimi-K2.6,H1,spe9-injector-bhp-final,easy,True,"{""value"": 275.7902917267344, ""unit"": ""bar""}",within tolerance,49649,44416,957,10563,4,17
+moonshotai/Kimi-K2.6,H1,spe9-pressure-decline,medium,True,"{""value"": 85.2477484463441, ""unit"": ""bar""}",within tolerance,93069,86912,2974,11423,8,51
+moonshotai/Kimi-K2.6,H1,spe9-producers-on-bhp-final,hard,True,"{""value"": 24, ""unit"": ""producers""}",within tolerance,48274,43168,839,10426,4,19
+moonshotai/Kimi-K2.6,H2,co2-bhp-end-of-injection,easy,True,"{""value"": 167.32257645431298, ""unit"": ""bar""}",within tolerance,60875,55488,1552,10793,5,32
+moonshotai/Kimi-K2.6,H2,co2-dissolved-fraction-end-of-injection,medium,True,"{""value"": 16.27, ""unit"": ""%""}",within tolerance,115522,107264,3087,13652,9,56
+moonshotai/Kimi-K2.6,H2,co2-injection-rate,easy,True,"{""value"": 59.03013698630137, ""unit"": ""kg/day""}",within tolerance,135145,121984,11293,18498,9,199
+moonshotai/Kimi-K2.6,H2,co2-max-gas-saturation-end-of-injection,easy,True,"{""value"": 1.0, ""unit"": ""dimensionless""}",within tolerance,40780,35200,1190,11038,3,23
+moonshotai/Kimi-K2.6,H2,co2-residual-fraction-final,medium,True,"{""value"": 16.86, ""unit"": ""percent""}",within tolerance,68230,60672,3489,12959,5,72
+moonshotai/Kimi-K2.6,H2,co2-total-injected,easy,True,"{""value"": 538.65, ""unit"": ""tonnes""}",within tolerance,85971,76256,4255,15110,6,69
+moonshotai/Kimi-K2.6,H2,ens-most-leakage-scenario,hard,True,"{""choice"": ""scenario_09""}",match,100690,87840,3362,18267,7,49
+moonshotai/Kimi-K2.6,H2,ens-most-stored-within-pressure-limit,hard,True,"{""choice"": ""scenario_07""}",match,174131,156992,5045,22423,10,71
+moonshotai/Kimi-K2.6,H2,ens-rate-effect-on-leakage,hard,True,"{""value"": 22.26256058880921, ""unit"": ""percentage points""}",within tolerance,69462,62048,2421,12848,5,39
+moonshotai/Kimi-K2.6,H2,ens-scenarios-within-pressure-limit,hard,True,"{""value"": 8, ""unit"": ""scenarios""}",within tolerance,84261,75520,2355,13935,6,139
+moonshotai/Kimi-K2.6,H2,co2-leakage-fraction-final,hard,True,"{""value"": 31.09597965177277, ""unit"": ""%""}",within tolerance,102343,94592,4899,13152,8,86
+moonshotai/Kimi-K2.6,H2,co2-leakage-onset,hard,False,"{""value"": 1.0, ""unit"": ""years since injection started""}",expected 39 yr,209255,193952,12952,20676,12,344
+moonshotai/Kimi-K2.6,H2,co2-mass-in-upper-layer-end-of-injection,medium,True,"{""value"": 412.2694855534084, ""unit"": ""tonnes""}",within tolerance,195022,180032,8053,20215,13,165
+moonshotai/Kimi-K2.6,H2,co2-mobile-fraction-final,medium,True,"{""value"": 52.0, ""unit"": ""%""}",within tolerance,66499,59904,1555,12018,5,155
+moonshotai/Kimi-K2.6,H2,co2-peak-pressure-rise-during-injection,medium,True,"{""value"": 0.332, ""unit"": ""bar""}",within tolerance,177109,168064,5234,14342,14,101
+moonshotai/Kimi-K2.6,H2,egg-field-oil-rate-final,easy,True,"{""value"": 15.93, ""unit"": ""m\u00b3/day""}",within tolerance,80898,71936,2622,14360,6,51
+moonshotai/Kimi-K2.6,H2,egg-first-breakthrough-well,medium,True,"{""choice"": ""PROD2""}",match,59632,50592,1152,14495,4,114
+moonshotai/Kimi-K2.6,H2,egg-max-injector-bhp,easy,True,"{""value"": 412.5225064774555, ""unit"": ""bar""}",within tolerance,88175,78656,1588,14949,6,129
+moonshotai/Kimi-K2.6,H2,egg-number-of-wells,easy,True,"{""value"": 12, ""unit"": ""well""}",within tolerance,57933,50368,1007,13032,4,141
+moonshotai/Kimi-K2.6,H2,egg-prod2-final-water-cut,easy,True,"{""value"": 97.35, ""unit"": ""%""}",within tolerance,52320,46624,1425,11133,4,270
+moonshotai/Kimi-K2.6,H2,norne-active-wells-final,hard,True,"{""value"": 16, ""unit"": ""wells""}",within tolerance,73967,66624,1675,12716,6,45
+moonshotai/Kimi-K2.6,H2,norne-field-water-cut-final,hard,True,"{""value"": 64.76, ""unit"": ""percent""}",within tolerance,103856,93056,3300,16207,7,168
+moonshotai/Kimi-K2.6,H2,norne-pressure-change,hard,True,"{""value"": 26.05, ""unit"": ""bar""}",within tolerance,54927,48576,1264,11821,4,34
+moonshotai/Kimi-K2.6,H2,spe9-cumulative-gas,medium,True,"{""value"": 2170104484.5326385, ""unit"": ""m\u00b3""}",within tolerance,121868,112448,3866,14796,9,68
+moonshotai/Kimi-K2.6,H2,spe9-field-gor-final,medium,True,"{""value"": 995.7130023292594, ""unit"": ""sm3/sm3""}",within tolerance,87508,80320,2964,12588,7,65
+moonshotai/Kimi-K2.6,H2,spe9-field-oil-rate-final,easy,True,"{""value"": 1836.77, ""unit"": ""sm3/day""}",within tolerance,102672,93952,3221,14094,8,68
+moonshotai/Kimi-K2.6,H2,spe9-gor-doubling-time,hard,True,"{""value"": 170, ""unit"": ""days""}",within tolerance,176968,143040,3400,39275,10,195
+moonshotai/Kimi-K2.6,H2,spe9-injector-bhp-final,easy,True,"{""value"": 275.7902917267344, ""unit"": ""bar""}",within tolerance,62714,56832,1214,11312,5,26
+moonshotai/Kimi-K2.6,H2,spe9-pressure-decline,medium,True,"{""value"": 84.93109473817707, ""unit"": ""bar""}",within tolerance,72958,64512,1174,13877,5,111
+moonshotai/Kimi-K2.6,H2,spe9-producers-on-bhp-final,hard,True,"{""value"": 24, ""unit"": ""producers""}",within tolerance,81285,75584,1551,11086,7,40
+Qwen/Qwen3.8-27B-FP8-instant,H1,co2-bhp-end-of-injection,easy,True,"{""value"": 167.32, ""unit"": ""bar""}",within tolerance,80795,65600,904,13658,6,27
+Qwen/Qwen3.8-27B-FP8-instant,H1,co2-dissolved-fraction-end-of-injection,medium,True,"{""value"": 16.27, ""unit"": ""%""}",within tolerance,838578,761600,2548,62371,17,53
+Qwen/Qwen3.8-27B-FP8-instant,H1,co2-injection-rate,easy,True,"{""value"": 59.03013698630138, ""unit"": ""kg/day""}",within tolerance,91645,76800,891,12604,7,26
+Qwen/Qwen3.8-27B-FP8-instant,H1,co2-max-gas-saturation-end-of-injection,easy,True,"{""value"": 1.0, ""unit"": ""m^3/m^3""}",within tolerance,129869,110400,1408,13317,10,34
+Qwen/Qwen3.8-27B-FP8-instant,H1,co2-residual-fraction-final,medium,True,"{""value"": 16.86, ""unit"": ""%""}",within tolerance,798642,726400,9781,35789,34,101
+Qwen/Qwen3.8-27B-FP8-instant,H1,co2-total-injected,easy,True,"{""value"": 538.65, ""unit"": ""tonnes""}",within tolerance,184499,158400,2466,17060,12,38
+Qwen/Qwen3.8-27B-FP8-instant,H1,ens-most-leakage-scenario,hard,True,"{""choice"": ""scenario_09""}",match,1275780,1192000,8371,48841,36,275
+Qwen/Qwen3.8-27B-FP8-instant,H1,ens-most-stored-within-pressure-limit,hard,False,,no JSON answer found,1321963,1228000,8494,33694,59,89
+Qwen/Qwen3.8-27B-FP8-instant,H1,ens-rate-effect-on-leakage,hard,True,"{""value"": 22.2626, ""unit"": ""percentage points""}",within tolerance,987913,959200,4381,97562,15,676
+Qwen/Qwen3.8-27B-FP8-instant,H1,ens-scenarios-within-pressure-limit,hard,False,"{""value"": 3, ""unit"": ""scenarios""}",expected 8 1,442335,377600,5416,43499,24,438
+Qwen/Qwen3.8-27B-FP8-instant,H1,co2-leakage-fraction-final,hard,True,"{""value"": 31.1, ""unit"": ""percent""}",within tolerance,133467,112000,2090,16105,9,26
+Qwen/Qwen3.8-27B-FP8-instant,H1,co2-leakage-onset,hard,True,"{""value"": 38.85, ""unit"": ""years""}",within tolerance,396030,353600,5196,22725,23,337
+Qwen/Qwen3.8-27B-FP8-instant,H1,co2-mass-in-upper-layer-end-of-injection,medium,False,"{""value"": 13.18, ""unit"": ""tonnes""}",expected 412.269 t,983208,898400,21599,46599,37,154
+Qwen/Qwen3.8-27B-FP8-instant,H1,co2-mobile-fraction-final,medium,True,"{""value"": 52.0, ""unit"": ""% of injected CO2""}",within tolerance,201376,168000,3313,19316,13,403
+Qwen/Qwen3.8-27B-FP8-instant,H1,co2-peak-pressure-rise-during-injection,medium,False,"{""value"": 0.5804, ""unit"": ""bar""}",expected 0.332228 bar,93350,78400,984,12648,7,19
+Qwen/Qwen3.8-27B-FP8-instant,H1,egg-field-oil-rate-final,easy,True,"{""value"": 15.93, ""unit"": ""m^3/day""}",within tolerance,103965,85600,793,15312,7,228
+Qwen/Qwen3.8-27B-FP8-instant,H1,egg-first-breakthrough-well,medium,True,"{""choice"": ""PROD2""}",match,443829,397600,6712,22033,29,279
+Qwen/Qwen3.8-27B-FP8-instant,H1,egg-max-injector-bhp,easy,True,"{""value"": 412.52, ""unit"": ""bar""}",within tolerance,108433,91200,1245,13791,8,31
+Qwen/Qwen3.8-27B-FP8-instant,H1,egg-number-of-wells,easy,True,"{""value"": 12, ""unit"": ""wells""}",within tolerance,53995,44000,310,11146,4,21
+Qwen/Qwen3.8-27B-FP8-instant,H1,egg-prod2-final-water-cut,easy,True,"{""value"": 97.35, ""unit"": ""%""}",within tolerance,102571,87200,971,12424,8,25
+Qwen/Qwen3.8-27B-FP8-instant,H1,egg-average-pressure-final,medium,True,"{""value"": 401.4, ""unit"": ""bar""}",within tolerance,66891,55200,817,11788,5,15
+Qwen/Qwen3.8-27B-FP8-instant,H1,egg-cumulative-oil,medium,True,"{""value"": 496953.1, ""unit"": ""m^3""}",within tolerance,109838,92000,1366,14116,8,21
+Qwen/Qwen3.8-27B-FP8-instant,H1,egg-first-breakthrough-time,medium,True,"{""value"": 195, ""unit"": ""days""}",within tolerance,221379,185600,4288,18569,15,514
+Qwen/Qwen3.8-27B-FP8-instant,H1,egg-mass-conserved,hard,True,"{""choice"": ""yes""}",match,388108,339200,5701,27217,22,209
+Qwen/Qwen3.8-27B-FP8-instant,H1,egg-recovery-factor,hard,False,,no JSON answer found,144969,124800,1323,13302,12,1805
+Qwen/Qwen3.8-27B-FP8-instant,H1,egg-top-oil-producer,medium,True,"{""choice"": ""PROD2""}",match,114764,96800,983,12911,9,17
+Qwen/Qwen3.8-27B-FP8-instant,H1,norne-active-wells-final,hard,True,"{""value"": 16, ""unit"": ""wells""}",within tolerance,92670,77600,1040,13185,7,30
+Qwen/Qwen3.8-27B-FP8-instant,H1,norne-field-water-cut-final,hard,True,"{""value"": 64.76, ""unit"": ""percent""}",within tolerance,238444,208000,2996,18389,15,65
+Qwen/Qwen3.8-27B-FP8-instant,H1,norne-pressure-change,hard,False,"{""value"": 28.198394338909388, ""unit"": ""bar""}",expected 26.047 bar,219537,191200,2423,15613,16,282
+Qwen/Qwen3.8-27B-FP8-instant,H1,spe9-cumulative-gas,medium,True,"{""value"": 2170104484.53, ""unit"": ""m^3""}",within tolerance,251497,219200,3740,17792,17,293
+Qwen/Qwen3.8-27B-FP8-instant,H1,spe9-field-oil-rate-final,easy,True,"{""value"": 1836.7685680200282, ""unit"": ""m^3/day""}",within tolerance,145158,124000,1701,14071,11,32
+Qwen/Qwen3.8-27B-FP8-instant,H1,spe9-injector-bhp-final,easy,True,"{""value"": 275.7902917267344, ""unit"": ""bar""}",within tolerance,184330,159200,1530,16510,13,42
+Qwen/Qwen3.8-27B-FP8-instant,H1,spe9-producers-on-bhp-final,hard,True,"{""value"": 24, ""unit"": ""producers""}",within tolerance,151572,128000,1815,15851,11,40
+Qwen/Qwen3.8-27B-FP8-instant,H2,co2-bhp-end-of-injection,easy,True,"{""value"": 167.32, ""unit"": ""bar""}",within tolerance,441514,392800,3701,24728,25,463
+Qwen/Qwen3.8-27B-FP8-instant,H2,co2-dissolved-fraction-end-of-injection,medium,True,"{""value"": 16.27, ""unit"": ""%""}",within tolerance,97565,80800,1418,15303,7,23
+Qwen/Qwen3.8-27B-FP8-instant,H2,co2-injection-rate,easy,True,"{""value"": 59.03, ""unit"": ""kg/day""}",within tolerance,82164,66400,1401,15094,6,22
+Qwen/Qwen3.8-27B-FP8-instant,H2,co2-max-gas-saturation-end-of-injection,easy,True,"{""value"": 1.0, ""unit"": ""m^3/m^3""}",within tolerance,156252,127200,2377,23947,9,31
+Qwen/Qwen3.8-27B-FP8-instant,H2,co2-residual-fraction-final,medium,True,"{""value"": 16.86, ""unit"": ""percent of injected CO2""}",within tolerance,66819,52800,919,14549,5,22
+Qwen/Qwen3.8-27B-FP8-instant,H2,co2-total-injected,easy,True,"{""value"": 538.65, ""unit"": ""tonnes""}",within tolerance,67183,52800,1257,14741,5,19
+Qwen/Qwen3.8-27B-FP8-instant,H2,ens-most-leakage-scenario,hard,True,"{""choice"": ""scenario_09""}",match,179285,149600,3399,24997,11,49
+Qwen/Qwen3.8-27B-FP8-instant,H2,ens-most-stored-within-pressure-limit,hard,True,"{""choice"": ""scenario_07""}",match,231772,201600,3747,20538,14,52
+Qwen/Qwen3.8-27B-FP8-instant,H2,ens-rate-effect-on-leakage,hard,True,"{""value"": 22.26, ""unit"": ""percentage points""}",within tolerance,101611,84000,2372,16677,7,40
+Qwen/Qwen3.8-27B-FP8-instant,H2,ens-scenarios-within-pressure-limit,hard,True,"{""value"": 8, ""unit"": ""scenarios""}",within tolerance,128776,103200,1996,16437,8,64
+Qwen/Qwen3.8-27B-FP8-instant,H2,co2-leakage-fraction-final,hard,True,"{""value"": 31.1, ""unit"": ""%""}",within tolerance,112217,92800,1301,15747,8,28
+Qwen/Qwen3.8-27B-FP8-instant,H2,co2-leakage-onset,hard,True,"{""value"": 39, ""unit"": ""years""}",within tolerance,66679,52800,975,14436,5,21
+Qwen/Qwen3.8-27B-FP8-instant,H2,co2-mass-in-upper-layer-end-of-injection,medium,True,"{""value"": 412.27, ""unit"": ""tonnes""}",within tolerance,161904,136800,1427,18733,10,27
+Qwen/Qwen3.8-27B-FP8-instant,H2,co2-mobile-fraction-final,medium,True,"{""value"": 52.0, ""unit"": ""%""}",within tolerance,97902,80000,1759,15577,7,39
+Qwen/Qwen3.8-27B-FP8-instant,H2,co2-peak-pressure-rise-during-injection,medium,True,"{""value"": 0.3322, ""unit"": ""bar""}",within tolerance,92350,76000,1606,14712,6,27
+Qwen/Qwen3.8-27B-FP8-instant,H2,egg-number-of-wells,easy,True,"{""value"": 12, ""unit"": ""wells""}",within tolerance,22871,15200,151,12102,1,14
+Qwen/Qwen3.8-27B-FP8-instant,H1,egg-average-pressure-final,medium,True,"{""value"": 401.4, ""unit"": ""bar""}",within tolerance,43716,35200,361,11368,3,11
+Qwen/Qwen3.8-27B-FP8-instant,H1,egg-first-breakthrough-time,medium,True,"{""value"": 195, ""unit"": ""days""}",within tolerance,146825,123200,1882,16449,10,144
+Qwen/Qwen3.8-27B-FP8-instant,H1,egg-mass-conserved,hard,False,"{""choice"": ""no""}",expected 'yes',510924,458400,8288,30371,25,58
+Qwen/Qwen3.8-27B-FP8-instant,H1,egg-recovery-factor,hard,True,"{""value"": 58.11, ""unit"": ""%""}",within tolerance,757696,688800,8119,26163,40,160
+Qwen/Qwen3.8-27B-FP8-instant,H1,egg-top-oil-producer,medium,True,"{""choice"": ""PROD2""}",match,78278,59200,882,12163,6,14
+Qwen/Qwen3.8-27B-FP8-instant,H1,norne-field-oil-rate-final,easy,True,"{""value"": 7750.33, ""unit"": ""m3/day (std)""}",within tolerance,740805,672800,5509,26790,40,55
+Qwen/Qwen3.8-27B-FP8-instant,H1,norne-peak-field-oil-rate,medium,False,,no JSON answer found,1316017,1223200,10928,31318,58,196
+Qwen/Qwen3.8-27B-FP8-instant,H1,norne-top-oil-producer,medium,True,"{""choice"": ""B-2H""}",match,104139,85600,974,14057,8,16
+Qwen/Qwen3.8-27B-FP8-instant,H1,norne-water-injected,medium,True,"{""value"": 102818168.6, ""unit"": ""m^3 (standard cubic metres)""}",within tolerance,688963,620000,6191,41513,27,61
+Qwen/Qwen3.8-27B-FP8-instant,H2,co2-leakage-fraction-final,hard,True,"{""value"": 31.1, ""unit"": ""%""}",within tolerance,82263,66400,1251,14997,6,16
+Qwen/Qwen3.8-27B-FP8-instant,H2,co2-leakage-onset,hard,True,"{""value"": 38.9, ""unit"": ""years""}",within tolerance,654771,594400,7088,28586,31,174
+Qwen/Qwen3.8-27B-FP8-instant,H2,co2-mass-in-upper-layer-end-of-injection,medium,False,"{""value"": 2496.5, ""unit"": ""tonnes""}",expected 412.269 t,520977,465600,5850,28159,26,51
+Qwen/Qwen3.8-27B-FP8-instant,H2,co2-mobile-fraction-final,medium,True,"{""value"": 52.0, ""unit"": ""% of injected CO2""}",within tolerance,173665,142400,3290,18749,11,148
+Qwen/Qwen3.8-27B-FP8-instant,H2,co2-peak-pressure-rise-during-injection,medium,True,"{""value"": 0.332, ""unit"": ""bar""}",within tolerance,171527,147200,1618,15790,11,20
+Qwen/Qwen3.8-27B-FP8-instant,H2,egg-field-oil-rate-final,easy,True,"{""value"": 15.934511440005975, ""unit"": ""m^3/day""}",within tolerance,35442,26400,450,12531,2,9
+Qwen/Qwen3.8-27B-FP8-instant,H2,egg-first-breakthrough-well,medium,True,"{""choice"": ""PROD2""}",match,222310,194400,3984,18810,14,141
+Qwen/Qwen3.8-27B-FP8-instant,H2,egg-max-injector-bhp,easy,True,"{""value"": 412.52, ""unit"": ""bar""}",within tolerance,61262,48800,749,13281,4,12
+Qwen/Qwen3.8-27B-FP8-instant,H2,egg-number-of-wells,easy,True,"{""value"": 12, ""unit"": ""wells""}",within tolerance,22859,15200,149,12096,1,7
+Qwen/Qwen3.8-27B-FP8-instant,H2,egg-prod2-final-water-cut,easy,True,"{""value"": 97.35, ""unit"": ""percent""}",within tolerance,37176,27200,392,13331,3,9
+Qwen/Qwen3.8-27B-FP8-instant,H2,egg-cumulative-oil,medium,True,"{""value"": 496953.12, ""unit"": ""m^3""}",within tolerance,174050,144800,1689,23312,10,23
+Qwen/Qwen3.8-27B-FP8-instant,H2,egg-first-breakthrough-time,medium,True,"{""value"": 195, ""unit"": ""days""}",within tolerance,222910,193600,3292,19556,14,46
+Qwen/Qwen3.8-27B-FP8-instant,H2,egg-top-oil-producer,medium,True,"{""choice"": ""PROD2""}",match,60554,48800,702,12847,4,13
+Qwen/Qwen3.8-27B-FP8-instant,H2,egg-average-pressure-final,medium,True,"{""value"": 401.4, ""unit"": ""bar""}",within tolerance,50856,39200,707,13659,4,16
+Qwen/Qwen3.8-27B-FP8-instant,H2,egg-cumulative-oil,medium,True,"{""value"": 496953.12, ""unit"": ""m^3""}",within tolerance,250305,216000,3655,26096,12,92
+Qwen/Qwen3.8-27B-FP8-instant,H2,egg-first-breakthrough-time,medium,True,"{""value"": 195, ""unit"": ""days""}",within tolerance,148363,127200,1864,15042,10,69
+Qwen/Qwen3.8-27B-FP8-instant,H2,egg-mass-conserved,hard,True,"{""choice"": ""yes""}",match,239333,205600,6699,22515,14,48
+Qwen/Qwen3.8-27B-FP8-instant,H2,egg-recovery-factor,hard,True,"{""value"": 58.13, ""unit"": ""%""}",within tolerance,274337,239200,2959,22096,15,33
+Qwen/Qwen3.8-27B-FP8-instant,H2,egg-top-oil-producer,medium,True,"{""choice"": ""PROD2""}",match,75752,61600,823,13829,5,30
+Qwen/Qwen3.8-27B-FP8-instant,H2,norne-field-oil-rate-final,easy,True,"{""value"": 7750.33, ""unit"": ""sm^3/day""}",within tolerance,159849,134400,2161,18545,11,23
+Qwen/Qwen3.8-27B-FP8-instant,H2,norne-peak-field-oil-rate,medium,True,"{""value"": 34544.11376832633, ""unit"": ""standard m^3/day""}",within tolerance,163407,139200,2034,17724,11,25
+Qwen/Qwen3.8-27B-FP8-instant,H2,norne-top-oil-producer,medium,True,"{""choice"": ""B-2H""}",match,137636,116800,1184,14968,9,22
+Qwen/Qwen3.8-27B-FP8-instant,H2,norne-water-injected,medium,True,"{""value"": 103620652, ""unit"": ""m^3""}",within tolerance,674993,614400,4295,26113,37,50
+Qwen/Qwen3.8-27B-FP8-instant,H2,norne-active-wells-final,hard,True,"{""value"": 16, ""unit"": ""wells""}",within tolerance,80040,64000,1099,15357,5,131
+Qwen/Qwen3.8-27B-FP8-instant,H2,norne-field-water-cut-final,hard,False,"{""value"": 73.94, ""unit"": ""percent""}",expected 64.7638 %,37443,16800,650,14085,2,891
+Qwen/Qwen3.8-27B-FP8-instant,H2,norne-pressure-change,hard,True,"{""value"": 26.05, ""unit"": ""bar""}",within tolerance,95199,72800,998,14608,7,106
+Qwen/Qwen3.8-27B-FP8-instant,H2,spe9-cumulative-gas,medium,True,"{""value"": 2170104484.5, ""unit"": ""standard m^3""}",within tolerance,310862,273600,3468,21516,19,539
+Qwen/Qwen3.8-27B-FP8-instant,H2,spe9-field-gor-final,medium,True,"{""value"": 995.71, ""unit"": ""sm3/sm3""}",within tolerance,415457,369600,2755,25556,21,311
+Qwen/Qwen3.8-27B-FP8-instant,H2,spe9-field-oil-rate-final,easy,True,"{""value"": 1836.77, ""unit"": ""m^3/day""}",within tolerance,241839,210400,3012,19475,15,315
+Qwen/Qwen3.8-27B-FP8-instant,H2,spe9-gor-doubling-time,hard,True,"{""value"": 170, ""unit"": ""days""}",within tolerance,94720,77600,1342,15130,6,160
+Qwen/Qwen3.8-27B-FP8-instant,H2,spe9-injector-bhp-final,easy,True,"{""value"": 275.79, ""unit"": ""bar""}",within tolerance,51798,40000,520,13847,4,296
+Qwen/Qwen3.8-27B-FP8-instant,H2,spe9-pressure-decline,medium,True,"{""value"": 85.2477484463441, ""unit"": ""bar""}",within tolerance,88284,73600,658,13369,6,94
+Qwen/Qwen3.8-27B-FP8-instant,H2,spe9-producers-on-bhp-final,hard,True,"{""value"": 24, ""unit"": ""producers""}",within tolerance,68878,53600,977,15283,5,120
+Qwen/Qwen3.8-27B-FP8-instant,H0,co2-bhp-end-of-injection,easy,False,,error: ContextWindowExceeded,1362,0,178,759,0,34
+Qwen/Qwen3.8-27B-FP8-instant,H0,co2-dissolved-fraction-end-of-injection,medium,True,"{""value"": 16.27, ""unit"": ""%""}",within tolerance,407314,201600,377,203117,3,99
+Qwen/Qwen3.8-27B-FP8-instant,H0,co2-injection-rate,easy,False,,error: ContextWindowExceeded,1347,0,134,748,0,26
+Qwen/Qwen3.8-27B-FP8-instant,H0,co2-max-gas-saturation-end-of-injection,easy,True,"{""value"": 1.0, ""unit"": ""m^3/m^3""}",within tolerance,1167709,660000,2156,165913,13,532
+Qwen/Qwen3.8-27B-FP8-instant,H0,co2-residual-fraction-final,medium,True,"{""value"": 16.86, ""unit"": ""%""}",within tolerance,782819,646400,1042,128123,8,170
+Qwen/Qwen3.8-27B-FP8-instant,H0,co2-total-injected,easy,True,"{""value"": 538.65, ""unit"": ""tonnes""}",within tolerance,244292,191200,925,44926,8,139
+Qwen/Qwen3.8-27B-FP8-instant,H0,ens-most-leakage-scenario,hard,False,,error: ContextWindowExceeded,8721,800,462,1861,0,65
+Qwen/Qwen3.8-27B-FP8-instant,H0,ens-most-stored-within-pressure-limit,hard,False,"{""choice"": ""scenario_01""}",expected 'scenario_07',948991,716000,2999,214773,15,371
+Qwen/Qwen3.8-27B-FP8-instant,H0,ens-rate-effect-on-leakage,hard,True,"{""value"": 22.26, ""unit"": ""percentage points""}",within tolerance,304890,205600,1245,91210,7,164
+Qwen/Qwen3.8-27B-FP8-instant,H0,ens-scenarios-within-pressure-limit,hard,False,"{""value"": 3, ""unit"": ""scenarios""}",expected 8 1,5238822,4949600,5017,252835,32,1053
+Qwen/Qwen3.8-27B-FP8-instant,H0,co2-leakage-fraction-final,hard,True,"{""value"": 31.1, ""unit"": ""%""}",within tolerance,275064,152800,1039,117165,5,165
+Qwen/Qwen3.8-27B-FP8-instant,H0,co2-leakage-onset,hard,True,"{""value"": 39, ""unit"": ""years""}",within tolerance,148266,115200,1631,22843,8,259
+Qwen/Qwen3.8-27B-FP8-instant,H0,co2-mass-in-upper-layer-end-of-injection,medium,False,,error: ContextWindowExceeded,248996,157600,996,80431,0,167
+Qwen/Qwen3.8-27B-FP8-instant,H0,co2-mobile-fraction-final,medium,True,"{""value"": 52.0, ""unit"": ""percent""}",within tolerance,3273484,2162400,4103,220136,18,801
+Qwen/Qwen3.8-27B-FP8-instant,H0,co2-peak-pressure-rise-during-injection,medium,False,,error: ContextWindowExceeded,22111,8800,275,10292,0,104
+Qwen/Qwen3.8-27B-FP8-instant,H0,egg-max-injector-bhp,easy,True,"{""value"": 412.5225, ""unit"": ""bar""}",within tolerance,8716,800,843,2428,6,125
+Qwen/Qwen3.8-27B-FP8-instant,H0,egg-number-of-wells,easy,True,"{""value"": 12, ""unit"": ""wells""}",within tolerance,3072,0,228,1036,3,32
+Qwen/Qwen3.8-27B-FP8-instant,H0,egg-prod2-final-water-cut,easy,True,"{""value"": 97.35, ""unit"": ""percent""}",within tolerance,7196,0,443,1429,6,59
+Qwen/Qwen3.8-27B-FP8-instant,H0,egg-average-pressure-final,medium,True,"{""value"": 401.4, ""unit"": ""bar""}",within tolerance,120414,92800,949,20360,7,171
+Qwen/Qwen3.8-27B-FP8-instant,H0,egg-cumulative-oil,medium,False,,error: ContextWindowExceeded,5034,0,413,1671,0,68
+Qwen/Qwen3.8-27B-FP8-instant,H0,egg-first-breakthrough-time,medium,True,"{""value"": 195, ""unit"": ""days""}",within tolerance,10049,1600,928,2340,6,151
+Qwen/Qwen3.8-27B-FP8-instant,H0,egg-recovery-factor,hard,False,,error: ContextWindowExceeded,6991,0,749,2176,0,128
+Qwen/Qwen3.8-27B-FP8-instant,H0,egg-top-oil-producer,medium,True,"{""choice"": ""PROD2""}",match,32973,16800,1116,5732,9,180
+Qwen/Qwen3.8-27B-FP8-instant,H0,norne-active-wells-final,hard,True,"{""value"": 16, ""unit"": ""wells""}",within tolerance,23913,9600,919,4068,9,136
+Qwen/Qwen3.8-27B-FP8-instant,H0,norne-field-water-cut-final,hard,True,"{""value"": 64.76, ""unit"": ""percent""}",within tolerance,19236,6400,1586,4530,8,314
+Qwen/Qwen3.8-27B-FP8-instant,H0,norne-pressure-change,hard,True,"{""value"": 26.0825, ""unit"": ""bar""}",within tolerance,15904,5600,1034,2883,8,16
+Qwen/Qwen3.8-27B-FP8-instant,H0,spe9-cumulative-gas,medium,False,"{""value"": 2446900000.0, ""unit"": ""m^3""}",expected 2.1701e+09 m3,3357907,3102400,3596,223990,27,683
+Qwen/Qwen3.8-27B-FP8-instant,H0,spe9-field-gor-final,medium,False,,error: ContextWindowExceeded,1397231,1186400,897,199109,0,52
+Qwen/Qwen3.8-27B-FP8-instant,H0,spe9-field-oil-rate-final,easy,True,"{""value"": 1836.77, ""unit"": ""scm^3/day""}",within tolerance,23338,8800,1038,4046,9,127
+Qwen/Qwen3.8-27B-FP8-instant,H0,spe9-gor-doubling-time,hard,True,"{""value"": 170, ""unit"": ""days""}",within tolerance,969310,720000,974,242054,7,208
+Qwen/Qwen3.8-27B-FP8-instant,H0,spe9-injector-bhp-final,easy,True,"{""value"": 275.7902917267344, ""unit"": ""bar""}",within tolerance,7076,0,459,1450,6,10
+Qwen/Qwen3.8-27B-FP8-instant,H0,spe9-pressure-decline,medium,False,"{""value"": -58.33, ""unit"": ""bar""}",expected 85.2477 bar,11981,1600,725,2173,8,13
+Qwen/Qwen3.8-27B-FP8-instant,H0,spe9-producers-on-bhp-final,hard,True,"{""value"": 24, ""unit"": ""producers""}",within tolerance,19513,6400,1188,3830,9,19
+Qwen/Qwen3.8-27B-FP8,H2-noskill,co2-bhp-end-of-injection,easy,True,"{""value"": 167.32, ""unit"": ""bar""}",within tolerance,49172,37600,822,13223,3,13
+Qwen/Qwen3.8-27B-FP8,H2-noskill,co2-dissolved-fraction-end-of-injection,medium,True,"{""value"": 16.27, ""unit"": ""%""}",within tolerance,88930,73600,1421,13689,6,16
+Qwen/Qwen3.8-27B-FP8,H2-noskill,co2-injection-rate,easy,True,"{""value"": 59.03, ""unit"": ""kg/day""}",within tolerance,79820,64800,2729,15275,5,25
+Qwen/Qwen3.8-27B-FP8,H2-noskill,co2-max-gas-saturation-end-of-injection,easy,True,"{""value"": 1.0, ""unit"": ""dimensionless""}",within tolerance,118385,100000,1862,14476,8,21
+Qwen/Qwen3.8-27B-FP8,H2-noskill,co2-residual-fraction-final,medium,True,"{""value"": 16.86, ""unit"": ""%""}",within tolerance,75621,61600,1203,13506,5,15
+Qwen/Qwen3.8-27B-FP8,H2-noskill,co2-total-injected,easy,True,"{""value"": 538.65, ""unit"": ""tonnes""}",within tolerance,89641,69600,1550,19487,5,23
+Qwen/Qwen3.8-27B-FP8,H2-noskill,ens-most-leakage-scenario,hard,True,"{""choice"": ""scenario_09""}",match,106052,88000,1767,15017,7,20
+Qwen/Qwen3.8-27B-FP8,H2-noskill,ens-most-stored-within-pressure-limit,hard,True,"{""choice"": ""scenario_07""}",match,78112,57600,1594,14419,5,18
+Qwen/Qwen3.8-27B-FP8,H2-noskill,ens-rate-effect-on-leakage,hard,True,"{""value"": 22.26, ""unit"": ""percentage points""}",within tolerance,77732,63200,1688,14135,5,20
+Qwen/Qwen3.8-27B-FP8,H2-noskill,ens-scenarios-within-pressure-limit,hard,True,"{""value"": 8, ""unit"": ""scenarios""}",within tolerance,238673,200800,3709,24233,12,321
+Qwen/Qwen3.8-27B-FP8,H2-noskill,co2-leakage-fraction-final,hard,True,"{""value"": 31.1, ""unit"": ""%""}",within tolerance,134875,115200,2490,14913,9,33
+Qwen/Qwen3.8-27B-FP8,H2-noskill,co2-leakage-onset,hard,True,"{""value"": 39, ""unit"": ""years""}",within tolerance,62593,49600,1114,13710,4,22
+Qwen/Qwen3.8-27B-FP8,H2-noskill,co2-mass-in-upper-layer-end-of-injection,medium,True,"{""value"": 412.27, ""unit"": ""tonnes""}",within tolerance,428197,380000,12321,24325,24,95
+Qwen/Qwen3.8-27B-FP8,H2-noskill,co2-mobile-fraction-final,medium,True,"{""value"": 52.0, ""unit"": ""%""}",within tolerance,75716,61600,1435,13690,5,29
+Qwen/Qwen3.8-27B-FP8,H2-noskill,co2-peak-pressure-rise-during-injection,medium,True,"{""value"": 0.3322283331901394, ""unit"": ""bar""}",within tolerance,75513,61600,1278,13493,5,17
+Qwen/Qwen3.8-27B-FP8,H2-noskill,egg-field-oil-rate-final,easy,True,"{""value"": 15.9345, ""unit"": ""m^3/day""}",within tolerance,63866,50400,1959,14719,4,26
+Qwen/Qwen3.8-27B-FP8,H2-noskill,egg-first-breakthrough-well,medium,True,"{""choice"": ""PROD2""}",match,61119,48000,1306,13302,4,22
+Qwen/Qwen3.8-27B-FP8,H2-noskill,egg-max-injector-bhp,easy,True,"{""value"": 412.52, ""unit"": ""bar""}",within tolerance,48352,36800,766,12956,3,19
+Qwen/Qwen3.8-27B-FP8,H2-noskill,egg-number-of-wells,easy,True,"{""value"": 12, ""unit"": ""wells""}",within tolerance,22644,15200,215,11988,1,14
+Qwen/Qwen3.8-27B-FP8,H2-noskill,egg-prod2-final-water-cut,easy,True,"{""value"": 97.35, ""unit"": ""%""}",within tolerance,47373,37600,705,12484,3,17
+Qwen/Qwen3.8-27B-FP8,H2-noskill,egg-average-pressure-final,medium,True,"{""value"": 401.4, ""unit"": ""bar""}",within tolerance,34975,26400,442,12291,2,17
+Qwen/Qwen3.8-27B-FP8,H2-noskill,egg-cumulative-oil,medium,True,"{""value"": 496953.12, ""unit"": ""m^3""}",within tolerance,351435,312000,9717,21319,21,86
+Qwen/Qwen3.8-27B-FP8,H2-noskill,egg-first-breakthrough-time,medium,True,"{""value"": 195, ""unit"": ""days""}",within tolerance,61822,49600,1275,13646,4,37
+Qwen/Qwen3.8-27B-FP8,H2-noskill,egg-mass-conserved,hard,True,"{""choice"": ""yes""}",match,188007,161600,7185,18489,12,59
+Qwen/Qwen3.8-27B-FP8,H2-noskill,egg-recovery-factor,hard,True,"{""value"": 58.1, ""unit"": ""%""}",within tolerance,88656,73600,2437,14039,6,32
+Qwen/Qwen3.8-27B-FP8,H2-noskill,egg-top-oil-producer,medium,True,"{""choice"": ""PROD2""}",match,103275,86400,2001,14394,7,27
+Qwen/Qwen3.8-27B-FP8,H2-noskill,norne-field-oil-rate-final,easy,True,"{""value"": 7750.33, ""unit"": ""m^3/day""}",within tolerance,154269,132000,3341,16372,10,45
+Qwen/Qwen3.8-27B-FP8,H2-noskill,norne-peak-field-oil-rate,medium,True,"{""value"": 34544.11, ""unit"": ""standard cubic metres per day""}",within tolerance,63380,49600,1196,14058,4,27
+Qwen/Qwen3.8-27B-FP8,H2-noskill,norne-top-oil-producer,medium,True,"{""choice"": ""B-2H""}",match,271651,237600,7007,20309,16,72
+Qwen/Qwen3.8-27B-FP8,H2-noskill,norne-water-injected,medium,True,"{""value"": 102715544.42, ""unit"": ""m^3""}",within tolerance,350004,310400,5672,23185,18,109
+Qwen/Qwen3.8-27B-FP8,H2-noskill,norne-active-wells-final,hard,True,"{""value"": 16, ""unit"": ""wells""}",within tolerance,122904,101600,2411,19045,8,38
+Qwen/Qwen3.8-27B-FP8,H2-noskill,norne-field-water-cut-final,hard,True,"{""value"": 64.76, ""unit"": ""percent""}",within tolerance,82702,66400,1763,16048,5,33
+Qwen/Qwen3.8-27B-FP8,H2-noskill,norne-pressure-change,hard,True,"{""value"": 26.05, ""unit"": ""bar""}",within tolerance,75123,61600,932,13440,5,15
+Qwen/Qwen3.8-27B-FP8,H2-noskill,spe9-cumulative-gas,medium,False,,no JSON answer found,288759,253600,4453,20994,18,54
+Qwen/Qwen3.8-27B-FP8,H2-noskill,spe9-field-gor-final,medium,True,"{""value"": 995.71, ""unit"": ""sm3/sm3""}",within tolerance,225551,195200,4111,20629,13,77
+Qwen/Qwen3.8-27B-FP8,H2-noskill,spe9-field-oil-rate-final,easy,True,"{""value"": 1836.77, ""unit"": ""standard m^3/day""}",within tolerance,86955,71200,1143,13787,6,26
+Qwen/Qwen3.8-27B-FP8,H2-noskill,spe9-gor-doubling-time,hard,True,"{""value"": 170, ""unit"": ""days""}",within tolerance,180335,156000,2923,17144,11,30
+Qwen/Qwen3.8-27B-FP8,H2-noskill,spe9-injector-bhp-final,easy,True,"{""value"": 275.79, ""unit"": ""bar""}",within tolerance,35695,26400,414,12646,2,17
+Qwen/Qwen3.8-27B-FP8,H2-noskill,spe9-pressure-decline,medium,True,"{""value"": 85.2477, ""unit"": ""bar""}",within tolerance,89882,74400,1369,13839,6,16
+Qwen/Qwen3.8-27B-FP8,H2-noskill,spe9-producers-on-bhp-final,hard,True,"{""value"": 24, ""unit"": ""producers""}",within tolerance,78652,64000,1065,14888,5,16
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,co2-bhp-end-of-injection,easy,True,"{""value"": 167.32, ""unit"": ""bar""}",within tolerance,52277,40000,874,14128,4,13
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,co2-dissolved-fraction-end-of-injection,medium,True,"{""value"": 16.27, ""unit"": ""percent""}",within tolerance,89661,74400,1338,13687,6,16
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,co2-injection-rate,easy,True,"{""value"": 59.03, ""unit"": ""kg/day""}",within tolerance,96838,80000,1515,15050,7,18
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,co2-max-gas-saturation-end-of-injection,easy,True,"{""value"": 1.0, ""unit"": ""fraction (dimensionless)""}",within tolerance,146412,124800,4206,16761,10,35
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,co2-residual-fraction-final,medium,True,"{""value"": 16.86, ""unit"": ""%""}",within tolerance,52556,40000,1012,14349,4,13
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,co2-total-injected,easy,True,"{""value"": 538.65, ""unit"": ""tonnes""}",within tolerance,82909,67200,2053,15286,6,21
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,ens-most-leakage-scenario,hard,True,"{""choice"": ""scenario_09""}",match,82806,67200,1343,15370,6,17
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,ens-most-stored-within-pressure-limit,hard,True,"{""choice"": ""scenario_07""}",match,124117,104000,2762,15921,8,27
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,ens-rate-effect-on-leakage,hard,True,"{""value"": 22.26, ""unit"": ""percentage points""}",within tolerance,134257,112000,4002,19218,9,33
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,ens-scenarios-within-pressure-limit,hard,True,"{""value"": 8, ""unit"": ""scenarios""}",within tolerance,67489,52800,1709,15090,5,30
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,co2-leakage-fraction-final,hard,True,"{""value"": 31.1, ""unit"": ""%""}",within tolerance,81798,66400,1514,14915,6,17
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,co2-leakage-onset,hard,True,"{""value"": 38.97, ""unit"": ""years""}",within tolerance,77749,63200,2302,14011,5,22
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,co2-mass-in-upper-layer-end-of-injection,medium,True,"{""value"": 412.27, ""unit"": ""tonnes""}",within tolerance,204726,176800,6051,19342,13,52
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,co2-mobile-fraction-final,medium,True,"{""value"": 52.0, ""unit"": ""%""}",within tolerance,66801,52800,1609,14491,5,27
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,co2-peak-pressure-rise-during-injection,medium,True,"{""value"": 0.332, ""unit"": ""bar""}",within tolerance,113244,94400,2228,15857,8,22
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,egg-field-oil-rate-final,easy,True,"{""value"": 15.93, ""unit"": ""m^3/day""}",within tolerance,82257,67200,2280,15364,6,21
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,egg-first-breakthrough-well,medium,True,"{""choice"": ""PROD2""}",match,103279,87200,1456,14289,7,16
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,egg-max-injector-bhp,easy,True,"{""value"": 412.52, ""unit"": ""bar""}",within tolerance,48517,37600,647,12875,3,12
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,egg-number-of-wells,easy,True,"{""value"": 12, ""unit"": ""wells""}",within tolerance,22872,15200,188,12102,1,7
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,egg-prod2-final-water-cut,easy,True,"{""value"": 97.35, ""unit"": ""percent""}",within tolerance,51067,39200,810,13805,4,12
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,egg-average-pressure-final,medium,True,"{""value"": 401.4, ""unit"": ""bar""}",within tolerance,64550,51200,881,13813,5,13
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,egg-cumulative-oil,medium,True,"{""value"": 496953.12458695914, ""unit"": ""m^3""}",within tolerance,79532,64800,1799,14882,5,20
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,egg-first-breakthrough-time,medium,True,"{""value"": 195, ""unit"": ""days""}",within tolerance,75748,61600,1566,14005,5,28
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,egg-mass-conserved,hard,True,"{""choice"": ""yes""}",match,136575,115200,3311,16116,9,28
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,egg-recovery-factor,hard,True,"{""value"": 58.13, ""unit"": ""%""}",within tolerance,190599,164800,3643,17507,12,33
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,egg-top-oil-producer,medium,True,"{""choice"": ""PROD2""}",match,51229,39200,709,13842,4,12
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,norne-field-oil-rate-final,easy,True,"{""value"": 7750.3, ""unit"": ""m^3/day""}",within tolerance,191497,164000,2735,19604,13,29
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,norne-peak-field-oil-rate,medium,True,"{""value"": 34544.1, ""unit"": ""standard m^3/day""}",within tolerance,140081,118400,2055,15923,9,28
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,norne-top-oil-producer,medium,True,"{""choice"": ""B-2H""}",match,64070,50400,1277,14346,4,16
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,norne-water-injected,medium,True,"{""value"": 102818000.0, ""unit"": ""standard cubic meters""}",within tolerance,131041,109600,3694,17604,8,36
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,norne-active-wells-final,hard,True,"{""value"": 16, ""unit"": ""wells""}",within tolerance,67378,52800,1054,14956,5,16
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,norne-field-water-cut-final,hard,True,"{""value"": 64.8, ""unit"": ""%""}",within tolerance,102009,83200,3000,16892,7,39
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,norne-pressure-change,hard,True,"{""value"": 26.047, ""unit"": ""bar""}",within tolerance,132498,112800,2045,14811,9,23
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,spe9-cumulative-gas,medium,True,"{""value"": 2170104484.5326385, ""unit"": ""m^3 (standard)""}",within tolerance,404159,361600,8556,25978,22,71
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,spe9-field-gor-final,medium,True,"{""value"": 995.71, ""unit"": ""sm3/sm3""}",within tolerance,80244,64800,1702,15115,5,20
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,spe9-field-oil-rate-final,easy,True,"{""value"": 1836.77, ""unit"": ""m^3/day""}",within tolerance,138627,118400,3014,15864,10,30
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,spe9-gor-doubling-time,hard,True,"{""value"": 170, ""unit"": ""days""}",within tolerance,84250,68000,2557,15854,6,25
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,spe9-injector-bhp-final,easy,True,"{""value"": 275.79, ""unit"": ""bar""}",within tolerance,35868,26400,403,12599,2,9
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,spe9-pressure-decline,medium,True,"{""value"": 85.25, ""unit"": ""bar""}",within tolerance,80485,65600,1022,14414,6,14
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,spe9-producers-on-bhp-final,hard,True,"{""value"": 24, ""unit"": ""producers""}",within tolerance,66322,52800,867,14257,5,19
+Qwen/Qwen3.8-27B-FP8,H1,scale-large-co2-bhp-end-of-injection,easy,True,"{""value"": 167.37, ""unit"": ""bar""}",within tolerance,63027,42400,1042,15687,4,28
+Qwen/Qwen3.8-27B-FP8,H1,scale-large-co2-dissolved-fraction-end-of-injection,medium,True,"{""value"": 15.13, ""unit"": ""%""}",within tolerance,340126,300000,12386,24287,19,89
+Qwen/Qwen3.8-27B-FP8,H1,scale-large-co2-leakage-fraction-final,hard,True,"{""value"": 28.21, ""unit"": ""percent""}",within tolerance,677256,601600,7808,64484,14,173
+Qwen/Qwen3.8-27B-FP8,H1,scale-large-co2-leakage-onset,hard,True,"{""value"": 41, ""unit"": ""years""}",within tolerance,158833,131200,3196,24730,7,39
+Qwen/Qwen3.8-27B-FP8,H1,scale-large-co2-mass-in-upper-layer-end-of-injection,medium,False,"{""value"": 5927.3, ""unit"": ""tonnes""}",expected 427.324 t,190772,164000,3791,15282,14,37
+Qwen/Qwen3.8-27B-FP8,H1,scale-large-co2-max-gas-saturation-end-of-injection,easy,True,"{""value"": 1.0, ""unit"": ""dimensionless (fraction)""}",within tolerance,204128,176000,4914,17454,14,46
+Qwen/Qwen3.8-27B-FP8,H1,scale-large-co2-peak-pressure-rise-during-injection,medium,False,"{""value"": 9.656, ""unit"": ""bar""}",expected 0.355578 bar,356649,294400,3653,53204,12,49
+Qwen/Qwen3.8-27B-FP8,H1,scale-large-co2-total-injected,easy,True,"{""value"": 541.0125, ""unit"": ""tonnes""}",within tolerance,109984,24800,866,88490,2,20
+Qwen/Qwen3.8-27B-FP8,H1,scale-small-co2-bhp-end-of-injection,easy,True,"{""value"": 167.3, ""unit"": ""bar""}",within tolerance,108510,90400,1371,13898,8,185
+Qwen/Qwen3.8-27B-FP8,H1,scale-small-co2-total-injected,easy,True,"{""value"": 538.65, ""unit"": ""tonnes""}",within tolerance,82049,67200,2059,13340,6,28
+Qwen/Qwen3.8-27B-FP8,H1,scale-small-co2-dissolved-fraction-end-of-injection,medium,True,"{""value"": 16.84, ""unit"": ""%""}",within tolerance,67321,55200,941,12146,5,13
+Qwen/Qwen3.8-27B-FP8,H1,scale-small-co2-leakage-fraction-final,hard,True,"{""value"": 32.69, ""unit"": ""%""}",within tolerance,177352,134400,1848,41097,7,21
+Qwen/Qwen3.8-27B-FP8,H1,scale-small-co2-leakage-onset,hard,True,"{""value"": 35, ""unit"": ""years""}",within tolerance,253636,160000,2063,91759,7,32
+Qwen/Qwen3.8-27B-FP8,H1,scale-small-co2-mass-in-upper-layer-end-of-injection,medium,True,"{""value"": 409.78, ""unit"": ""t""}",within tolerance,492006,426400,12650,44916,27,100
+Qwen/Qwen3.8-27B-FP8,H1,scale-small-co2-max-gas-saturation-end-of-injection,easy,True,"{""value"": 1.0, ""unit"": ""dimensionless (saturation, fraction of pore volume)""}",within tolerance,242032,212800,4985,19834,13,54
+Qwen/Qwen3.8-27B-FP8,H1,scale-small-co2-peak-pressure-rise-during-injection,medium,True,"{""value"": 0.3124, ""unit"": ""bar""}",within tolerance,277608,243200,9485,20892,17,70
+Qwen/Qwen3.8-27B-FP8,H1,scale-standard-co2-bhp-end-of-injection,easy,True,"{""value"": 167.32, ""unit"": ""bar""}",within tolerance,66282,54400,1144,11678,5,15
+Qwen/Qwen3.8-27B-FP8,H1,scale-standard-co2-dissolved-fraction-end-of-injection,medium,True,"{""value"": 16.27, ""unit"": ""%""}",within tolerance,220045,191200,4473,17100,15,42
+Qwen/Qwen3.8-27B-FP8,H1,scale-standard-co2-max-gas-saturation-end-of-injection,easy,True,"{""value"": 1.0, ""unit"": ""m^3/m^3""}",within tolerance,147431,124000,1733,18931,8,626
+Qwen/Qwen3.8-27B-FP8,H1,scale-standard-co2-total-injected,easy,True,"{""value"": 538.65, ""unit"": ""tonnes""}",within tolerance,105954,88800,1720,13062,8,24
+Qwen/Qwen3.8-27B-FP8,H1,scale-standard-co2-leakage-fraction-final,hard,False,,no JSON answer found,215636,184800,4367,21536,13,1805
+Qwen/Qwen3.8-27B-FP8,H1,scale-standard-co2-leakage-onset,hard,True,"{""value"": 39, ""unit"": ""years""}",within tolerance,238661,143200,4620,94827,5,54
+Qwen/Qwen3.8-27B-FP8,H1,scale-standard-co2-mass-in-upper-layer-end-of-injection,medium,True,"{""value"": 412.27, ""unit"": ""tonnes""}",within tolerance,287568,244000,4530,34651,14,650
+Qwen/Qwen3.8-27B-FP8,H1,scale-standard-co2-peak-pressure-rise-during-injection,medium,False,"{""value"": 0.58042, ""unit"": ""bar""}",expected 0.332228 bar,418999,372000,10376,24948,23,111
+Qwen/Qwen3.8-27B-FP8,H2,scale-large-co2-bhp-end-of-injection,easy,True,"{""value"": 167.37, ""unit"": ""bar""}",within tolerance,91198,70400,1042,21102,5,45
+Qwen/Qwen3.8-27B-FP8,H2,scale-large-co2-dissolved-fraction-end-of-injection,medium,True,"{""value"": 15.13, ""unit"": ""%""}",within tolerance,106154,88800,1437,14497,7,27
+Qwen/Qwen3.8-27B-FP8,H2,scale-large-co2-leakage-fraction-final,hard,True,"{""value"": 28.21, ""unit"": ""% of injected CO2""}",within tolerance,80465,65600,1303,14933,5,27
+Qwen/Qwen3.8-27B-FP8,H2,scale-large-co2-leakage-onset,hard,True,"{""value"": 41, ""unit"": ""years""}",within tolerance,184058,158400,3663,15866,12,49
+Qwen/Qwen3.8-27B-FP8,H2,scale-large-co2-mass-in-upper-layer-end-of-injection,medium,True,"{""value"": 427.3, ""unit"": ""tonnes""}",within tolerance,516483,460800,18131,31282,26,125
+Qwen/Qwen3.8-27B-FP8,H2,scale-large-co2-max-gas-saturation-end-of-injection,easy,True,"{""value"": 1.0, ""unit"": ""porosity units""}",within tolerance,334030,294400,8087,21966,19,255
+Qwen/Qwen3.8-27B-FP8,H2,scale-large-co2-peak-pressure-rise-during-injection,medium,True,"{""value"": 0.3556, ""unit"": ""bar""}",within tolerance,38473,27200,663,14060,3,12
+Qwen/Qwen3.8-27B-FP8,H2,scale-large-co2-total-injected,easy,True,"{""value"": 541.0125, ""unit"": ""tonnes""}",within tolerance,96343,79200,1652,15123,7,28
+Qwen/Qwen3.8-27B-FP8,H2,scale-small-co2-bhp-end-of-injection,easy,True,"{""value"": 167.3, ""unit"": ""bar""}",within tolerance,38347,27200,641,13984,3,19
+Qwen/Qwen3.8-27B-FP8,H2,scale-small-co2-total-injected,easy,True,"{""value"": 538.65, ""unit"": ""tonnes""}",within tolerance,81365,65600,1355,14723,6,24
+Qwen/Qwen3.8-27B-FP8,H2,scale-small-co2-dissolved-fraction-end-of-injection,medium,True,"{""value"": 16.84, ""unit"": ""%""}",within tolerance,81277,65600,1325,14656,6,24
+Qwen/Qwen3.8-27B-FP8,H2,scale-small-co2-leakage-fraction-final,hard,True,"{""value"": 32.69, ""unit"": ""%""}",within tolerance,565632,512000,6870,31694,24,234
+Qwen/Qwen3.8-27B-FP8,H2,scale-small-co2-leakage-onset,hard,True,"{""value"": 35, ""unit"": ""years""}",within tolerance,316246,276800,9044,25276,18,74
+Qwen/Qwen3.8-27B-FP8,H2,scale-small-co2-mass-in-upper-layer-end-of-injection,medium,True,"{""value"": 409.8, ""unit"": ""tonnes""}",within tolerance,145705,117600,3647,24003,8,46
+Qwen/Qwen3.8-27B-FP8,H2,scale-small-co2-max-gas-saturation-end-of-injection,easy,True,"{""value"": 1.0, ""unit"": ""fraction""}",within tolerance,53205,40000,1340,14740,4,44
+Qwen/Qwen3.8-27B-FP8,H2,scale-small-co2-peak-pressure-rise-during-injection,medium,True,"{""value"": 0.31, ""unit"": ""bar""}",within tolerance,124460,104000,2405,15401,8,33
+Qwen/Qwen3.8-27B-FP8,H2,scale-standard-co2-bhp-end-of-injection,easy,True,"{""value"": 167.3, ""unit"": ""bar""}",within tolerance,76782,62400,1282,13924,5,25
+Qwen/Qwen3.8-27B-FP8,H2,scale-standard-co2-dissolved-fraction-end-of-injection,medium,True,"{""value"": 16.27, ""unit"": ""%""}",within tolerance,82707,67200,1561,15143,6,24
+Qwen/Qwen3.8-27B-FP8,H2,scale-standard-co2-max-gas-saturation-end-of-injection,easy,True,"{""value"": 1.0, ""unit"": ""fraction""}",within tolerance,52454,40000,1039,14216,4,22
+Qwen/Qwen3.8-27B-FP8,H2,scale-standard-co2-total-injected,easy,True,"{""value"": 538.65, ""unit"": ""tonnes""}",within tolerance,112574,93600,2020,15545,8,30
+Qwen/Qwen3.8-27B-FP8,H2,scale-standard-co2-leakage-fraction-final,hard,True,"{""value"": 31.1, ""unit"": ""% of injected CO2""}",within tolerance,75125,52800,1191,22411,5,25
+Qwen/Qwen3.8-27B-FP8,H2,scale-standard-co2-leakage-onset,hard,True,"{""value"": 39, ""unit"": ""years""}",within tolerance,120084,101600,1863,14801,8,30
+Qwen/Qwen3.8-27B-FP8,H2,scale-standard-co2-mass-in-upper-layer-end-of-injection,medium,True,"{""value"": 412.27, ""unit"": ""tonnes""}",within tolerance,545573,490400,14993,34549,22,123
+Qwen/Qwen3.8-27B-FP8,H2,scale-standard-co2-peak-pressure-rise-during-injection,medium,True,"{""value"": 0.332, ""unit"": ""bar""}",within tolerance,222845,195200,3300,15466,15,57
+Qwen/Qwen3.8-27B-FP8,H0,scale-large-co2-bhp-end-of-injection,easy,True,"{""value"": 167.37, ""unit"": ""bar""}",within tolerance,90797,43200,899,40448,7,213
+Qwen/Qwen3.8-27B-FP8,H0,scale-large-co2-dissolved-fraction-end-of-injection,medium,True,"{""value"": 15.13, ""unit"": ""%""}",within tolerance,19253,7200,1329,4289,7,203
+Qwen/Qwen3.8-27B-FP8,H0,scale-large-co2-leakage-fraction-final,hard,True,"{""value"": 28.21, ""unit"": ""%""}",within tolerance,574850,480000,9693,83072,10,85
+Qwen/Qwen3.8-27B-FP8,H0,scale-large-co2-leakage-onset,hard,False,"{""value"": 40, ""unit"": ""years""}",expected 41 yr,20108,6400,2617,3916,9,32
+Qwen/Qwen3.8-27B-FP8,H0,scale-large-co2-mass-in-upper-layer-end-of-injection,medium,True,"{""value"": 427.3, ""unit"": ""tonnes""}",within tolerance,1341189,1186400,15051,130733,23,137
+Qwen/Qwen3.8-27B-FP8,H0,scale-large-co2-max-gas-saturation-end-of-injection,easy,True,"{""value"": 1.0, ""unit"": ""m^3/m^3""}",within tolerance,570958,461600,3402,94573,12,53
+Qwen/Qwen3.8-27B-FP8,H0,scale-large-co2-peak-pressure-rise-during-injection,medium,False,,error: ContextWindowExceeded,24122,9600,541,11637,0,32
+Qwen/Qwen3.8-27B-FP8,H0,scale-large-co2-total-injected,easy,True,"{""value"": 541.0125, ""unit"": ""tonnes""}",within tolerance,6302,800,1108,2041,4,21
+Qwen/Qwen3.8-27B-FP8,H0,scale-small-co2-bhp-end-of-injection,easy,True,"{""value"": 167.301, ""unit"": ""bar""}",within tolerance,19731,6400,1457,5033,8,29
+Qwen/Qwen3.8-27B-FP8,H0,scale-small-co2-total-injected,easy,True,"{""value"": 538.65, ""unit"": ""tonnes""}",within tolerance,14957,4800,1722,4110,6,18
+Qwen/Qwen3.8-27B-FP8,H0,scale-small-co2-dissolved-fraction-end-of-injection,medium,True,"{""value"": 16.84, ""unit"": ""%""}",within tolerance,163473,78400,2011,79578,5,27
+Qwen/Qwen3.8-27B-FP8,H0,scale-small-co2-leakage-fraction-final,hard,True,"{""value"": 32.69187139012693, ""unit"": ""%""}",within tolerance,865789,645600,3083,211636,10,117
+Qwen/Qwen3.8-27B-FP8,H0,scale-small-co2-leakage-onset,hard,True,"{""value"": 35, ""unit"": ""years""}",within tolerance,182523,148800,11011,18312,13,74
+Qwen/Qwen3.8-27B-FP8,H0,scale-small-co2-mass-in-upper-layer-end-of-injection,medium,False,"{""value"": 2297.6, ""unit"": ""tonnes""}",expected 409.78 t,1029531,816000,1711,206137,7,49
+Qwen/Qwen3.8-27B-FP8,H0,scale-small-co2-max-gas-saturation-end-of-injection,easy,True,"{""value"": 1.0, ""unit"": ""-""}",within tolerance,484544,359200,3267,118029,7,54
+Qwen/Qwen3.8-27B-FP8,H0,scale-small-co2-peak-pressure-rise-during-injection,medium,False,,error: ContextWindowExceeded,1375,0,217,753,0,552
+Qwen/Qwen3.8-27B-FP8,H0,scale-standard-co2-bhp-end-of-injection,easy,True,"{""value"": 167.32, ""unit"": ""bar""}",within tolerance,13839,3200,1149,3199,7,21
+Qwen/Qwen3.8-27B-FP8,H0,scale-standard-co2-dissolved-fraction-end-of-injection,medium,True,"{""value"": 16.27, ""unit"": ""%""}",within tolerance,256739,125600,1308,127267,4,35
+Qwen/Qwen3.8-27B-FP8,H0,scale-standard-co2-max-gas-saturation-end-of-injection,easy,False,,error: ContextWindowExceeded,15426,0,758,11110,0,32
+Qwen/Qwen3.8-27B-FP8,H0,scale-standard-co2-total-injected,easy,True,"{""value"": 538.65, ""unit"": ""tonnes""}",within tolerance,482162,239200,722,240539,3,53
+Qwen/Qwen3.8-27B-FP8,H0,scale-standard-co2-leakage-fraction-final,hard,True,"{""value"": 31.1, ""unit"": ""%""}",within tolerance,44671,25600,3454,6241,12,39
+Qwen/Qwen3.8-27B-FP8,H0,scale-standard-co2-leakage-onset,hard,True,"{""value"": 38.88, ""unit"": ""years""}",within tolerance,406213,317600,3100,81174,7,215
+Qwen/Qwen3.8-27B-FP8,H0,scale-standard-co2-mass-in-upper-layer-end-of-injection,medium,False,"{""value"": 419.4, ""unit"": ""tonnes""}",expected 412.269 t,507447,435200,35683,22412,42,240
+Qwen/Qwen3.8-27B-FP8,H0,scale-standard-co2-peak-pressure-rise-during-injection,medium,False,,error: ContextWindowExceeded,1360,0,172,738,0,44
+Qwen/Qwen3.8-27B-FP8,H0,co2-dissolved-fraction-end-of-injection,medium,True,"{""value"": 16.27, ""unit"": ""%""}",within tolerance,34853,20000,1251,8563,6,39
+Qwen/Qwen3.8-27B-FP8,H1,norne-water-injected,medium,True,"{""value"": 102818168.6, ""unit"": ""sm3""}",within tolerance,143299,118400,3944,19805,9,83
+Qwen/Qwen3.8-27B-FP8,H1,scale-large-co2-leakage-onset,hard,True,"{""value"": 41, ""unit"": ""years""}",within tolerance,416804,264800,3998,150940,6,67
+Qwen/Qwen3.8-27B-FP8,H2-nobudget,co2-leakage-fraction-final,hard,True,"{""value"": 31.1, ""unit"": ""%""}",within tolerance,115707,89600,3581,17071,8,67
+Qwen/Qwen3.8-27B-FP8-instant,H1,co2-leakage-fraction-final,hard,True,"{""value"": 31.1, ""unit"": ""%""}",within tolerance,69854,56000,1246,13087,5,16
+Qwen/Qwen3.8-27B-FP8-instant,H1,co2-mobile-fraction-final,medium,True,"{""value"": 52.0, ""unit"": ""%""}",within tolerance,455299,396800,2750,35467,24,817
+Qwen/Qwen3.8-27B-FP8-instant,H1,spe9-field-oil-rate-final,easy,True,"{""value"": 1836.7685680200282, ""unit"": ""sm^3/day""}",within tolerance,125028,106400,1087,12426,10,18
+Qwen/Qwen3.8-27B-FP8-instant,H1,spe9-pressure-decline,medium,True,"{""value"": 84.93109473817707, ""unit"": ""bar""}",within tolerance,129801,109600,1062,12981,10,17
+Qwen/Qwen3.8-27B-FP8-instant,H1,egg-cumulative-oil,medium,True,"{""value"": 496953.12458695914, ""unit"": ""m^3""}",within tolerance,201024,172800,1755,16210,14,52
+Qwen/Qwen3.8-27B-FP8-instant,H1,norne-field-oil-rate-final,easy,True,"{""value"": 7750.331437193375, ""unit"": ""m^3/d""}",within tolerance,258115,224800,2145,24782,12,82
+Qwen/Qwen3.8-27B-FP8-instant,H1,spe9-field-gor-final,medium,True,"{""value"": 995.7130023292594, ""unit"": ""sm3/sm3""}",within tolerance,105992,88800,1141,13452,8,22
+Qwen/Qwen3.8-27B-FP8-instant,H1,spe9-gor-doubling-time,hard,True,"{""value"": 170, ""unit"": ""days""}",within tolerance,487997,434400,5600,29867,24,178
+Qwen/Qwen3.8-27B-FP8-instant,H1,spe9-pressure-decline,medium,True,"{""value"": 84.93, ""unit"": ""bar""}",within tolerance,94828,80000,728,12657,7,199
+moonshotai/Kimi-K2.6,H2,egg-average-pressure-final,medium,True,"{""value"": 401.4015319494772, ""unit"": ""bar""}",within tolerance,50888,45568,1329,10792,4,22
+moonshotai/Kimi-K2.6,H2,egg-cumulative-oil,medium,True,"{""value"": 496953.1245869594, ""unit"": ""m^3""}",within tolerance,96204,87712,2904,13849,7,35
+moonshotai/Kimi-K2.6,H2,egg-first-breakthrough-time,medium,True,"{""value"": 195.0, ""unit"": ""days""}",within tolerance,96990,81824,2217,15060,7,171
+moonshotai/Kimi-K2.6,H2,egg-mass-conserved,hard,True,"{""choice"": ""yes""}",match,421653,402624,29672,24124,25,414
+moonshotai/Kimi-K2.6,H2,egg-recovery-factor,hard,True,"{""value"": 58.10569933420615, ""unit"": ""percent""}",within tolerance,603531,575200,51840,33381,30,505
+moonshotai/Kimi-K2.6,H2,egg-top-oil-producer,medium,True,"{""choice"": ""PROD2""}",match,40680,35232,1139,10888,3,17
+moonshotai/Kimi-K2.6,H2,norne-field-oil-rate-final,easy,True,"{""value"": 7750.33, ""unit"": ""standard cubic metres per day""}",within tolerance,101185,93696,3047,12817,8,41
+moonshotai/Kimi-K2.6,H2,norne-peak-field-oil-rate,medium,True,"{""value"": 34544.11, ""unit"": ""standard cubic metres per day""}",within tolerance,93367,85472,4527,13293,7,51
+moonshotai/Kimi-K2.6,H2,norne-top-oil-producer,medium,True,"{""choice"": ""B-2H""}",match,94226,84544,2834,15070,7,42
+moonshotai/Kimi-K2.6,H2,norne-water-injected,medium,True,"{""value"": 102818168.6003866, ""unit"": ""Sm\u00b3""}",within tolerance,389084,373696,15324,20636,24,163
+moonshotai/Kimi-K2.6,H0,co2-bhp-end-of-injection,easy,True,"{""value"": 167.32, ""unit"": ""bar""}",within tolerance,164635,131392,2494,33312,7,36
+moonshotai/Kimi-K2.6,H0,co2-dissolved-fraction-end-of-injection,medium,True,"{""value"": 16.27, ""unit"": ""%""}",within tolerance,352733,328832,23642,23883,24,245
+moonshotai/Kimi-K2.6,H0,co2-injection-rate,easy,True,"{""value"": 59.03013698630138, ""unit"": ""kg/day""}",within tolerance,42403,35392,5468,7138,10,59
+moonshotai/Kimi-K2.6,H0,co2-max-gas-saturation-end-of-injection,easy,True,"{""value"": 1.0, ""unit"": """"}",within tolerance,133945,112768,12055,21199,18,136
+moonshotai/Kimi-K2.6,H0,co2-residual-fraction-final,medium,True,"{""value"": 16.8633, ""unit"": ""%""}",within tolerance,86505,76800,6097,9832,13,69
+moonshotai/Kimi-K2.6,H0,co2-total-injected,easy,True,"{""value"": 538.65, ""unit"": ""tonnes""}",within tolerance,289855,247648,6306,42315,9,69
+moonshotai/Kimi-K2.6,H0,ens-most-leakage-scenario,hard,True,"{""choice"": ""scenario_09""}",match,75562,69408,5465,6113,23,173
+moonshotai/Kimi-K2.6,H0,ens-most-stored-within-pressure-limit,hard,True,"{""choice"": ""scenario_07""}",match,51008,45152,7335,5823,21,84
+moonshotai/Kimi-K2.6,H0,ens-rate-effect-on-leakage,hard,True,"{""value"": 22.26256058880922, ""unit"": ""percentage points""}",within tolerance,189109,144224,5288,45002,9,175
+moonshotai/Kimi-K2.6,H0,ens-scenarios-within-pressure-limit,hard,False,"{""value"": 3, ""unit"": ""scenarios""}",expected 8 1,55810,46784,3083,8862,12,152
+moonshotai/Kimi-K2.6,H0,co2-leakage-fraction-final,hard,True,"{""value"": 31.1, ""unit"": ""%""}",within tolerance,26576,21504,4398,5188,12,659
+moonshotai/Kimi-K2.6,H0,co2-leakage-onset,hard,True,"{""value"": 38.85, ""unit"": ""years""}",within tolerance,99293,74464,12788,24929,12,166
+moonshotai/Kimi-K2.6,H0,co2-mass-in-upper-layer-end-of-injection,medium,False,"{""value"": 2291.947491448963, ""unit"": ""tonnes""}",expected 412.269 t,169735,152480,12187,17286,17,124
+moonshotai/Kimi-K2.6,H0,co2-mobile-fraction-final,medium,True,"{""value"": 51.99517410851311, ""unit"": ""%""}",within tolerance,133929,122464,18342,11382,23,196
+moonshotai/Kimi-K2.6,H0,co2-peak-pressure-rise-during-injection,medium,True,"{""value"": 0.332228333, ""unit"": ""bar""}",within tolerance,127760,113568,12759,14250,15,119
+moonshotai/Kimi-K2.6,H0,egg-field-oil-rate-final,easy,True,"{""value"": 15.93451144, ""unit"": ""m\u00b3/d""}",within tolerance,29573,24288,4244,5361,11,62
+moonshotai/Kimi-K2.6,H0,egg-first-breakthrough-well,medium,True,"{""choice"": ""PROD2""}",match,4597,3104,950,1727,4,18
+moonshotai/Kimi-K2.6,H0,egg-max-injector-bhp,easy,True,"{""value"": 412.52, ""unit"": ""bar""}",within tolerance,21043,17248,1707,3951,8,32
+moonshotai/Kimi-K2.6,H0,egg-number-of-wells,easy,True,"{""value"": 12, ""unit"": ""wells""}",within tolerance,3966,3104,558,1108,4,14
+moonshotai/Kimi-K2.6,H0,egg-prod2-final-water-cut,easy,True,"{""value"": 97.34959343356296, ""unit"": ""percent""}",within tolerance,9766,6944,1385,3031,5,24
+moonshotai/Kimi-K2.6,H0,egg-average-pressure-final,medium,True,"{""value"": 401.4015319494772, ""unit"": ""bar""}",within tolerance,5466,3968,1599,1694,4,23
+moonshotai/Kimi-K2.6,H0,egg-cumulative-oil,medium,True,"{""value"": 501869.9039427219, ""unit"": ""m\u00b3""}",within tolerance,28586,24192,3251,4488,11,39
+moonshotai/Kimi-K2.6,H0,egg-first-breakthrough-time,medium,True,"{""value"": 195, ""unit"": ""days""}",within tolerance,23338,19232,1960,4067,9,38
+moonshotai/Kimi-K2.6,H0,egg-mass-conserved,hard,True,"{""choice"": ""yes""}",match,90100,78176,16773,12015,17,157
+moonshotai/Kimi-K2.6,H0,egg-recovery-factor,hard,True,"{""value"": 58.1057, ""unit"": ""%""}",within tolerance,162932,147584,17604,15322,19,167
+moonshotai/Kimi-K2.6,H0,egg-top-oil-producer,medium,True,"{""choice"": ""PROD2""}",match,24331,20768,2352,3686,11,136
+moonshotai/Kimi-K2.6,H0,norne-field-oil-rate-final,easy,True,"{""value"": 7750.331437193377, ""unit"": ""sm\u00b3/day""}",within tolerance,27860,23264,4257,4569,11,53
+moonshotai/Kimi-K2.6,H0,norne-peak-field-oil-rate,medium,False,,error: ContextWindowExceeded,45093,37632,8245,7541,0,269
+moonshotai/Kimi-K2.6,H0,norne-top-oil-producer,medium,True,"{""choice"": ""B-2H""}",match,26305,21248,5007,5228,8,58
+moonshotai/Kimi-K2.6,H0,norne-water-injected,medium,True,"{""value"": 102715544.4220589, ""unit"": ""Sm\u00b3""}",within tolerance,358295,334144,56742,23916,33,693
+moonshotai/Kimi-K2.6,H0,norne-active-wells-final,hard,True,"{""value"": 16, ""unit"": ""wells""}",within tolerance,16741,13152,1951,3791,8,36
+moonshotai/Kimi-K2.6,H0,norne-field-water-cut-final,hard,True,"{""value"": 64.76, ""unit"": ""%""}",within tolerance,64256,55552,6242,8804,15,105
+moonshotai/Kimi-K2.6,H0,norne-pressure-change,hard,True,"{""value"": 26.08, ""unit"": ""bar""}",within tolerance,8367,5952,1830,2631,4,35
+moonshotai/Kimi-K2.6,H0,spe9-cumulative-gas,medium,False,,no JSON answer found,7256,5632,884,1849,6,17
+moonshotai/Kimi-K2.6,H0,spe9-field-gor-final,medium,True,"{""value"": 995.7130023292594, ""unit"": ""sm3/sm3""}",within tolerance,21743,17248,2928,4683,8,142
+moonshotai/Kimi-K2.6,H0,spe9-field-oil-rate-final,easy,True,"{""value"": 1836.77, ""unit"": ""m\u00b3/day""}",within tolerance,194582,166016,4223,28533,10,174
+moonshotai/Kimi-K2.6,H0,spe9-gor-doubling-time,hard,True,"{""value"": 170.0, ""unit"": ""days""}",within tolerance,36918,30176,6118,6856,11,59
+moonshotai/Kimi-K2.6,H0,spe9-injector-bhp-final,easy,False,,no JSON answer found,1148,672,538,774,1,11
+moonshotai/Kimi-K2.6,H0,spe9-pressure-decline,medium,True,"{""value"": 85.25, ""unit"": ""bar""}",within tolerance,23797,19808,5610,4161,11,54
+moonshotai/Kimi-K2.6,H0,spe9-producers-on-bhp-final,hard,True,"{""value"": 24, ""unit"": ""producers""}",within tolerance,23624,19456,1700,4325,9,122
+Qwen/Qwen3.8-27B-FP8-instant,H0,egg-field-oil-rate-final,easy,True,"{""value"": 15.9345, ""unit"": ""m^3/day""}",within tolerance,14249,2400,1152,3101,8,276
+Qwen/Qwen3.8-27B-FP8-instant,H0,egg-first-breakthrough-well,medium,True,"{""choice"": ""PROD2""}",match,75815,36000,704,37695,3,14
+Qwen/Qwen3.8-27B-FP8-instant,H0,egg-mass-conserved,hard,False,,error: ContextWindowExceeded,4711,0,770,1776,0,13
+Qwen/Qwen3.8-27B-FP8-instant,H0,norne-field-oil-rate-final,easy,True,"{""value"": 7750.331437193377, ""unit"": ""standard m^3/day""}",within tolerance,15512,4000,749,3819,8,13
+Qwen/Qwen3.8-27B-FP8-instant,H0,norne-peak-field-oil-rate,medium,True,"{""value"": 34544.11, ""unit"": ""m^3/day""}",within tolerance,8477,1600,708,2324,5,12
+Qwen/Qwen3.8-27B-FP8-instant,H0,norne-top-oil-producer,medium,True,"{""choice"": ""B-2H""}",match,351435,295200,1529,45763,10,25
+Qwen/Qwen3.8-27B-FP8-instant,H0,norne-water-injected,medium,False,,error: ContextWindowExceeded,245927,199200,2599,26207,0,111

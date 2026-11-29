@@ -1,0 +1,157 @@
+[
+ {
+  "log": "2026-10-26T02-26-49-00-00_sim-qa_eZSm4FBnPKBJf3Kwyv9kK3.eval",
+  "id": "co2-dissolved-fraction-end-of-injection",
+  "model": "Qwen/Qwen3.8-27B-FP8",
+  "harness": "H0",
+  "suite": "core",
+  "epoch": "epoch-1",
+  "tools": [
+   "run_julia"
+  ]
+ },
+ {
+  "log": "2026-10-26T09-01-39-00-00_sim-qa_F83RxSPehGWRYT88QqY76M.eval",
+  "id": "co2-leakage-fraction-final",
+  "model": "Qwen/Qwen3.8-27B-FP8-instant",
+  "harness": "H1",
+  "suite": "core",
+  "epoch": "epoch-1",
+  "tools": [
+   "execute",
+   "grep",
+   "read_file"
+  ]
+ },
+ {
+  "log": "2026-10-26T09-01-39-00-00_sim-qa_F83RxSPehGWRYT88QqY76M.eval",
+  "id": "co2-mobile-fraction-final",
+  "model": "Qwen/Qwen3.8-27B-FP8-instant",
+  "harness": "H1",
+  "suite": "core",
+  "epoch": "epoch-1",
+  "tools": [
+   "ls",
+   "read_file",
+   "run_julia"
+  ]
+ },
+ {
+  "log": "2026-10-26T09-13-16-00-00_sim-qa_h477mSFivPws852a7VnZen.eval",
+  "id": "spe9-field-oil-rate-final",
+  "model": "Qwen/Qwen3.8-27B-FP8-instant",
+  "harness": "H1",
+  "suite": "core",
+  "epoch": "epoch-1",
+  "tools": [
+   "execute",
+   "grep",
+   "read_file"
+  ]
+ },
+ {
+  "log": "2026-10-26T09-13-16-00-00_sim-qa_h477mSFivPws852a7VnZen.eval",
+  "id": "spe9-pressure-decline",
+  "model": "Qwen/Qwen3.8-27B-FP8-instant",
+  "harness": "H1",
+  "suite": "core",
+  "epoch": "epoch-1",
+  "tools": [
+   "grep",
+   "ls",
+   "read_file"
+  ]
+ },
+ {
+  "log": "2026-10-26T09-49-53-00-00_sim-qa_4GEfR4GWnD7QqeV2PpPVdf.eval",
+  "id": "co2-leakage-fraction-final",
+  "model": "Qwen/Qwen3.8-27B-FP8",
+  "harness": "H2-nobudget",
+  "suite": "core",
+  "epoch": "epoch-1",
+  "tools": [
+   "grep"
+  ]
+ },
+ {
+  "log": "2026-10-26T09-56-46-00-00_sim-qa_cJKqP57VfwZ6VrWQ3zKNLb.eval",
+  "id": "scale-large-co2-leakage-onset",
+  "model": "Qwen/Qwen3.8-27B-FP8",
+  "harness": "H1",
+  "suite": "scale",
+  "epoch": "epoch-1",
+  "tools": [
+   "read_file"
+  ]
+ },
+ {
+  "log": "2026-10-26T10-25-28-00-00_sim-qa_AvU3GgGaZvXZrTWMWJrqEj.eval",
+  "id": "norne-water-injected",
+  "model": "Qwen/Qwen3.8-27B-FP8",
+  "harness": "H1",
+  "suite": "core",
+  "epoch": "epoch-2",
+  "tools": [
+   "grep"
+  ]
+ },
+ {
+  "log": "2026-10-26T23-14-10-00-00_sim-qa_btsQ6nngUMG6GNkCAAxAUT.eval",
+  "id": "norne-field-oil-rate-final",
+  "model": "Qwen/Qwen3.8-27B-FP8-instant",
+  "harness": "H1",
+  "suite": "core",
+  "epoch": "epoch-2",
+  "tools": [
+   "grep",
+   "ls",
+   "read_file"
+  ]
+ },
+ {
+  "log": "2026-10-26T23-42-33-00-00_sim-qa_idcUVVhyyinchfnK2D3vyd.eval",
+  "id": "spe9-field-gor-final",
+  "model": "Qwen/Qwen3.8-27B-FP8-instant",
+  "harness": "H1",
+  "suite": "core",
+  "epoch": "epoch-2",
+  "tools": [
+   "execute"
+  ]
+ },
+ {
+  "log": "2026-10-26T23-42-33-00-00_sim-qa_idcUVVhyyinchfnK2D3vyd.eval",
+  "id": "spe9-gor-doubling-time",
+  "model": "Qwen/Qwen3.8-27B-FP8-instant",
+  "harness": "H1",
+  "suite": "core",
+  "epoch": "epoch-2",
+  "tools": [
+   "glob",
+   "grep",
+   "read_file"
+  ]
+ },
+ {
+  "log": "2026-10-26T23-42-33-00-00_sim-qa_idcUVVhyyinchfnK2D3vyd.eval",
+  "id": "spe9-pressure-decline",
+  "model": "Qwen/Qwen3.8-27B-FP8-instant",
+  "harness": "H1",
+  "suite": "core",
+  "epoch": "epoch-2",
+  "tools": [
+   "execute"
+  ]
+ },
+ {
+  "log": "2026-10-27T01-06-59-00-00_sim-qa_mjbVoZhnrpfotvSmBTQStG.eval",
+  "id": "egg-cumulative-oil",
+  "model": "Qwen/Qwen3.8-27B-FP8-instant",
+  "harness": "H1",
+  "suite": "core",
+  "epoch": "epoch-2",
+  "tools": [
+   "execute"
+  ]
+ }
+]

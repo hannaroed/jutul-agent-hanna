@@ -10,8 +10,9 @@ This solver adds those three things on top of the same session bootstrap:
   (:data:`STORE_TURN_REPLIES`). A turn that hits a transient provider error (rate
   limit, timeout, dropped connection) waits and continues from its checkpoint;
   any other error ends the session with the replies it already has.
-- ``data_map`` (solver argument): add the ``describe_output`` tool
-  (:mod:`makker.eval.data_map`).
+- ``harness_strategies`` (solver argument): the report's harness condition
+  (:class:`makker.agent.strategies.HarnessStrategies`); ``None`` is Makker's
+  stock harness.
 - ``context_window`` (sample metadata or solver argument): run the agent as if
   its model had this many tokens. The agent's budget reads it (offloading and
   compaction move with it), and a request whose input the server measured above
@@ -112,7 +113,7 @@ async def _run_session(
     scratch: Path,
     store: Any,
     fixtures: dict[str, str],
-    data_map: bool,
+    harness_strategies: Any | None,
     context_window: int | None,
 ) -> list[str]:
     from makker.eval.runconfig import build_runconfig
@@ -148,7 +149,8 @@ async def _run_session(
             sim_name=simulator,
         )
     runconfig = build_runconfig(adapter, julia_project=julia_project)
-    runconfig["data_map"] = data_map
+    if harness_strategies is not None:
+        runconfig["harness_strategies"] = harness_strategies.to_dict()
     runconfig["context_window"] = context_window
     store.set(STORE_RUNCONFIG, runconfig)
 
@@ -156,12 +158,6 @@ async def _run_session(
     if context_window:
         model.profile = {**(model.profile or {}), "max_input_tokens": context_window}
         _cap_window(model, context_window, store)
-    extensions = []
-    if data_map:
-        from makker.eval.data_map import data_map_capability
-
-        extensions.append(data_map_capability())
-
     host = await SessionHost.start(
         simulator=adapter,
         surface="tui",
@@ -175,7 +171,7 @@ async def _run_session(
         discover=False,
         warmup=False,
         virtual_display=False,
-        extensions=extensions,
+        harness_strategies=harness_strategies,
     )
     replies: list[str] = []
     retries: list[int] = []
@@ -221,7 +217,9 @@ async def _run_session(
 
 @solver
 def thesis_solver(
-    simulator: str = "jutuldarcy", data_map: bool = False, context_window: int | None = None
+    simulator: str = "jutuldarcy",
+    harness_strategies: Any | None = None,
+    context_window: int | None = None,
 ) -> Solver:
     """One fresh Makker session per sample, with the report's experiment options."""
 
@@ -237,7 +235,7 @@ def thesis_solver(
                 scratch=scratch,
                 store=state.store,
                 fixtures=state.metadata.get("fixtures", {}),
-                data_map=data_map,
+                harness_strategies=harness_strategies,
                 context_window=state.metadata.get("context_window") or context_window,
             )
         state.messages = agent_state.messages

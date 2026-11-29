@@ -1,0 +1,20 @@
+{
+  "Kimi-K2.6 | noref": {
+    "n": 350,
+    "grader_correct_share": 0.894,
+    "judge_correct_share": 0.909,
+    "agreement": 0.889,
+    "kappa": 0.373,
+    "accepts_wrong": "22 of 37",
+    "rejects_right": "17 of 313"
+  },
+  "Kimi-K2.6 | ref": {
+    "n": 352,
+    "grader_correct_share": 0.895,
+    "judge_correct_share": 0.895,
+    "agreement": 1.0,
+    "kappa": 1.0,
+    "accepts_wrong": "0 of 37",
+    "rejects_right": "0 of 315"
+  }
+}

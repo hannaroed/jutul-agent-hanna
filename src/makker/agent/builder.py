@@ -18,7 +18,7 @@ import json
 import os
 import re
 from collections.abc import Callable, Sequence
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from pathlib import Path
 from typing import Any
 
@@ -45,17 +45,20 @@ from makker.agent.capabilities import (
     collect_tools,
     select_for_surface,
 )
+from makker.agent.masking import build_masking_middleware
 from makker.agent.memory import (
     build_memory_middleware,
     ensure_memory_dir,
     make_remember_tool,
 )
 from makker.agent.offload import ToolResultOffloadMiddleware
+from makker.agent.output_budget import OutputBudgetMiddleware
 from makker.agent.prompts import assemble_session_prompt
 from makker.agent.real_paths import enable_real_paths
 from makker.agent.recovery import InvalidToolCallRecoveryMiddleware
 from makker.agent.skills import skill_sources
-from makker.agent.tools import session_tools
+from makker.agent.strategies import HarnessStrategies
+from makker.agent.tools import make_run_julia_tool, session_tools
 from makker.context_budget import ContextBudget, context_budget
 from makker.credentials import is_secret_env_var
 from makker.model_settings import DEFAULT_OUTPUT, chosen_effort, effort, load_settings
@@ -405,16 +408,23 @@ def _recorded_settings(model: Any) -> dict[str, Any]:
     return settings
 
 
-def _summarizer(model: Any, backend: Any, budget: ContextBudget) -> Any:
-    """deepagents' summarizer, compacting at the budget's ``compact_at``."""
-    keep = ("tokens", budget.window // 10)
+def _summarizer(
+    model: Any, backend: Any, budget: ContextBudget, trigger_tokens: int | None = None
+) -> Any:
+    """deepagents' summarizer, compacting at the budget's ``compact_at``.
+
+    ``trigger_tokens`` compacts at that size instead (a report condition that
+    summarises early); the kept tail is then sized to the trigger, not the window.
+    """
+    at = trigger_tokens or budget.compact_at
+    keep = ("tokens", (trigger_tokens // 10) if trigger_tokens else budget.window // 10)
     return SummarizationMiddleware(
         model=model,
         backend=backend,
-        trigger=("tokens", budget.compact_at),
+        trigger=("tokens", at),
         keep=keep,
         trim_tokens_to_summarize=None,
-        truncate_args_settings={"trigger": ("tokens", budget.compact_at), "keep": keep},
+        truncate_args_settings={"trigger": ("tokens", at), "keep": keep},
     )
 
 
@@ -497,6 +507,111 @@ def build_backend(
     return backend
 
 
+# Skills only a report condition loads (HarnessStrategies.output_skill).
+CONDITION_SKILLS_DIR = Path(__file__).parent / "condition_skills"
+
+# The H0 harness's whole prompt: no simulator guidance, skills or workflow.
+MINIMAL_SYSTEM_PROMPT = (
+    "You are an assistant with a persistent Julia session. Run Julia code with "
+    "the run_julia tool; variables and loaded packages persist between calls. "
+    "Answer the user's question."
+)
+
+ORCHESTRATOR_SYSTEM_PROMPT = (
+    "You coordinate an analysis of saved simulation output, but you cannot run "
+    "any code yourself. For every question from the user, call the `task` tool "
+    "with subagent_type `analyst`. The analyst is a separate agent that starts "
+    "with an empty context each time, has the full set of Julia and file tools, "
+    "and shares one persistent Julia session with every earlier analyst: data "
+    "and variables loaded for earlier questions are still there, but it does not "
+    "remember the conversation. In the task description, give the user's "
+    "question word for word, including the required answer format, and add any "
+    "earlier results or definitions from this conversation that the question "
+    "depends on (for example a scenario or well identified in an earlier "
+    "answer). Call the analyst once per question, and again only if it returned "
+    "no answer. Then answer the user with the analyst's result, keeping its "
+    "final JSON answer line exactly as given. Do not compute or change any "
+    "numbers yourself."
+)
+
+ANALYST_DESCRIPTION = (
+    "A full analysis agent with run_julia, file tools and skills, working in the "
+    "shared persistent Julia session. Give it one question per call."
+)
+
+ANALYST_TASK_DESCRIPTION = (
+    "Hand one question to the analyst, a fresh agent with an empty context, the "
+    "full Julia toolset and the shared persistent Julia session. It returns its "
+    "final reply, which ends with the JSON answer line."
+)
+
+
+def _build_minimal_agent(
+    session: Session, model: Any, checkpointer: Any | None, strategies: HarnessStrategies
+) -> Any:
+    """The H0 harness: the model, one run_julia tool and a generic prompt.
+
+    No filesystem tools, skills, subagents, planning, memory, offloading,
+    summarisation or recovery: only the trace recorder, so the run is measured
+    the same way as every other condition.
+    """
+    from langchain.agents import create_agent
+
+    return create_agent(
+        model=model,
+        tools=[make_run_julia_tool(session, timeout_s=strategies.julia_timeout_s)],
+        system_prompt=MINIMAL_SYSTEM_PROMPT,
+        middleware=[TraceRecorder(session.trace)],
+        checkpointer=checkpointer,
+    )
+
+
+def _build_orchestrator(
+    session: Session,
+    *,
+    model: Any | None,
+    checkpointer: Any | None,
+    strategies: HarnessStrategies,
+    **kwargs: Any,
+) -> tuple[Any, CompositeBackend]:
+    """The per-question sub-agent conditions (``H1-sub``, ``H1-map-sub``).
+
+    The analyst is the agent the other switches describe, built without a
+    checkpointer so every ``task`` call starts from an empty context. It shares
+    ``session``, and with it the one persistent Julia session and trace. The
+    orchestrator has only the ``task`` tool, so all Julia work happens in fresh
+    contexts and only the analyst's final reply enters the orchestrator's.
+    """
+    from deepagents.middleware.subagents import SubAgentMiddleware
+    from langchain.agents import create_agent
+
+    analyst, backend = build_agent(
+        session,
+        model=model,
+        checkpointer=None,
+        harness_strategies=replace(strategies, subagent_per_question=False),
+        **kwargs,
+    )
+    orchestrator = create_agent(
+        model=_resolve_model_for_agent(resolve_model(model)),
+        tools=[],
+        system_prompt=ORCHESTRATOR_SYSTEM_PROMPT,
+        middleware=[
+            SubAgentMiddleware(
+                backend=backend,
+                subagents=[
+                    {"name": "analyst", "description": ANALYST_DESCRIPTION, "runnable": analyst}
+                ],
+                task_description=ANALYST_TASK_DESCRIPTION,
+            ),
+            InvalidToolCallRecoveryMiddleware(),
+            TraceRecorder(session.trace),
+        ],
+        checkpointer=checkpointer,
+    )
+    return orchestrator.with_config({"recursion_limit": 9_999}), backend
+
+
 def build_agent(
     session: Session,
     *,
@@ -507,6 +622,7 @@ def build_agent(
     added_dirs: Sequence[str | Path] | None = None,
     surface: str | None = None,
     extensions: Sequence[Capability] = (),
+    harness_strategies: HarnessStrategies | None = None,
 ) -> tuple[Any, CompositeBackend]:
     """Build the session agent and return it with its live ``CompositeBackend``.
 
@@ -522,6 +638,20 @@ def build_agent(
     """
     if surface is None:
         surface = session.surface
+    # Switches for the report's controlled comparisons; the default is the stock harness.
+    strategies = harness_strategies or HarnessStrategies()
+    if strategies.subagent_per_question:
+        return _build_orchestrator(
+            session,
+            model=model,
+            checkpointer=checkpointer,
+            strategies=strategies,
+            approval_mode=approval_mode,
+            package_sources=package_sources,
+            added_dirs=added_dirs,
+            surface=surface,
+            extensions=extensions,
+        )
 
     register_provider_profiles()
     # The file tools run on real paths: stop deepagents' path validation from
@@ -540,7 +670,7 @@ def build_agent(
     active = select_for_surface(list(extensions), surface)
 
     tools = [
-        *session_tools(session, surface=surface),
+        *session_tools(session, surface=surface, julia_timeout_s=strategies.julia_timeout_s),
         make_remember_tool(memory_dir),
         *collect_tools(active, session),
     ]
@@ -561,6 +691,14 @@ def build_agent(
     if built is not None:
         _set_profile_window(built, budget.window)
     session.context_budget = budget
+    if strategies.minimal:
+        return _build_minimal_agent(session, resolved_model, checkpointer, strategies), backend
+    if strategies.describe_output:
+        from makker.eval.data_map import make_describe_output_tool
+
+        tools.append(make_describe_output_tool(session))
+    if strategies.output_skill:
+        skills.append((str(CONDITION_SKILLS_DIR), "Benchmark condition"))
     session.trace.append(
         MODEL,
         model_payload(
@@ -603,10 +741,24 @@ def build_agent(
                 # rendered surface in every front end.
                 TodoListMiddleware(),
                 build_memory_middleware(backend, memory_dir),
+                # Report conditions: early masking (re-added; Makker no longer masks)
+                # and an output budget on run_julia. Both are off by default.
+                build_masking_middleware(
+                    strategies.mask_trigger_tokens,
+                    strategies.mask_keep,
+                    session.output_dir / "cleared_outputs" if strategies.mask_recoverable else None,
+                )
+                if strategies.mask_trigger_tokens
+                else None,
+                OutputBudgetMiddleware(strategies.output_budget_chars)
+                if strategies.output_budget_chars
+                else None,
                 ToolResultOffloadMiddleware(budget, backend, session.trace),
                 # Replaces deepagents' own summarizer (same name), sized from the
                 # budget instead of from fractions of the profile it reads itself.
-                _summarizer(built, backend, budget) if built is not None else None,
+                _summarizer(built, backend, budget, strategies.summary_trigger_tokens)
+                if built is not None
+                else None,
                 # Before the recorder in the list so its after_model hook runs
                 # after the recorder's (after_model composes in reverse): the
                 # model call is traced before a recovery jump re-enters the model.

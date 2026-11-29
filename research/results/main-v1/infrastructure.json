@@ -1,0 +1,58 @@
+[
+  {
+    "log": "2026-10-27T16-04-43-00-00_sim-qa_BcRejcdBmVMGMTyre3Qfaf.eval",
+    "id": "egg-field-oil-rate-final",
+    "epoch": 1,
+    "reason": "connection failure before first tool call",
+    "tools": 0,
+    "error": "RetryError(<Future at 0x12ccb70d0 state=finished raised APIConnectionError>)"
+  },
+  {
+    "log": "2026-10-27T16-04-43-00-00_sim-qa_BcRejcdBmVMGMTyre3Qfaf.eval",
+    "id": "egg-first-breakthrough-well",
+    "epoch": 1,
+    "reason": "connection failure before first tool call",
+    "tools": 0,
+    "error": "RetryError(<Future at 0x129cd04d0 state=finished raised APIConnectionError>)"
+  },
+  {
+    "log": "2026-10-27T16-22-01-00-00_sim-qa_cm8KF5vJgBCkmGWXdKibgs.eval",
+    "id": "egg-mass-conserved",
+    "epoch": 1,
+    "reason": "connection failure before first tool call",
+    "tools": 0,
+    "error": "RetryError(<Future at 0x11e38e750 state=finished raised APIConnectionError>)"
+  },
+  {
+    "log": "2026-10-27T16-22-01-00-00_sim-qa_cm8KF5vJgBCkmGWXdKibgs.eval",
+    "id": "norne-field-oil-rate-final",
+    "epoch": 1,
+    "reason": "connection failure before first tool call",
+    "tools": 0,
+    "error": "RetryError(<Future at 0x11d6155d0 state=finished raised APIConnectionError>)"
+  },
+  {
+    "log": "2026-10-27T16-22-01-00-00_sim-qa_cm8KF5vJgBCkmGWXdKibgs.eval",
+    "id": "norne-peak-field-oil-rate",
+    "epoch": 1,
+    "reason": "connection failure before first tool call",
+    "tools": 0,
+    "error": "RetryError(<Future at 0x11d6174d0 state=finished raised APIConnectionError>)"
+  },
+  {
+    "log": "2026-10-27T16-22-01-00-00_sim-qa_cm8KF5vJgBCkmGWXdKibgs.eval",
+    "id": "norne-top-oil-producer",
+    "epoch": 1,
+    "reason": "connection failure before first tool call",
+    "tools": 0,
+    "error": "RetryError(<Future at 0x11d6071d0 state=finished raised APIConnectionError>)"
+  },
+  {
+    "log": "2026-10-27T16-22-01-00-00_sim-qa_cm8KF5vJgBCkmGWXdKibgs.eval",
+    "id": "norne-water-injected",
+    "epoch": 1,
+    "reason": "connection failure before first tool call",
+    "tools": 0,
+    "error": "RetryError(<Future at 0x11d4d11d0 state=finished raised APIConnectionError>)"
+  }
+]

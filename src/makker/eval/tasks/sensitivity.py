@@ -66,7 +66,12 @@ PREDICTION_RTOL = 0.01
 
 
 def _prompts() -> dict[str, str]:
-    text = (DATA / "sensitivity_prompts.txt").read_text()
+    # Tor Ludvig's prompts and files are kept out of the public repository until
+    # he agrees; without them the task has no samples.
+    path = DATA / "sensitivity_prompts.txt"
+    if not path.is_file():
+        return {}
+    text = path.read_text()
     parts = re.split(r"\n-{20,}\n(T\d|S\d)[^\n]*\n-{20,}\n", text)
     return {parts[i]: parts[i + 1].strip() for i in range(1, len(parts), 2)}
 

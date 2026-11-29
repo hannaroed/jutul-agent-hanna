@@ -18,6 +18,7 @@ import importlib.util
 import json
 import os
 import sys
+from dataclasses import replace
 from functools import cache
 from pathlib import Path
 from typing import Any
@@ -38,6 +39,7 @@ from inspect_ai.scorer import (
 )
 from inspect_ai.solver import TaskState
 
+from makker.agent.strategies import HarnessStrategies
 from makker.eval import ntnu_provider  # noqa: F401  (registers --model ntnu/...)
 from makker.eval.scorers import tool_call_count
 from makker.eval.solver import load_eval_credentials
@@ -75,13 +77,9 @@ End your reply with the answer as one JSON object on its own line: {answer_forma
 
 
 def bench_dir() -> Path:
-    """The benchmark folder: ``$JUTUL_BENCH_DIR``, else ``bench/`` of the report's checkout."""
+    """The benchmark folder: ``$JUTUL_BENCH_DIR``, else ``bench/`` in this checkout."""
     configured = os.environ.get(BENCH_ENV_VAR)
-    return (
-        Path(configured)
-        if configured
-        else Path(__file__).resolve().parents[5] / "jutul-agent-hanna" / "bench"
-    )
+    return Path(configured) if configured else Path(__file__).resolve().parents[4] / "bench"
 
 
 @cache
@@ -365,7 +363,10 @@ def load_construct(ids: str | list[str] | None = None) -> list[Sample]:
 
 @scorer(metrics=[accuracy(), stderr()])
 def construct_checks() -> Scorer:
-    """Run ``bench/construct/check.jl`` on the saved ``result.jld2``; correct if every check passes."""
+    """Run ``bench/construct/check.jl`` on the saved ``result.jld2``.
+
+    Correct if every check passes.
+    """
     import asyncio
     import subprocess
 
@@ -405,7 +406,10 @@ def construct_checks() -> Scorer:
         ok = bool(checks) and all(checks.values())
         return Score(
             value=CORRECT if ok else INCORRECT,
-            explanation=f"{passed} of {len(checks)} checks pass; failed: {[k for k, v in checks.items() if not v]}",
+            explanation=(
+                f"{passed} of {len(checks)} checks pass; "
+                f"failed: {[k for k, v in checks.items() if not v]}"
+            ),
             metadata={
                 "checks": checks,
                 "notes": out.get("notes", {}),
@@ -466,10 +470,6 @@ def bench_answer() -> Scorer:
     return score
 
 
-# The conditions run on Makker: its default harness, and the default with the data map.
-HARNESSES = {"H1": False, "H1-map": True}
-
-
 @task
 def sim_qa(
     dataset: str | None = None,
@@ -481,15 +481,14 @@ def sim_qa(
     typos: bool = False,
     context_window: int | None = None,
 ) -> Task:
-    """``harness``: H1 (Makker's default) or H1-map (with the data map).
+    """``harness``: a condition name (see ``HarnessStrategies.condition``).
 
     ``suite``: core, scale, session (each dataset's questions in one session),
     marathon (all 40 core questions in one session; ``order`` picks one of the
     dataset orders) or construct. ``context_window`` runs the agent as if its
     model had that many tokens.
     """
-    if harness not in HARNESSES:
-        raise ValueError(f"harness must be one of {sorted(HARNESSES)}, not {harness!r}")
+    strategies = replace(HarnessStrategies.condition(harness), julia_timeout_s=JULIA_TIMEOUT_S)
     marathon = suite == "marathon"
     session = suite == "session" or marathon
     construct = suite == "construct"
@@ -503,7 +502,7 @@ def sim_qa(
         samples = load_samples(dataset, tier, ids, suite, typos=typos)
     return Task(
         dataset=samples,
-        solver=thesis_solver(data_map=HARNESSES[harness], context_window=context_window),
+        solver=thesis_solver(harness_strategies=strategies, context_window=context_window),
         scorer=[
             construct_checks() if construct else session_answers() if session else bench_answer(),
             token_usage(),
