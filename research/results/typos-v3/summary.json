@@ -1,0 +1,98 @@
+{
+  "Qwen/Qwen3.8-27B-FP8 | H1": {
+    "runs": 80,
+    "clean": 0.963,
+    "typos": 0.95,
+    "diff": -0.013,
+    "p": 1.0,
+    "by_tier_clean_typos": {
+      "easy": [
+        1.0,
+        1.0
+      ],
+      "medium": [
+        0.94,
+        0.97
+      ],
+      "hard": [
+        0.96,
+        0.88
+      ]
+    },
+    "errors": 0,
+    "median_input": 148807.5,
+    "clean_median_input": 136449
+  },
+  "Qwen/Qwen3.8-27B-FP8 | H2": {
+    "runs": 80,
+    "clean": 0.975,
+    "typos": 0.963,
+    "diff": -0.013,
+    "p": 1.0,
+    "by_tier_clean_typos": {
+      "easy": [
+        1.0,
+        1.0
+      ],
+      "medium": [
+        1.0,
+        0.97
+      ],
+      "hard": [
+        0.92,
+        0.92
+      ]
+    },
+    "errors": 0,
+    "median_input": 84597.0,
+    "clean_median_input": 92040.5
+  },
+  "Qwen/Qwen3.8-27B-FP8-instant | H1": {
+    "runs": 80,
+    "clean": 0.812,
+    "typos": 0.787,
+    "diff": -0.025,
+    "p": 0.848,
+    "by_tier_clean_typos": {
+      "easy": [
+        0.95,
+        0.86
+      ],
+      "medium": [
+        0.81,
+        0.75
+      ],
+      "hard": [
+        0.69,
+        0.77
+      ]
+    },
+    "errors": 0,
+    "median_input": 179091.0,
+    "clean_median_input": 223903.0
+  },
+  "Qwen/Qwen3.8-27B-FP8-instant | H2": {
+    "runs": 80,
+    "clean": 0.887,
+    "typos": 0.875,
+    "diff": -0.013,
+    "p": 1.0,
+    "by_tier_clean_typos": {
+      "easy": [
+        0.95,
+        1.0
+      ],
+      "medium": [
+        0.88,
+        0.81
+      ],
+      "hard": [
+        0.85,
+        0.85
+      ]
+    },
+    "errors": 0,
+    "median_input": 128051.0,
+    "clean_median_input": 101686
+  }
+}

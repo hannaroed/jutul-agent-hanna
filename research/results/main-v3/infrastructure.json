@@ -1,0 +1,6 @@
+[
+ {"log": "2026-12-05T00-41-09-00-00_sim-qa_jYHjMF7m5Z3sWatzPCzfH7.eval", "id": "co2-dissolved-fraction-end-of-injection", "epoch": 1, "reason": "server rejected a tool call it had returned (HTTP 400, null tool-call id)"},
+ {"log": "2026-12-05T00-41-09-00-00_sim-qa_jYHjMF7m5Z3sWatzPCzfH7.eval", "id": "norne-active-wells-final", "epoch": 2, "reason": "server rejected a tool call it had returned (HTTP 400, null tool-call id)"},
+ {"log": "2026-12-05T00-42-40-00-00_sim-qa_hUkEXxJL82ficdaUSKePkS.eval", "id": "co2-leakage-onset", "epoch": 1, "reason": "server rejected a tool call it had returned (HTTP 400, null tool-call id)"},
+ {"log": "2026-12-05T00-42-40-00-00_sim-qa_hUkEXxJL82ficdaUSKePkS.eval", "id": "co2-max-gas-saturation-end-of-injection", "epoch": 1, "reason": "server rejected a tool call it had returned (HTTP 400, null tool-call id)"}
+]

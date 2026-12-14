@@ -1,0 +1,25 @@
+[
+ {
+  "log": "2026-12-04T14-07-41-00-00_sim-qa_NgcUsWsyrPSPfjnryfRbPw.eval",
+  "id": "co2-mass-in-upper-layer-end-of-injection",
+  "model": "Qwen/Qwen3.8-27B-FP8",
+  "harness": "H1",
+  "suite": "core",
+  "epoch": "",
+  "tools": [
+   "read_file"
+  ]
+ },
+ {
+  "log": "2026-12-04T15-21-58-00-00_sim-qa_8YVYuuV4iAjLVjgdd8zPSw.eval",
+  "id": "egg-cumulative-oil",
+  "model": "Qwen/Qwen3.8-27B-FP8-instant",
+  "harness": "H2",
+  "suite": "core",
+  "epoch": "",
+  "tools": [
+   "grep",
+   "read_file"
+  ]
+ }
+]

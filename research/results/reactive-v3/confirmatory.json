@@ -1,0 +1,210 @@
+{
+  "P1": {
+    "hypothesis": "Masking changes session accuracy",
+    "a": "H1-mask",
+    "b": "H1",
+    "outcome": "accuracy",
+    "pooled": {
+      "pairs": 30,
+      "missing_pairs": [],
+      "mean_a": 0.8625,
+      "mean_b": 0.9008333333333333,
+      "difference": -0.038333333333333316,
+      "ci95": [
+        -0.07333333333333333,
+        0.0008333333333333526
+      ],
+      "a_higher_in_pairs": 5,
+      "a_lower_in_pairs": 23,
+      "p": 0.06287937120628793,
+      "p_holm": 0.1886381136188638
+    },
+    "per_model": {
+      "Qwen3.8-27B-FP8": {
+        "pairs": 15,
+        "missing_pairs": [],
+        "mean_a": 0.885,
+        "mean_b": 0.9483333333333334,
+        "difference": -0.06333333333333331,
+        "ci95": [
+          -0.09166666666666665,
+          -0.029999999999999995
+        ],
+        "a_higher_in_pairs": 1,
+        "a_lower_in_pairs": 13,
+        "p": 0.0035199648003519965
+      },
+      "Qwen3.8-27B-FP8-instant": {
+        "pairs": 15,
+        "missing_pairs": [],
+        "mean_a": 0.84,
+        "mean_b": 0.8533333333333334,
+        "difference": -0.013333333333333324,
+        "ci95": [
+          -0.075,
+          0.05166666666666671
+        ],
+        "a_higher_in_pairs": 4,
+        "a_lower_in_pairs": 10,
+        "p": 0.7364526354736453
+      }
+    },
+    "supported": false
+  },
+  "P2": {
+    "hypothesis": "Summarisation changes session accuracy",
+    "a": "H1-summ",
+    "b": "H1",
+    "outcome": "accuracy",
+    "pooled": {
+      "pairs": 30,
+      "missing_pairs": [],
+      "mean_a": 0.8558333333333333,
+      "mean_b": 0.9008333333333333,
+      "difference": -0.04499999999999999,
+      "ci95": [
+        -0.0858333333333333,
+        -0.00416666666666667
+      ],
+      "a_higher_in_pairs": 7,
+      "a_lower_in_pairs": 18,
+      "p": 0.04368956310436896,
+      "p_holm": 0.17475825241747583
+    },
+    "per_model": {
+      "Qwen3.8-27B-FP8": {
+        "pairs": 15,
+        "missing_pairs": [],
+        "mean_a": 0.9216666666666666,
+        "mean_b": 0.9483333333333334,
+        "difference": -0.026666666666666648,
+        "ci95": [
+          -0.051666666666666645,
+          7.401486830834377e-18
+        ],
+        "a_higher_in_pairs": 2,
+        "a_lower_in_pairs": 8,
+        "p": 0.1040689593104069
+      },
+      "Qwen3.8-27B-FP8-instant": {
+        "pairs": 15,
+        "missing_pairs": [],
+        "mean_a": 0.7899999999999999,
+        "mean_b": 0.8533333333333334,
+        "difference": -0.06333333333333334,
+        "ci95": [
+          -0.1383333333333333,
+          0.01166666666666664
+        ],
+        "a_higher_in_pairs": 5,
+        "a_lower_in_pairs": 10,
+        "p": 0.14457855421445787
+      }
+    },
+    "supported": false
+  },
+  "P3": {
+    "hypothesis": "The data map changes accuracy under masking",
+    "a": "H1-map-mask",
+    "b": "H1-mask",
+    "outcome": "accuracy",
+    "pooled": {
+      "pairs": 30,
+      "missing_pairs": [],
+      "mean_a": 0.8841666666666667,
+      "mean_b": 0.8625,
+      "difference": 0.021666666666666664,
+      "ci95": [
+        -0.02250000000000002,
+        0.065
+      ],
+      "a_higher_in_pairs": 17,
+      "a_lower_in_pairs": 10,
+      "p": 0.36765632343676563,
+      "p_holm": 0.7353126468735313
+    },
+    "per_model": {
+      "Qwen3.8-27B-FP8": {
+        "pairs": 15,
+        "missing_pairs": [],
+        "mean_a": 0.8883333333333333,
+        "mean_b": 0.885,
+        "difference": 0.0033333333333333288,
+        "ci95": [
+          -0.045,
+          0.05333333333333332
+        ],
+        "a_higher_in_pairs": 7,
+        "a_lower_in_pairs": 6,
+        "p": 0.9500904990950091
+      },
+      "Qwen3.8-27B-FP8-instant": {
+        "pairs": 15,
+        "missing_pairs": [],
+        "mean_a": 0.88,
+        "mean_b": 0.84,
+        "difference": 0.04,
+        "ci95": [
+          -0.035000000000000024,
+          0.10833333333333334
+        ],
+        "a_higher_in_pairs": 10,
+        "a_lower_in_pairs": 4,
+        "p": 0.3306266937330627
+      }
+    },
+    "supported": false
+  },
+  "P4": {
+    "hypothesis": "The data map changes input tokens per question",
+    "a": "H1-map",
+    "b": "H1",
+    "outcome": "tokens",
+    "pooled": {
+      "pairs": 30,
+      "missing_pairs": [],
+      "mean_a": 187146.895,
+      "mean_b": 169610.84916666665,
+      "difference": 17536.045833333334,
+      "ci95": [
+        -58965.94083333333,
+        144025.14166666666
+      ],
+      "a_higher_in_pairs": 7,
+      "a_lower_in_pairs": 23,
+      "p": 0.999550004499955,
+      "p_holm": 0.999550004499955
+    },
+    "per_model": {
+      "Qwen3.8-27B-FP8": {
+        "pairs": 15,
+        "missing_pairs": [],
+        "mean_a": 118265.32666666666,
+        "mean_b": 143839.49333333332,
+        "difference": -25574.166666666664,
+        "ci95": [
+          -42346.68833333333,
+          -9097.213333333331
+        ],
+        "a_higher_in_pairs": 2,
+        "a_lower_in_pairs": 13,
+        "p": 0.00995990040099599
+      },
+      "Qwen3.8-27B-FP8-instant": {
+        "pairs": 15,
+        "missing_pairs": [],
+        "mean_a": 256028.46333333335,
+        "mean_b": 195382.20500000002,
+        "difference": 60646.25833333333,
+        "ci95": [
+          -92782.41500000001,
+          311932.195
+        ],
+        "a_higher_in_pairs": 5,
+        "a_lower_in_pairs": 10,
+        "p": 0.986070139298607
+      }
+    },
+    "supported": false
+  }
+}

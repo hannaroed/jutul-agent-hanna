@@ -8,6 +8,7 @@ workspace backend.
 
 from __future__ import annotations
 
+import asyncio
 import re
 import uuid
 from collections.abc import Callable
@@ -97,7 +98,13 @@ _MODULE_DESYNC_HINT = (
 )
 
 
-def make_run_julia_tool(session: Session):
+def make_run_julia_tool(session: Session, timeout_s: float | None = None):
+    """``timeout_s``: interrupt a call that runs longer (the session survives).
+
+    Unset in normal sessions; the report's evaluations set one limit for every
+    condition, so that a runaway print cannot hold a sample until its time limit.
+    """
+
     @error_reply_tool
     async def run_julia(code: str, description: str = "") -> str:
         """Evaluate Julia code in a persistent REPL session.
@@ -115,7 +122,15 @@ def make_run_julia_tool(session: Session):
             error description if the evaluation failed.
         """
         try:
-            result = await session.julia.eval(code, on_chunk=_capture_delta_writer())
+            async with asyncio.timeout(timeout_s):
+                result = await session.julia.eval(code, on_chunk=_capture_delta_writer())
+        except TimeoutError:
+            # Cancelling the eval soft-interrupts Julia, keeping the session's state.
+            return (
+                f"ERROR: the call ran longer than {timeout_s:g} s and was interrupted; "
+                "the session's variables are kept. Avoid printing large data; compute "
+                "the result you need and print only that."
+            )
         except Exception as exc:
             # A transport-level failure (not a Julia error): the session died,
             # e.g. the process was killed or crashed. Surface it as a recoverable
@@ -405,7 +420,9 @@ def _replaces_other_files(out: Path, reports: set[Path]) -> bool:
     return out.exists() or (not beside_a_report and (out.parent / TRANSCRIPT_FILENAME).exists())
 
 
-def session_tools(session: Session, *, surface: str | None = None) -> list[BaseTool]:
+def session_tools(
+    session: Session, *, surface: str | None = None, julia_timeout_s: float | None = None
+) -> list[BaseTool]:
     """The Julia, plotting and record-keeping tools every front end offers.
 
     ``build_agent`` gives them to the agent, and a front end that exposes the
@@ -414,7 +431,7 @@ def session_tools(session: Session, *, surface: str | None = None) -> list[BaseT
     """
     surface = surface or session.surface
     return [
-        make_run_julia_tool(session),
+        make_run_julia_tool(session, timeout_s=julia_timeout_s),
         make_reset_julia_tool(session),
         make_plot_julia_tool(session, surface=surface),
         make_recapture_tool(session, surface=surface),

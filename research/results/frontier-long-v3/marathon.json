@@ -1,0 +1,238 @@
+{
+  "gpt-6-luna | H1": {
+    "marathons": 3,
+    "accuracy": 1.0,
+    "ci95": [
+      1.0,
+      1.0
+    ],
+    "alone": 0.975,
+    "vs_alone": {
+      "n": 40,
+      "mean_difference": 0.025,
+      "p": 0.49725027497250274
+    },
+    "crashed": 0,
+    "peak_prompt_median": 77462,
+    "input_tokens_per_question": 115650.725,
+    "cached_share": 0.9768797385403334,
+    "compactions_per_marathon": 1.0,
+    "by_position": {
+      "1-8": 1.0,
+      "9-16": 1.0,
+      "17-24": 1.0,
+      "25-32": 1.0,
+      "33-40": 1.0
+    },
+    "degradation": {
+      "n": 120,
+      "position_only": [
+        -0.0028
+      ],
+      "size_only": [
+        -0.0004
+      ],
+      "joint": [
+        -0.0029,
+        -0.0006
+      ]
+    }
+  },
+  "gpt-6-luna | H1-mask": {
+    "marathons": 3,
+    "accuracy": 0.9916666666666666,
+    "ci95": [
+      0.975,
+      1.0
+    ],
+    "alone": 0.975,
+    "vs_alone": {
+      "n": 40,
+      "mean_difference": 0.016666666666666666,
+      "p": 0.5053494650534947
+    },
+    "crashed": 0,
+    "peak_prompt_median": 48873,
+    "input_tokens_per_question": 72533.5,
+    "cached_share": 0.59947541480833,
+    "compactions_per_marathon": 1.3333333333333333,
+    "by_position": {
+      "1-8": 0.9583333333333334,
+      "9-16": 1.0,
+      "17-24": 1.0,
+      "25-32": 1.0,
+      "33-40": 1.0
+    },
+    "degradation": {
+      "n": 120,
+      "position_only": [
+        0.0063
+      ],
+      "size_only": [
+        0.0145
+      ],
+      "joint": [
+        0.0036,
+        0.0136
+      ]
+    }
+  },
+  "gpt-6-luna | H1-map": {
+    "marathons": 3,
+    "accuracy": 0.9916666666666666,
+    "ci95": [
+      0.975,
+      1.0
+    ],
+    "alone": null,
+    "vs_alone": null,
+    "crashed": 0,
+    "peak_prompt_median": 44176,
+    "input_tokens_per_question": 59269.566666666666,
+    "cached_share": 0.9778285595699198,
+    "compactions_per_marathon": 1.0,
+    "by_position": {
+      "1-8": 1.0,
+      "9-16": 0.9583333333333334,
+      "17-24": 1.0,
+      "25-32": 1.0,
+      "33-40": 1.0
+    },
+    "degradation": {}
+  },
+  "gpt-6-luna | contrasts": {
+    "H1 -> H1-mask": {
+      "n": 40,
+      "mean_difference": -0.008333333333333335,
+      "p": 1.0
+    },
+    "H1 -> H1-map": {
+      "n": 40,
+      "mean_difference": -0.008333333333333335,
+      "p": 1.0
+    },
+    "H1-mask -> H1-map": {
+      "n": 40,
+      "mean_difference": 0.0,
+      "p": 1.0
+    }
+  },
+  "gpt-6.2-sol | H1": {
+    "marathons": 3,
+    "accuracy": 1.0,
+    "ci95": [
+      1.0,
+      1.0
+    ],
+    "alone": 1.0,
+    "vs_alone": {
+      "n": 40,
+      "mean_difference": 0.0,
+      "p": 1.0
+    },
+    "crashed": 0,
+    "peak_prompt_median": 30685,
+    "input_tokens_per_question": 48835.683333333334,
+    "cached_share": 0.9841009357570165,
+    "compactions_per_marathon": 0.0,
+    "by_position": {
+      "1-8": 1.0,
+      "9-16": 1.0,
+      "17-24": 1.0,
+      "25-32": 1.0,
+      "33-40": 1.0
+    },
+    "degradation": {
+      "n": 120,
+      "position_only": [
+        0.0
+      ],
+      "size_only": [
+        0.0
+      ],
+      "joint": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "gpt-6.2-sol | H1-mask": {
+    "marathons": 3,
+    "accuracy": 1.0,
+    "ci95": [
+      1.0,
+      1.0
+    ],
+    "alone": 1.0,
+    "vs_alone": {
+      "n": 40,
+      "mean_difference": 0.0,
+      "p": 1.0
+    },
+    "crashed": 0,
+    "peak_prompt_median": 24316,
+    "input_tokens_per_question": 43843.775,
+    "cached_share": 0.7917644333013447,
+    "compactions_per_marathon": 0.0,
+    "by_position": {
+      "1-8": 1.0,
+      "9-16": 1.0,
+      "17-24": 1.0,
+      "25-32": 1.0,
+      "33-40": 1.0
+    },
+    "degradation": {
+      "n": 120,
+      "position_only": [
+        0.0
+      ],
+      "size_only": [
+        0.0
+      ],
+      "joint": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "gpt-6.2-sol | H1-map": {
+    "marathons": 3,
+    "accuracy": 1.0,
+    "ci95": [
+      1.0,
+      1.0
+    ],
+    "alone": null,
+    "vs_alone": null,
+    "crashed": 0,
+    "peak_prompt_median": 30117,
+    "input_tokens_per_question": 45890.71666666667,
+    "cached_share": 0.9832166491189395,
+    "compactions_per_marathon": 0.0,
+    "by_position": {
+      "1-8": 1.0,
+      "9-16": 1.0,
+      "17-24": 1.0,
+      "25-32": 1.0,
+      "33-40": 1.0
+    },
+    "degradation": {}
+  },
+  "gpt-6.2-sol | contrasts": {
+    "H1 -> H1-mask": {
+      "n": 40,
+      "mean_difference": 0.0,
+      "p": 1.0
+    },
+    "H1 -> H1-map": {
+      "n": 40,
+      "mean_difference": 0.0,
+      "p": 1.0
+    },
+    "H1-mask -> H1-map": {
+      "n": 40,
+      "mean_difference": 0.0,
+      "p": 1.0
+    }
+  }
+}

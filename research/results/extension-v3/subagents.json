@@ -1,0 +1,74 @@
+{
+  "Kimi-K2.6 | H1-map-sub": {
+    "sessions": 3,
+    "orchestrator_share": 0.187,
+    "cached_share": 0.957,
+    "orchestrator_peak_median": 25324,
+    "analyst_peak_median": 38114,
+    "analyst_prompt_median": 11331,
+    "input_per_question": 134820
+  },
+  "Kimi-K2.6 | H1-sub": {
+    "sessions": 5,
+    "orchestrator_share": 0.179,
+    "cached_share": 0.951,
+    "orchestrator_peak_median": 25503,
+    "analyst_peak_median": 50869,
+    "analyst_prompt_median": 10885.5,
+    "input_per_question": 140251
+  },
+  "Mistral-Medium-3.5-128B | H1-map-sub": {
+    "sessions": 3,
+    "orchestrator_share": 0.081,
+    "cached_share": 0.944,
+    "orchestrator_peak_median": 15843,
+    "analyst_peak_median": 93812,
+    "analyst_prompt_median": 14663,
+    "input_per_question": 233895
+  },
+  "Mistral-Medium-3.5-128B | H1-sub": {
+    "sessions": 5,
+    "orchestrator_share": 0.06,
+    "cached_share": 0.934,
+    "orchestrator_peak_median": 15881,
+    "analyst_peak_median": 131473,
+    "analyst_prompt_median": 14324.0,
+    "input_per_question": 301188
+  },
+  "Qwen3.8-27B-FP8 | H1-map-sub": {
+    "sessions": 5,
+    "orchestrator_share": 0.324,
+    "cached_share": 0.867,
+    "orchestrator_peak_median": 46872,
+    "analyst_peak_median": 88489,
+    "analyst_prompt_median": 12747.0,
+    "input_per_question": 137790
+  },
+  "Qwen3.8-27B-FP8 | H1-sub": {
+    "sessions": 5,
+    "orchestrator_share": 0.286,
+    "cached_share": 0.881,
+    "orchestrator_peak_median": 51566,
+    "analyst_peak_median": 47330,
+    "analyst_prompt_median": 12201,
+    "input_per_question": 174129
+  },
+  "Qwen3.8-27B-FP8-instant | H1-map-sub": {
+    "sessions": 5,
+    "orchestrator_share": 0.063,
+    "cached_share": 0.96,
+    "orchestrator_peak_median": 41660,
+    "analyst_peak_median": 97459,
+    "analyst_prompt_median": 13198,
+    "input_per_question": 642617
+  },
+  "Qwen3.8-27B-FP8-instant | H1-sub": {
+    "sessions": 5,
+    "orchestrator_share": 0.25,
+    "cached_share": 0.883,
+    "orchestrator_peak_median": 48097,
+    "analyst_peak_median": 93481,
+    "analyst_prompt_median": 12535.5,
+    "input_per_question": 180104
+  }
+}

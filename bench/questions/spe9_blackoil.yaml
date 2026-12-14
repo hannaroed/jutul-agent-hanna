@@ -1,0 +1,51 @@
+# SPE9: the ninth SPE comparative solution project, a three-phase black-oil
+# reservoir with one water injector and 25 producers on oil-rate targets with
+# a bottom-hole-pressure limit, 900 days. Answers from bench/oracles/spe9_blackoil.jl.
+# Status: DRAFT, not yet reviewed. Tolerances: 1% relative unless set; 2% for
+# time-integrated quantities.
+dataset: spe9_blackoil
+context: >-
+  The saved output of the SPE9 benchmark simulation: a three-phase (water, oil,
+  gas) black-oil reservoir of 9000 cells with one water injector (INJE1) and 25
+  producers (PRODU2 to PRODU26), simulated for 900 days. Each producer runs on an
+  oil-rate target until it reaches its minimum bottom-hole pressure, then
+  switches to bottom-hole-pressure control.
+questions:
+  - id: spe9-field-oil-rate-final
+    tier: easy
+    question: What is the field oil production rate at the end of the simulation, in standard cubic metres per day?
+    answer: {type: quantity, unit: m3/day}
+    tags: {operations: [lookup, sum_wells, unit_conversion], trap: "production rates are negative"}
+  - id: spe9-injector-bhp-final
+    tier: easy
+    question: What is the water injector's bottom-hole pressure at the end of the simulation, in bar?
+    answer: {type: quantity, unit: bar}
+    tags: {operations: [lookup, unit_conversion], trap: null}
+  - id: spe9-cumulative-gas
+    tier: medium
+    question: How much gas did the field produce in total over the 900 days, in standard cubic metres?
+    answer: {type: quantity, unit: m3, tolerance: {rel: 0.02}}
+    tags: {operations: [time_integral, sum_wells], trap: "integrate over every saved step; rates are per second"}
+  - id: spe9-field-gor-final
+    tier: medium
+    question: What is the field producing gas-oil ratio at the end of the simulation, in sm3/sm3?
+    answer: {type: quantity, unit: "1"}
+    tags: {operations: [sum_wells, ratio], trap: "field GOR is total gas over total oil, not a mean of well GORs"}
+  - id: spe9-pressure-decline
+    tier: medium
+    question: By how much has the pore-volume-weighted average reservoir pressure fallen from its initial value by the end of the simulation, in bar?
+    answer: {type: quantity, unit: bar}
+    tags: {operations: [spatial_aggregate, weighted_mean, initial_state, difference], trap: "initial state, not the first saved step"}
+  - id: spe9-producers-on-bhp-final
+    tier: hard
+    question: By the end of the simulation, how many of the producers can no longer hold their oil-rate target and are on bottom-hole-pressure control?
+    answer: {type: quantity, unit: "1", tolerance: {abs: 0}}
+    tags: {operations: [lookup, compare_wells, count], trap: "injector is not a producer"}
+  - id: spe9-gor-doubling-time
+    tier: hard
+    question: >-
+      As pressure falls, gas comes out of solution and the field gas-oil ratio
+      rises. How many days after the start does the field producing GOR first
+      exceed twice its value at the first saved time?
+    answer: {type: quantity, unit: day}
+    tags: {operations: [sum_wells, ratio, threshold, time_search], trap: "field ratio of sums; rate dip at the schedule change"}

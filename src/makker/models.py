@@ -272,8 +272,11 @@ def measure_local_context(model_id: str | None) -> None:
     That loads the model, several times for one that does not fit the GPU whole,
     so it takes seconds to minutes. Building an agent asks for the same figure,
     on whatever thread builds it; run this first, off the event loop, and the
-    build finds the answer known. A no-op for any other model.
+    build finds the answer known. A no-op for any other model, including a
+    model instance passed in place of an id (as the eval solver does).
     """
+    if not isinstance(model_id, str):
+        return
     if model_id and provider_of(model_id) == "ollama" and not is_ollama_cloud(model_id):
         with contextlib.suppress(Exception):
             local_context(model_id)

@@ -1,0 +1,122 @@
+{
+  "scale-large-co2-bhp-end-of-injection": {
+    "dataset": "co2_scale_large",
+    "unit": "bar",
+    "value": 167.37416284715195
+  },
+  "scale-large-co2-dissolved-fraction-end-of-injection": {
+    "dataset": "co2_scale_large",
+    "unit": "%",
+    "value": 15.132770841580001
+  },
+  "scale-large-co2-leakage-fraction-final": {
+    "dataset": "co2_scale_large",
+    "unit": "%",
+    "value": 28.205988295011142
+  },
+  "scale-large-co2-leakage-onset": {
+    "dataset": "co2_scale_large",
+    "unit": "yr",
+    "value": 41.0
+  },
+  "scale-large-co2-mass-in-upper-layer-end-of-injection": {
+    "dataset": "co2_scale_large",
+    "unit": "t",
+    "value": 427.3235860841371
+  },
+  "scale-large-co2-max-gas-saturation-end-of-injection": {
+    "dataset": "co2_scale_large",
+    "unit": "1",
+    "value": 1.0
+  },
+  "scale-large-co2-peak-pressure-rise-during-injection": {
+    "dataset": "co2_scale_large",
+    "unit": "bar",
+    "value": 0.35557759299127384
+  },
+  "scale-large-co2-total-injected": {
+    "dataset": "co2_scale_large",
+    "unit": "t",
+    "value": 541.0125
+  },
+  "scale-small-co2-bhp-end-of-injection": {
+    "dataset": "co2_scale_small",
+    "unit": "bar",
+    "value": 167.30132771557032
+  },
+  "scale-small-co2-dissolved-fraction-end-of-injection": {
+    "dataset": "co2_scale_small",
+    "unit": "%",
+    "value": 16.836137947905144
+  },
+  "scale-small-co2-leakage-fraction-final": {
+    "dataset": "co2_scale_small",
+    "unit": "%",
+    "value": 32.69187139012693
+  },
+  "scale-small-co2-leakage-onset": {
+    "dataset": "co2_scale_small",
+    "unit": "yr",
+    "value": 35.0
+  },
+  "scale-small-co2-mass-in-upper-layer-end-of-injection": {
+    "dataset": "co2_scale_small",
+    "unit": "t",
+    "value": 409.77972054014856
+  },
+  "scale-small-co2-max-gas-saturation-end-of-injection": {
+    "dataset": "co2_scale_small",
+    "unit": "1",
+    "value": 1.0
+  },
+  "scale-small-co2-peak-pressure-rise-during-injection": {
+    "dataset": "co2_scale_small",
+    "unit": "bar",
+    "value": 0.3123539173747785
+  },
+  "scale-small-co2-total-injected": {
+    "dataset": "co2_scale_small",
+    "unit": "t",
+    "value": 538.65
+  },
+  "scale-standard-co2-bhp-end-of-injection": {
+    "dataset": "co2_storage",
+    "unit": "bar",
+    "value": 167.32257645431298
+  },
+  "scale-standard-co2-dissolved-fraction-end-of-injection": {
+    "dataset": "co2_storage",
+    "unit": "%",
+    "value": 16.272583587676845
+  },
+  "scale-standard-co2-leakage-fraction-final": {
+    "dataset": "co2_storage",
+    "unit": "%",
+    "value": 31.09597965177277
+  },
+  "scale-standard-co2-leakage-onset": {
+    "dataset": "co2_storage",
+    "unit": "yr",
+    "value": 39.0
+  },
+  "scale-standard-co2-mass-in-upper-layer-end-of-injection": {
+    "dataset": "co2_storage",
+    "unit": "t",
+    "value": 412.2694855534084
+  },
+  "scale-standard-co2-max-gas-saturation-end-of-injection": {
+    "dataset": "co2_storage",
+    "unit": "1",
+    "value": 1.0
+  },
+  "scale-standard-co2-peak-pressure-rise-during-injection": {
+    "dataset": "co2_storage",
+    "unit": "bar",
+    "value": 0.3322283331901394
+  },
+  "scale-standard-co2-total-injected": {
+    "dataset": "co2_storage",
+    "unit": "t",
+    "value": 538.65
+  }
+}

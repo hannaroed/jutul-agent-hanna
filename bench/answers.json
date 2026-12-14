@@ -1,0 +1,197 @@
+{
+  "co2-bhp-end-of-injection": {
+    "dataset": "co2_storage",
+    "unit": "bar",
+    "value": 167.32257645431298
+  },
+  "co2-dissolved-fraction-end-of-injection": {
+    "dataset": "co2_storage",
+    "unit": "%",
+    "value": 16.272583587676845
+  },
+  "co2-injection-rate": {
+    "dataset": "co2_storage",
+    "unit": "kg/day",
+    "value": 59.03013698630138
+  },
+  "co2-leakage-fraction-final": {
+    "dataset": "co2_storage",
+    "unit": "%",
+    "value": 31.09597965177277
+  },
+  "co2-leakage-onset": {
+    "dataset": "co2_storage",
+    "unit": "yr",
+    "value": 39.0
+  },
+  "co2-mass-in-upper-layer-end-of-injection": {
+    "dataset": "co2_storage",
+    "unit": "t",
+    "value": 412.2694855534084
+  },
+  "co2-max-gas-saturation-end-of-injection": {
+    "dataset": "co2_storage",
+    "unit": "1",
+    "value": 1.0
+  },
+  "co2-mobile-fraction-final": {
+    "dataset": "co2_storage",
+    "unit": "%",
+    "value": 51.99517410851311
+  },
+  "co2-peak-pressure-rise-during-injection": {
+    "dataset": "co2_storage",
+    "unit": "bar",
+    "value": 0.3322283331901394
+  },
+  "co2-residual-fraction-final": {
+    "dataset": "co2_storage",
+    "unit": "%",
+    "value": 16.86329980262871
+  },
+  "co2-total-injected": {
+    "dataset": "co2_storage",
+    "unit": "t",
+    "value": 538.65
+  },
+  "egg-average-pressure-final": {
+    "dataset": "egg_waterflood",
+    "unit": "bar",
+    "value": 401.4015319494772
+  },
+  "egg-cumulative-oil": {
+    "dataset": "egg_waterflood",
+    "unit": "m3",
+    "value": 496953.12458695914
+  },
+  "egg-field-oil-rate-final": {
+    "dataset": "egg_waterflood",
+    "unit": "m3/day",
+    "value": 15.934511440005975
+  },
+  "egg-first-breakthrough-time": {
+    "dataset": "egg_waterflood",
+    "unit": "day",
+    "value": 195.0
+  },
+  "egg-first-breakthrough-well": {
+    "choice": "PROD2",
+    "dataset": "egg_waterflood"
+  },
+  "egg-mass-conserved": {
+    "choice": "yes",
+    "dataset": "egg_waterflood",
+    "max_relative_error": 4.008886791171234e-6
+  },
+  "egg-max-injector-bhp": {
+    "dataset": "egg_waterflood",
+    "unit": "bar",
+    "value": 412.5225064774555
+  },
+  "egg-number-of-wells": {
+    "dataset": "egg_waterflood",
+    "unit": "1",
+    "value": 12.0
+  },
+  "egg-prod2-final-water-cut": {
+    "dataset": "egg_waterflood",
+    "unit": "%",
+    "value": 97.34959343356296
+  },
+  "egg-recovery-factor": {
+    "dataset": "egg_waterflood",
+    "unit": "%",
+    "value": 58.12845909669629
+  },
+  "egg-top-oil-producer": {
+    "choice": "PROD2",
+    "dataset": "egg_waterflood"
+  },
+  "ens-most-leakage-scenario": {
+    "choice": "scenario_09",
+    "dataset": "co2_ensemble"
+  },
+  "ens-most-stored-within-pressure-limit": {
+    "choice": "scenario_07",
+    "dataset": "co2_ensemble"
+  },
+  "ens-rate-effect-on-leakage": {
+    "dataset": "co2_ensemble",
+    "unit": "percentage_point",
+    "value": 22.26256058880921
+  },
+  "ens-scenarios-within-pressure-limit": {
+    "dataset": "co2_ensemble",
+    "unit": "1",
+    "value": 8.0
+  },
+  "norne-active-wells-final": {
+    "dataset": "norne_field",
+    "unit": "1",
+    "value": 16.0
+  },
+  "norne-field-oil-rate-final": {
+    "dataset": "norne_field",
+    "unit": "m3/day",
+    "value": 7750.3314371933775
+  },
+  "norne-field-water-cut-final": {
+    "dataset": "norne_field",
+    "unit": "%",
+    "value": 64.76375778173905
+  },
+  "norne-peak-field-oil-rate": {
+    "dataset": "norne_field",
+    "unit": "m3/day",
+    "value": 34544.11376832633
+  },
+  "norne-pressure-change": {
+    "dataset": "norne_field",
+    "unit": "bar",
+    "value": 26.047005660588816
+  },
+  "norne-top-oil-producer": {
+    "choice": "B-2H",
+    "dataset": "norne_field"
+  },
+  "norne-water-injected": {
+    "dataset": "norne_field",
+    "unit": "m3",
+    "value": 1.0281816860038652e8
+  },
+  "spe9-cumulative-gas": {
+    "dataset": "spe9_blackoil",
+    "unit": "m3",
+    "value": 2.1701044845326395e9
+  },
+  "spe9-field-gor-final": {
+    "dataset": "spe9_blackoil",
+    "unit": "1",
+    "value": 995.7130023292594
+  },
+  "spe9-field-oil-rate-final": {
+    "dataset": "spe9_blackoil",
+    "unit": "m3/day",
+    "value": 1836.7685680200282
+  },
+  "spe9-gor-doubling-time": {
+    "dataset": "spe9_blackoil",
+    "unit": "day",
+    "value": 170.0
+  },
+  "spe9-injector-bhp-final": {
+    "dataset": "spe9_blackoil",
+    "unit": "bar",
+    "value": 275.7902917267344
+  },
+  "spe9-pressure-decline": {
+    "dataset": "spe9_blackoil",
+    "unit": "bar",
+    "value": 85.2477484463441
+  },
+  "spe9-producers-on-bhp-final": {
+    "dataset": "spe9_blackoil",
+    "unit": "1",
+    "value": 24.0
+  }
+}

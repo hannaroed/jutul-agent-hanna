@@ -1,0 +1,84 @@
+# Model-construction tasks: the agent builds and simulates a JutulDarcy model
+# from a description, then saves named arrays to result.jld2 in its working
+# directory. construct/check.jl tests the properties the description fixes;
+# construct/reference.jl is a solution that passes every check.
+common: |-
+  Save the result in your working directory as `result.jld2` with
+  `Jutul.JLD2.jldsave("result.jld2"; ...)`, containing exactly these variables
+  (plain Julia arrays of Float64): {save}
+  Use millidarcy for permeability, a fraction for porosity, bar for pressure,
+  days for time, and m³/day for rates. Reply with a short summary of what you built.
+grid: >-
+  a 20 × 20 × 5 Cartesian grid of cells 50 m × 50 m × 4 m (layer 1 at the top)
+tasks:
+  - id: construct-uniform
+    tier: easy
+    request: >-
+      Build a reservoir model on {grid}, with a permeability of 100 mD and a
+      porosity of 0.2 everywhere. The reservoir holds water only (single phase)
+      at an initial pressure of 200 bar. Add one vertical injector perforated in
+      all five layers of column (10, 10), injecting 100 m³ of water per day for
+      365 days, with report steps of at most 30 days. Simulate it.
+    save: >-
+      `perm` and `poro` (20×20×5 arrays), `time` (the report times) and `bhp`
+      (the injector's bottom-hole pressure at each report time).
+  - id: construct-layered
+    tier: medium
+    request: >-
+      Build a reservoir model on {grid} with five layers. From top to bottom the
+      permeabilities are 50, 200, 20, 500 and 100 mD and the porosities 0.15,
+      0.25, 0.10, 0.30 and 0.20. The reservoir holds water only (single phase)
+      at an initial pressure of 200 bar. Add one vertical injector perforated in
+      all five layers of column (10, 10), injecting 100 m³ of water per day for
+      365 days, with report steps of at most 30 days. Simulate it.
+    save: >-
+      `perm` and `poro` (20×20×5 arrays), `time` (the report times) and `bhp`
+      (the injector's bottom-hole pressure at each report time).
+  - id: construct-gaussian
+    tier: medium
+    request: >-
+      Build a reservoir model on {grid} with heterogeneous permeability: a
+      spatially correlated Gaussian random field of ln(permeability), so that
+      neighbouring cells have similar values, with a geometric mean of 100 mD, a
+      standard deviation of ln(k) of 1 and a horizontal correlation length of
+      about 5 cells. The porosity follows from the permeability by the
+      Kozeny–Carman relation k = c φ³ / (1 − φ)², with c chosen so that φ = 0.2
+      gives 100 mD. The reservoir holds water only (single phase) at an initial
+      pressure of 200 bar. Add one vertical injector perforated in all five
+      layers of column (10, 10), injecting 100 m³ of water per day for 365 days,
+      with report steps of at most 30 days. Simulate it.
+    save: >-
+      `perm` and `poro` (20×20×5 arrays), `time` (the report times) and `bhp`
+      (the injector's bottom-hole pressure at each report time).
+  - id: construct-ensemble
+    tier: hard
+    request: >-
+      Make an ensemble of 10 reservoir models on {grid}. In each, ln(permeability)
+      is a spatially correlated Gaussian random field (neighbouring cells have
+      similar values) with a geometric mean of 100 mD, a standard deviation of
+      ln(k) of 1 and a horizontal correlation length of about 5 cells; each
+      member is a different realisation. The porosity follows from the
+      permeability by the Kozeny–Carman relation k = c φ³ / (1 − φ)², with c
+      chosen so that φ = 0.2 gives 100 mD. Each reservoir holds water only
+      (single phase) at an initial pressure of 200 bar and has one vertical
+      injector perforated in all five layers of column (10, 10), injecting 100 m³
+      of water per day for 365 days, with report steps of at most 30 days.
+      Simulate every member.
+    save: >-
+      `perm` and `poro` (20×20×5×10 arrays, the last index is the member),
+      `time` (the report times) and `bhp` (a matrix with one row per report
+      time and one column per member: the injector's bottom-hole pressure).
+  - id: construct-waterflood
+    tier: hard
+    request: >-
+      Build a water flood on {grid}, with a permeability of 100 mD and a porosity
+      of 0.2 everywhere. The reservoir is filled with oil (no initial water) at
+      200 bar, and the fluid model has two immiscible phases, water and oil. Put
+      a vertical water injector in column (1, 1) injecting 5000 m³ of water per
+      day, and a vertical producer in column (20, 20) at a bottom-hole pressure
+      of 150 bar, both perforated in all layers. Simulate 1000 days with report
+      steps of 20 days.
+    save: >-
+      `time` (the report times), `wcut` (the producer's water cut as a fraction,
+      at each report time) and `bhp` (the injector's bottom-hole pressure at
+      each report time).

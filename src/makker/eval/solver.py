@@ -39,6 +39,7 @@ change the skills every sample loads (:data:`SKILLS_ENV`, :data:`SKILLS_OFF_ENV`
 from __future__ import annotations
 
 import asyncio
+import json
 import os
 import tempfile
 import time
@@ -91,6 +92,44 @@ TARGET_WINDOW_ENV = "MAKKER_EVAL_CONTEXT_WINDOW"
 # The front end every sample runs on (one of ``EVAL_SURFACES``), which sets the
 # agent's display guidance and how its plots are made. Set by `makker eval --surface`.
 SURFACE_ENV = "MAKKER_EVAL_SURFACE"
+# The largest prompt, in tokens, a model call may have. NTNU's server refuses
+# longer prompts; for a provider with a larger window this ends the sample the
+# same way, so frontier runs face the same hard limit as the NTNU models.
+PROMPT_LIMIT_ENV = "MAKKER_EVAL_PROMPT_LIMIT"
+
+
+# A JSON file of skill name -> hash (as in the runconfig) that every sample must
+# load exactly. A sample whose skills differ fails before the agent starts, so a
+# skill changed or deleted mid-campaign cannot go unnoticed again.
+EXPECTED_SKILLS_ENV = "MAKKER_EVAL_EXPECTED_SKILLS"
+
+
+class SkillsChanged(RuntimeError):
+    """The sample's skills are not the ones ``EXPECTED_SKILLS_ENV`` names."""
+
+
+def _check_skills(actual: Mapping[str, str]) -> None:
+    path = os.environ.get(EXPECTED_SKILLS_ENV)
+    if not path:
+        return
+    expected = json.loads(Path(path).read_text())
+    if dict(actual) != expected:
+        missing = sorted(set(expected) - set(actual))
+        extra = sorted(set(actual) - set(expected))
+        changed = sorted(k for k in set(expected) & set(actual) if expected[k] != actual[k])
+        raise SkillsChanged(
+            f"SkillsChanged: missing {missing}, unexpected {extra}, changed {changed}"
+        )
+
+
+class ContextWindowExceeded(RuntimeError):
+    """A model call's prompt was larger than ``PROMPT_LIMIT_ENV`` allows."""
+
+
+def _prompt_limit() -> int | None:
+    value = os.environ.get(PROMPT_LIMIT_ENV, "")
+    return int(value) if value.isdigit() and int(value) > 0 else None
+
 
 # Skill folders to test, each one skill's folder, joined with ``os.pathsep``. Every
 # sample loads a copy of each after the bundled skills, so one with a bundled
@@ -248,6 +287,10 @@ class _SkillWatch:
 _ALIGNED_ENVS: set[str] = set()
 
 
+# Set to skip the registry update of the cached eval env (one set of versions per campaign).
+FROZEN_ENV_VAR = "MAKKER_EVAL_FROZEN_ENV"
+
+
 def _golden_env(adapter: Any, simulator: str) -> Path:
     """A prepared workspace env for this simulator, built once and kept aligned.
 
@@ -261,7 +304,9 @@ def _golden_env(adapter: Any, simulator: str) -> Path:
     served when it was built and would silently grade against old versions
     after a new release. On its first use in a run, a cached env is therefore
     re-resolved against the registry (``update_env``); if that fails, the run
-    fails rather than grade a misaligned environment.
+    fails rather than grade a misaligned environment. A campaign that must run
+    every sample on one set of versions sets ``MAKKER_EVAL_FROZEN_ENV=1`` to
+    skip that update and keep the cached manifest as it is.
 
     The golden is then brought fully current once with ``prepare_workspace_env``
     (the normal launch reconcile): the in-env Makker runtime is refreshed and
@@ -289,7 +334,7 @@ def _golden_env(adapter: Any, simulator: str) -> Path:
     if not (env / "Manifest.toml").exists():
         golden.mkdir(parents=True, exist_ok=True)
         bootstrap_workspace(adapter, workspace=golden, precompile=True)
-    elif simulator not in _ALIGNED_ENVS:
+    elif simulator not in _ALIGNED_ENVS and not os.environ.get(FROZEN_ENV_VAR):
         with _workspace_env_lock(golden):
             update_env(env)
     if simulator not in _ALIGNED_ENVS:
@@ -426,6 +471,7 @@ async def _run_makker_session(
             skills_under_test=under_test,
         )
         store.set(STORE_RUNCONFIG, runconfig)
+        _check_skills(runconfig["skills_sha256"])
         host = await SessionHost.start(
             simulator=adapter,
             surface=surface,
@@ -529,13 +575,21 @@ class _UsageCharge(BaseCallbackHandler):
     run_inline = True
 
     def __init__(self) -> None:
-        self.exceeded: LimitExceededError | None = None
+        self.exceeded: LimitExceededError | ContextWindowExceeded | None = None
+        self.prompt_limit = _prompt_limit()
 
     def on_llm_end(self, response: LLMResult, **kwargs: Any) -> None:
         for generation in chain.from_iterable(response.generations):
             usage = getattr(getattr(generation, "message", None), "usage_metadata", None)
             if not usage:
                 continue
+            prompt = usage.get("input_tokens", 0)
+            if self.prompt_limit and prompt > self.prompt_limit and self.exceeded is None:
+                # The server would have refused this call; its reply is not used.
+                self.exceeded = ContextWindowExceeded(
+                    f"ContextWindowExceeded: prompt of {prompt} tokens is over the "
+                    f"limit of {self.prompt_limit}"
+                )
             try:
                 record_and_check_model_usage(get_model(), inspect_usage(usage))
             except LimitExceededError as exc:

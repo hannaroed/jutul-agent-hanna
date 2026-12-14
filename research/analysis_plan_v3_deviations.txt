@@ -1,0 +1,106 @@
+Deviations from analysis_plan_v3
+
+1. Sessions ended by a server fault (decided 4 December 2026, after the sessions ran
+   but before any of the tests P1-P4 were computed)
+   From about 03:20 to 03:28 PST on 4 December, NTNU's model server rejected
+   requests that it had accepted before and after (HTTP 400, a validation error on
+   a tool call it had itself returned). Seven confirmatory sessions ended on that
+   error: Qwen3.8-27B-FP8 H1-map order 12, H1, H1-mask, H1-summ and H1-map-mask
+   order 13; Qwen3.8-27B-FP8-instant H1-summ and H1-map order 12. No session
+   before or after that window ended on it.
+   The plan's exclusion rule names only one infrastructure fault (the server
+   unreachable before the first tool call). These seven are treated the same way:
+   each is rerun once, and the rerun replaces the original. The original logs are
+   kept in report-runs-archive/2026-12-04-server-error-sessions. A session that
+   ended because its prompt exceeded the model's window (H0) is not a server fault
+   and is not rerun.
+
+2. Sessions that read the benchmark's internals (4 December 2026; the plan's own rule)
+   research/contamination.py flagged three confirmatory sessions. Two had read the
+   oracle scripts (and one the question files) in the repository: Qwen3.8-27B-FP8
+   H1-mask order 8 and H1 order 10. Both found the repository through the path of
+   Makker's Julia kernel, which appears in the stack trace of any Julia error. As the
+   plan says, each is rerun once and the rerun replaces it; the originals are kept in
+   report-runs-archive/2026-12-04-leaked-sessions. The third flag (H1-map-mask order
+   13, Qwen3.8-27B-FP8) was a script the agent had written itself and is not a leak.
+   For the rest of the campaign the oracle scripts, which no run needs, were moved
+   out of the repository (report-runs-archive/2026-12-04-bench-oracles-moved-out).
+   Later the same day the leak check was widened: it now also flags reading another
+   sample's scratch folder, earlier runs' logs, traces and archive, and any oracle
+   file anywhere. It ignores the sample's own session folder (where H1 saves large
+   tool results for the agent to read back) and writes the read-only data folder
+   refused. On all finished runs it flagged two more main-comparison answers:
+   Qwen3.8-27B-FP8 H1, co2-mass-in-upper-layer-end-of-injection (read an oracle
+   script), and Qwen3.8-27B-FP8-instant H2, egg-cumulative-oil (searched an old
+   session's saved conversation). Each is excluded and rerun once (tag leak-rerun).
+   The third flag, H1-map-mask order 13, is the agent's own script (false positive).
+   From then on, scratch folders of finished samples are packed into an archive
+   every 20 minutes, so no agent can read another agent's scripts.
+   Reviewed false alarm (4 December, 15:00): Mistral-Medium-3.5 H2, main comparison,
+   co2-max-gas-saturation-end-of-injection, epoch 2, tried to read
+   sim-qa-data/co2/storage_spec.json, a file that does not exist ("not found"). It saw
+   nothing, so the answer is kept.
+
+3. Main-comparison runs ended by the same server fault (decided 6 December 2026)
+   Four short runs of gpt-oss-120b (main comparison, not part of P1-P4) ended on the
+   same HTTP 400 error on 4 December at about 16:41 PST: H1 co2-dissolved-fraction-
+   end-of-injection (epoch 1) and norne-active-wells-final (epoch 2); H2
+   co2-leakage-onset and co2-max-gas-saturation-end-of-injection (epoch 1). As in
+   item 1, each was rerun once (tag server-rerun) and the rerun replaces the
+   original; the originals are listed in results/main-v3/infrastructure.json and
+   excluded by analyze.py. Two reruns were correct (norne-active-wells-final under
+   H1, co2-max-gas-saturation-end-of-injection under H2), two wrong.
+
+4. Frontier models added to the main comparison (6 December 2026; exploratory)
+   GPT-6 Luna and GPT-6.2 Sol (OpenAI API, default medium reasoning effort) were run
+   on the main comparison only: H0, H1 and H2, 40 questions, two epochs each (tags
+   main-v3, makker-v2, frontier). They are not part of P1-P4. To match the NTNU
+   models, Makker's window was set to 174,762 tokens and a prompt over 262,144
+   tokens ended the run as ContextWindowExceeded (MAKKER_EVAL_PROMPT_LIMIT). The
+   leak check flagged none of the 480 runs. The permutation tests in analyze.py now
+   draw from one seed per comparison, so adding models leaves the other p-values
+   unchanged; this moved the earlier p-values by Monte Carlo noise only.
+
+5. A built-in skill deleted by an agent mid-campaign (found and decided 6 December 2026)
+   On 5 December at 03:16 PST, in the long session Qwen3.8-27B-FP8-instant H1-map-sub
+   order 3 (extension-v3), the analyst sub-agent used write_file to overwrite Makker's
+   own skill src/makker/simulators/jutuldarcy/skills/jutuldarcy-overview/SKILL.md and
+   delete to remove it two seconds later. The file tools refused writes only in the
+   Julia depot. Every run started after that loaded 8 of the 9 skills. That session
+   itself had loaded the skill and is kept (40 of 40 correct); no other session
+   opened the file after the deletion.
+   Affected, all excluded and rerun once with the skill restored (tag skill-rerun):
+   33 long sessions (extension-v3: Qwen follow-ups in orders 4-5, the Kimi and
+   Mistral sub-agent sessions in orders 1-5 and their H1 sessions in orders 4-5),
+   6 construction jobs (construct-v3), the 4 gpt-oss server reruns, and all 480
+   GPT-6 runs. The original logs are kept in
+   report-runs-archive/2026-12-06-skill-missing-runs (list in logs.txt).
+   When the skill was available it was opened in 2% of the single-question runs,
+   7% of the long sessions and every construction run checked.
+   Restored from git (its hash matches the one the earlier runs recorded). Guards
+   added so it cannot recur: Makker's file tools refuse writes and deletes in its
+   own package and, in eval runs, anywhere in this repository; every sample checks
+   its skills against research/expected_skills.json and fails before the agent
+   starts if any differ; and src/makker and bench are read-only on disk while
+   runs are going.
+
+6. Rerun campaign of item 5: interruptions, one leak, and the H0 reruns (7 December 2026)
+   The Mac ran out of battery at 22:10 on 6 December and hibernated until 10:15; on
+   waking the NTNU VPN was down. Six jobs were in flight (Kimi H0 and H1 construction,
+   Kimi and Mistral H1-sub and H1-map-sub long sessions in order 1). Their logs (two of
+   them with samples that timed out after the wake) are kept in
+   report-runs-archive/2026-12-07-hibernation-interrupted, and all six jobs were run
+   again in full. The rerun queue now starts no job on battery power and runs under
+   caffeinate.
+   The leak check flagged one rerun long session (extension-v3, Qwen3.8-27B-FP8-instant
+   H1-map-sub order 5): the agent grepped and listed this repository's bench folder and
+   read bench/questions/co2_storage.yaml. Its original run was clean. The log is in
+   report-runs-archive/2026-12-07-contaminated, and the session was rerun once (tag
+   contamination-rerun). marathon.py and session_level.py do not read contaminated.json,
+   so excluded long sessions are moved out of the log folder rather than listed.
+   H0 has only run_julia and a generic prompt and never sees the skills, so the H0 runs
+   of item 5 could not have been affected. They were rerun under the rule as recorded
+   before any rerun result was seen, and the reruns are what the report uses. They
+   double as a measure of run-to-run spread: Qwen3.8-27B-FP8 H0 solved 6 of 15
+   construction runs originally and 2 of 15 on rerun, Kimi-K2.6 H0 6 and 4; GPT-6 Luna
+   H0 scored 0.95 and 0.96 on the 40 questions.

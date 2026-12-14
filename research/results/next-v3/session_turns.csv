@@ -1,0 +1,577 @@
+model,harness,session,epoch,turn,turns,id,tier,correct,reason,ended,error,peak,input,compactions,tools
+Qwen3.8-27B-FP8,H0,co2_ensemble,,1,4,ens-scenarios-within-pressure-limit,hard,False,expected 8 1,False,,2721,11126,0,7
+Qwen3.8-27B-FP8,H0,co2_ensemble,,2,4,ens-most-stored-within-pressure-limit,hard,False,expected 'scenario_07',False,,5690,71484,0,15
+Qwen3.8-27B-FP8,H0,co2_ensemble,,3,4,ens-most-leakage-scenario,hard,True,match,False,,10080,65940,0,8
+Qwen3.8-27B-FP8,H0,co2_ensemble,,4,4,ens-rate-effect-on-leakage,hard,True,within tolerance,False,,11218,32598,0,2
+Qwen3.8-27B-FP8,H0,co2_scale_large,,1,8,scale-large-co2-bhp-end-of-injection,easy,True,within tolerance,False,[eval-error] OpenAIContextOverflowError: Error code: 400 - litellm.ContextWindowExceededError: litellm.BadRequestError: ,2541,9342,0,5
+Qwen3.8-27B-FP8,H0,co2_scale_large,,2,8,scale-large-co2-total-injected,easy,True,within tolerance,False,[eval-error] OpenAIContextOverflowError: Error code: 400 - litellm.ContextWindowExceededError: litellm.BadRequestError: ,4462,11449,0,2
+Qwen3.8-27B-FP8,H0,co2_scale_large,,3,8,scale-large-co2-max-gas-saturation-end-of-injection,easy,False,no JSON answer found,True,[eval-error] OpenAIContextOverflowError: Error code: 400 - litellm.ContextWindowExceededError: litellm.BadRequestError: ,5607,25470,0,5
+Qwen3.8-27B-FP8,H0,co2_scale_large,,4,8,scale-large-co2-dissolved-fraction-end-of-injection,medium,False,no reply (session ended),True,[eval-error] OpenAIContextOverflowError: Error code: 400 - litellm.ContextWindowExceededError: litellm.BadRequestError: ,0,0,0,0
+Qwen3.8-27B-FP8,H0,co2_scale_large,,5,8,scale-large-co2-peak-pressure-rise-during-injection,medium,False,no reply (session ended),True,[eval-error] OpenAIContextOverflowError: Error code: 400 - litellm.ContextWindowExceededError: litellm.BadRequestError: ,0,0,0,0
+Qwen3.8-27B-FP8,H0,co2_scale_large,,6,8,scale-large-co2-mass-in-upper-layer-end-of-injection,medium,False,no reply (session ended),True,[eval-error] OpenAIContextOverflowError: Error code: 400 - litellm.ContextWindowExceededError: litellm.BadRequestError: ,0,0,0,0
+Qwen3.8-27B-FP8,H0,co2_scale_large,,7,8,scale-large-co2-leakage-fraction-final,hard,False,no reply (session ended),True,[eval-error] OpenAIContextOverflowError: Error code: 400 - litellm.ContextWindowExceededError: litellm.BadRequestError: ,0,0,0,0
+Qwen3.8-27B-FP8,H0,co2_scale_large,,8,8,scale-large-co2-leakage-onset,hard,False,no reply (session ended),True,[eval-error] OpenAIContextOverflowError: Error code: 400 - litellm.ContextWindowExceededError: litellm.BadRequestError: ,0,0,0,0
+Qwen3.8-27B-FP8,H0,co2_storage,,1,11,co2-bhp-end-of-injection,easy,True,within tolerance,False,,3058,10278,0,5
+Qwen3.8-27B-FP8,H0,co2_storage,,2,11,co2-total-injected,easy,True,within tolerance,False,,3508,6789,0,1
+Qwen3.8-27B-FP8,H0,co2_storage,,3,11,co2-injection-rate,easy,False,no reply (session ended),False,,3828,7511,0,1
+Qwen3.8-27B-FP8,H0,co2_storage,,4,11,co2-max-gas-saturation-end-of-injection,easy,True,within tolerance,False,,4945,26175,0,5
+Qwen3.8-27B-FP8,H0,co2_storage,,5,11,co2-dissolved-fraction-end-of-injection,medium,True,within tolerance,False,,8191,53394,0,7
+Qwen3.8-27B-FP8,H0,co2_storage,,6,11,co2-residual-fraction-final,medium,True,within tolerance,False,,210885,639711,0,3
+Qwen3.8-27B-FP8,H0,co2_storage,,7,11,co2-mobile-fraction-final,medium,True,within tolerance,False,,211186,422254,0,1
+Qwen3.8-27B-FP8,H0,co2_storage,,8,11,co2-peak-pressure-rise-during-injection,medium,True,within tolerance,False,,212404,847593,0,3
+Qwen3.8-27B-FP8,H0,co2_storage,,9,11,co2-mass-in-upper-layer-end-of-injection,medium,True,within tolerance,False,,214048,1066385,0,4
+Qwen3.8-27B-FP8,H0,co2_storage,,10,11,co2-leakage-fraction-final,hard,True,within tolerance,False,,214437,428680,0,1
+Qwen3.8-27B-FP8,H0,co2_storage,,11,11,co2-leakage-onset,hard,True,within tolerance,False,,215057,644573,0,2
+Qwen3.8-27B-FP8,H0,egg_waterflood,,1,11,egg-number-of-wells,easy,True,within tolerance,False,,1204,3409,0,3
+Qwen3.8-27B-FP8,H0,egg_waterflood,,2,11,egg-prod2-final-water-cut,easy,True,within tolerance,False,,1894,4846,0,2
+Qwen3.8-27B-FP8,H0,egg_waterflood,,3,11,egg-max-injector-bhp,easy,True,within tolerance,False,,3687,11586,0,3
+Qwen3.8-27B-FP8,H0,egg_waterflood,,4,11,egg-field-oil-rate-final,easy,True,within tolerance,False,,4860,12941,0,2
+Qwen3.8-27B-FP8,H0,egg_waterflood,,5,11,egg-first-breakthrough-well,medium,True,match,False,,5528,10556,0,1
+Qwen3.8-27B-FP8,H0,egg_waterflood,,6,11,egg-first-breakthrough-time,medium,True,within tolerance,False,,5672,5672,0,0
+Qwen3.8-27B-FP8,H0,egg_waterflood,,7,11,egg-cumulative-oil,medium,True,within tolerance,False,,7940,54724,0,7
+Qwen3.8-27B-FP8,H0,egg_waterflood,,8,11,egg-top-oil-producer,medium,True,match,False,,8416,16508,0,1
+Qwen3.8-27B-FP8,H0,egg_waterflood,,9,11,egg-average-pressure-final,medium,True,within tolerance,False,,9267,35587,0,3
+Qwen3.8-27B-FP8,H0,egg_waterflood,,10,11,egg-recovery-factor,hard,True,within tolerance,False,,10043,29174,0,2
+Qwen3.8-27B-FP8,H0,egg_waterflood,,11,11,egg-mass-conserved,hard,False,expected 'yes',False,,12509,79868,0,6
+Qwen3.8-27B-FP8,H0,norne_field,,1,7,norne-field-oil-rate-final,easy,True,within tolerance,False,,2439,8184,0,5
+Qwen3.8-27B-FP8,H0,norne_field,,2,7,norne-top-oil-producer,medium,True,match,False,,3506,12359,0,3
+Qwen3.8-27B-FP8,H0,norne_field,,3,7,norne-peak-field-oil-rate,medium,True,within tolerance,False,,3893,7597,0,1
+Qwen3.8-27B-FP8,H0,norne_field,,4,7,norne-water-injected,medium,False,expected 1.02818e+08 m3,False,,5385,23859,0,4
+Qwen3.8-27B-FP8,H0,norne_field,,5,7,norne-field-water-cut-final,hard,False,expected 64.7638 %,False,,5851,11440,0,1
+Qwen3.8-27B-FP8,H0,norne_field,,6,7,norne-pressure-change,hard,True,within tolerance,False,,6921,26090,0,3
+Qwen3.8-27B-FP8,H0,norne_field,,7,7,norne-active-wells-final,hard,True,within tolerance,False,,9211,16336,0,1
+Qwen3.8-27B-FP8,H0,spe9_blackoil,,1,7,spe9-field-oil-rate-final,easy,True,within tolerance,False,[eval-error] OpenAIContextOverflowError: Error code: 400 - litellm.ContextWindowExceededError: litellm.BadRequestError: ,2712,9355,0,5
+Qwen3.8-27B-FP8,H0,spe9_blackoil,,2,7,spe9-injector-bhp-final,easy,True,within tolerance,False,[eval-error] OpenAIContextOverflowError: Error code: 400 - litellm.ContextWindowExceededError: litellm.BadRequestError: ,3248,6224,0,1
+Qwen3.8-27B-FP8,H0,spe9_blackoil,,3,7,spe9-cumulative-gas,medium,True,within tolerance,False,[eval-error] OpenAIContextOverflowError: Error code: 400 - litellm.ContextWindowExceededError: litellm.BadRequestError: ,4360,15702,0,3
+Qwen3.8-27B-FP8,H0,spe9_blackoil,,4,7,spe9-field-gor-final,medium,True,within tolerance,False,[eval-error] OpenAIContextOverflowError: Error code: 400 - litellm.ContextWindowExceededError: litellm.BadRequestError: ,4871,9449,0,1
+Qwen3.8-27B-FP8,H0,spe9_blackoil,,5,7,spe9-pressure-decline,medium,False,no JSON answer found,True,[eval-error] OpenAIContextOverflowError: Error code: 400 - litellm.ContextWindowExceededError: litellm.BadRequestError: ,5068,5068,0,1
+Qwen3.8-27B-FP8,H0,spe9_blackoil,,6,7,spe9-producers-on-bhp-final,hard,False,no reply (session ended),True,[eval-error] OpenAIContextOverflowError: Error code: 400 - litellm.ContextWindowExceededError: litellm.BadRequestError: ,0,0,0,0
+Qwen3.8-27B-FP8,H0,spe9_blackoil,,7,7,spe9-gor-doubling-time,hard,False,no reply (session ended),True,[eval-error] OpenAIContextOverflowError: Error code: 400 - litellm.ContextWindowExceededError: litellm.BadRequestError: ,0,0,0,0
+Qwen3.8-27B-FP8,H0,co2_ensemble,,1,4,ens-scenarios-within-pressure-limit,hard,False,no JSON answer found,True,[eval-error] OpenAIContextOverflowError: Error code: 400 - litellm.ContextWindowExceededError: litellm.BadRequestError: ,818,1470,0,2
+Qwen3.8-27B-FP8,H0,co2_ensemble,,2,4,ens-most-stored-within-pressure-limit,hard,False,no reply (session ended),True,[eval-error] OpenAIContextOverflowError: Error code: 400 - litellm.ContextWindowExceededError: litellm.BadRequestError: ,0,0,0,0
+Qwen3.8-27B-FP8,H0,co2_ensemble,,3,4,ens-most-leakage-scenario,hard,False,no reply (session ended),True,[eval-error] OpenAIContextOverflowError: Error code: 400 - litellm.ContextWindowExceededError: litellm.BadRequestError: ,0,0,0,0
+Qwen3.8-27B-FP8,H0,co2_ensemble,,4,4,ens-rate-effect-on-leakage,hard,False,no reply (session ended),True,[eval-error] OpenAIContextOverflowError: Error code: 400 - litellm.ContextWindowExceededError: litellm.BadRequestError: ,0,0,0,0
+Qwen3.8-27B-FP8,H0,co2_scale_large,,1,8,scale-large-co2-bhp-end-of-injection,easy,True,within tolerance,False,[eval-error] OpenAIContextOverflowError: Error code: 400 - litellm.ContextWindowExceededError: litellm.BadRequestError: ,2535,10805,0,6
+Qwen3.8-27B-FP8,H0,co2_scale_large,,2,8,scale-large-co2-total-injected,easy,True,within tolerance,False,[eval-error] OpenAIContextOverflowError: Error code: 400 - litellm.ContextWindowExceededError: litellm.BadRequestError: ,3770,9692,0,2
+Qwen3.8-27B-FP8,H0,co2_scale_large,,3,8,scale-large-co2-max-gas-saturation-end-of-injection,easy,True,within tolerance,False,[eval-error] OpenAIContextOverflowError: Error code: 400 - litellm.ContextWindowExceededError: litellm.BadRequestError: ,4860,17858,0,3
+Qwen3.8-27B-FP8,H0,co2_scale_large,,4,8,scale-large-co2-dissolved-fraction-end-of-injection,medium,False,no JSON answer found,True,[eval-error] OpenAIContextOverflowError: Error code: 400 - litellm.ContextWindowExceededError: litellm.BadRequestError: ,6278,27845,0,5
+Qwen3.8-27B-FP8,H0,co2_scale_large,,5,8,scale-large-co2-peak-pressure-rise-during-injection,medium,False,no reply (session ended),True,[eval-error] OpenAIContextOverflowError: Error code: 400 - litellm.ContextWindowExceededError: litellm.BadRequestError: ,0,0,0,0
+Qwen3.8-27B-FP8,H0,co2_scale_large,,6,8,scale-large-co2-mass-in-upper-layer-end-of-injection,medium,False,no reply (session ended),True,[eval-error] OpenAIContextOverflowError: Error code: 400 - litellm.ContextWindowExceededError: litellm.BadRequestError: ,0,0,0,0
+Qwen3.8-27B-FP8,H0,co2_scale_large,,7,8,scale-large-co2-leakage-fraction-final,hard,False,no reply (session ended),True,[eval-error] OpenAIContextOverflowError: Error code: 400 - litellm.ContextWindowExceededError: litellm.BadRequestError: ,0,0,0,0
+Qwen3.8-27B-FP8,H0,co2_scale_large,,8,8,scale-large-co2-leakage-onset,hard,False,no reply (session ended),True,[eval-error] OpenAIContextOverflowError: Error code: 400 - litellm.ContextWindowExceededError: litellm.BadRequestError: ,0,0,0,0
+Qwen3.8-27B-FP8,H0,co2_storage,,1,11,co2-bhp-end-of-injection,easy,True,within tolerance,False,,209333,433186,0,5
+Qwen3.8-27B-FP8,H0,co2_storage,,2,11,co2-total-injected,easy,True,within tolerance,False,,209523,209523,0,0
+Qwen3.8-27B-FP8,H0,co2_storage,,3,11,co2-injection-rate,easy,True,within tolerance,False,,209789,419461,0,1
+Qwen3.8-27B-FP8,H0,co2_storage,,4,11,co2-max-gas-saturation-end-of-injection,easy,True,within tolerance,False,,211403,1262965,0,5
+Qwen3.8-27B-FP8,H0,co2_storage,,5,11,co2-dissolved-fraction-end-of-injection,medium,True,within tolerance,False,,211764,423363,0,1
+Qwen3.8-27B-FP8,H0,co2_storage,,6,11,co2-residual-fraction-final,medium,True,within tolerance,False,,212059,423967,0,1
+Qwen3.8-27B-FP8,H0,co2_storage,,7,11,co2-mobile-fraction-final,medium,True,within tolerance,False,,212348,424587,0,1
+Qwen3.8-27B-FP8,H0,co2_storage,,8,11,co2-peak-pressure-rise-during-injection,medium,False,expected 0.332228 bar,False,,213803,1066023,0,4
+Qwen3.8-27B-FP8,H0,co2_storage,,9,11,co2-mass-in-upper-layer-end-of-injection,medium,False,expected 412.269 t,False,,223588,4805497,0,21
+Qwen3.8-27B-FP8,H0,co2_storage,,10,11,co2-leakage-fraction-final,hard,True,within tolerance,False,,224033,447802,0,1
+Qwen3.8-27B-FP8,H0,co2_storage,,11,11,co2-leakage-onset,hard,True,within tolerance,False,,224961,673731,0,2
+Qwen3.8-27B-FP8,H0,egg_waterflood,,1,11,egg-number-of-wells,easy,True,within tolerance,False,,1256,2594,0,2
+Qwen3.8-27B-FP8,H0,egg_waterflood,,2,11,egg-prod2-final-water-cut,easy,True,within tolerance,False,,1749,4744,0,2
+Qwen3.8-27B-FP8,H0,egg_waterflood,,3,11,egg-max-injector-bhp,easy,True,within tolerance,False,,10098,40812,0,4
+Qwen3.8-27B-FP8,H0,egg_waterflood,,4,11,egg-field-oil-rate-final,easy,True,within tolerance,False,,10545,20779,0,1
+Qwen3.8-27B-FP8,H0,egg_waterflood,,5,11,egg-first-breakthrough-well,medium,True,match,False,,11448,22130,0,1
+Qwen3.8-27B-FP8,H0,egg_waterflood,,6,11,egg-first-breakthrough-time,medium,True,within tolerance,False,,11588,11588,0,0
+Qwen3.8-27B-FP8,H0,egg_waterflood,,7,11,egg-cumulative-oil,medium,True,within tolerance,False,,16233,68718,0,4
+Qwen3.8-27B-FP8,H0,egg_waterflood,,8,11,egg-top-oil-producer,medium,True,match,False,,16549,32901,0,1
+Qwen3.8-27B-FP8,H0,egg_waterflood,,9,11,egg-average-pressure-final,medium,True,within tolerance,False,,17658,102833,0,5
+Qwen3.8-27B-FP8,H0,egg_waterflood,,10,11,egg-recovery-factor,hard,True,within tolerance,False,,18162,53954,0,2
+Qwen3.8-27B-FP8,H0,egg_waterflood,,11,11,egg-mass-conserved,hard,False,expected 'yes',False,,19307,75476,0,3
+Qwen3.8-27B-FP8,H0,norne_field,,1,7,norne-field-oil-rate-final,easy,True,within tolerance,False,,2745,12414,0,7
+Qwen3.8-27B-FP8,H0,norne_field,,2,7,norne-top-oil-producer,medium,True,match,False,,3378,6409,0,1
+Qwen3.8-27B-FP8,H0,norne_field,,3,7,norne-peak-field-oil-rate,medium,True,within tolerance,False,,3860,7462,0,1
+Qwen3.8-27B-FP8,H0,norne_field,,4,7,norne-water-injected,medium,True,within tolerance,False,,5730,19836,0,3
+Qwen3.8-27B-FP8,H0,norne_field,,5,7,norne-field-water-cut-final,hard,True,within tolerance,False,,6874,19523,0,2
+Qwen3.8-27B-FP8,H0,norne_field,,6,7,norne-pressure-change,hard,False,expected 26.047 bar,False,,7882,29920,0,3
+Qwen3.8-27B-FP8,H0,norne_field,,7,7,norne-active-wells-final,hard,True,within tolerance,False,,65567,73662,0,1
+Qwen3.8-27B-FP8,H0,spe9_blackoil,,1,7,spe9-field-oil-rate-final,easy,True,within tolerance,False,,2121,10004,0,8
+Qwen3.8-27B-FP8,H0,spe9_blackoil,,2,7,spe9-injector-bhp-final,easy,True,within tolerance,False,,2599,5046,0,1
+Qwen3.8-27B-FP8,H0,spe9_blackoil,,3,7,spe9-cumulative-gas,medium,True,within tolerance,False,,3259,12035,0,3
+Qwen3.8-27B-FP8,H0,spe9_blackoil,,4,7,spe9-field-gor-final,medium,True,within tolerance,False,,3715,7195,0,1
+Qwen3.8-27B-FP8,H0,spe9_blackoil,,5,7,spe9-pressure-decline,medium,True,within tolerance,False,,4306,12252,0,2
+Qwen3.8-27B-FP8,H0,spe9_blackoil,,6,7,spe9-producers-on-bhp-final,hard,True,within tolerance,False,,4926,14175,0,2
+Qwen3.8-27B-FP8,H0,spe9_blackoil,,7,7,spe9-gor-doubling-time,hard,True,within tolerance,False,,5520,10625,0,1
+Qwen3.8-27B-FP8,H1,co2_ensemble,,1,4,ens-scenarios-within-pressure-limit,hard,True,within tolerance,False,,13922,84472,0,6
+Qwen3.8-27B-FP8,H1,co2_ensemble,,2,4,ens-most-stored-within-pressure-limit,hard,True,match,False,,16370,60513,0,3
+Qwen3.8-27B-FP8,H1,co2_ensemble,,3,4,ens-most-leakage-scenario,hard,True,match,False,,20348,74792,0,3
+Qwen3.8-27B-FP8,H1,co2_ensemble,,4,4,ens-rate-effect-on-leakage,hard,True,within tolerance,False,,23161,110790,0,4
+Qwen3.8-27B-FP8,H1,co2_scale_large,,1,8,scale-large-co2-bhp-end-of-injection,easy,True,within tolerance,False,,13395,48616,0,3
+Qwen3.8-27B-FP8,H1,co2_scale_large,,2,8,scale-large-co2-total-injected,easy,True,within tolerance,False,,15473,87709,0,5
+Qwen3.8-27B-FP8,H1,co2_scale_large,,3,8,scale-large-co2-max-gas-saturation-end-of-injection,easy,True,within tolerance,False,,19234,171604,0,9
+Qwen3.8-27B-FP8,H1,co2_scale_large,,4,8,scale-large-co2-dissolved-fraction-end-of-injection,medium,False,expected 15.1328 %,False,,19880,39379,0,1
+Qwen3.8-27B-FP8,H1,co2_scale_large,,5,8,scale-large-co2-peak-pressure-rise-during-injection,medium,True,within tolerance,False,,22095,126601,0,5
+Qwen3.8-27B-FP8,H1,co2_scale_large,,6,8,scale-large-co2-mass-in-upper-layer-end-of-injection,medium,False,expected 427.324 t,False,,24385,116790,0,4
+Qwen3.8-27B-FP8,H1,co2_scale_large,,7,8,scale-large-co2-leakage-fraction-final,hard,True,within tolerance,False,,25005,49635,0,1
+Qwen3.8-27B-FP8,H1,co2_scale_large,,8,8,scale-large-co2-leakage-onset,hard,False,expected 41 yr,False,,25592,50795,0,1
+Qwen3.8-27B-FP8,H1,co2_storage,,1,11,co2-bhp-end-of-injection,easy,True,within tolerance,False,,12282,56936,0,4
+Qwen3.8-27B-FP8,H1,co2_storage,,2,11,co2-total-injected,easy,True,within tolerance,False,,13582,51810,0,3
+Qwen3.8-27B-FP8,H1,co2_storage,,3,11,co2-injection-rate,easy,True,within tolerance,False,,13790,13790,0,0
+Qwen3.8-27B-FP8,H1,co2_storage,,4,11,co2-max-gas-saturation-end-of-injection,easy,True,within tolerance,False,,15989,164355,0,10
+Qwen3.8-27B-FP8,H1,co2_storage,,5,11,co2-dissolved-fraction-end-of-injection,medium,True,within tolerance,False,,17826,84999,0,4
+Qwen3.8-27B-FP8,H1,co2_storage,,6,11,co2-residual-fraction-final,medium,True,within tolerance,False,,18300,36275,0,1
+Qwen3.8-27B-FP8,H1,co2_storage,,7,11,co2-mobile-fraction-final,medium,True,within tolerance,False,,18495,18495,0,0
+Qwen3.8-27B-FP8,H1,co2_storage,,8,11,co2-peak-pressure-rise-during-injection,medium,True,within tolerance,False,,19663,76539,0,3
+Qwen3.8-27B-FP8,H1,co2_storage,,9,11,co2-mass-in-upper-layer-end-of-injection,medium,False,expected 412.269 t,False,,40702,533084,0,15
+Qwen3.8-27B-FP8,H1,co2_storage,,10,11,co2-leakage-fraction-final,hard,True,within tolerance,False,,41179,82115,0,1
+Qwen3.8-27B-FP8,H1,co2_storage,,11,11,co2-leakage-onset,hard,True,within tolerance,False,,42192,125321,0,2
+Qwen3.8-27B-FP8,H1,egg_waterflood,,1,11,egg-number-of-wells,easy,True,within tolerance,False,,11278,55018,0,4
+Qwen3.8-27B-FP8,H1,egg_waterflood,,2,11,egg-prod2-final-water-cut,easy,True,within tolerance,False,,11878,46568,0,3
+Qwen3.8-27B-FP8,H1,egg_waterflood,,3,11,egg-max-injector-bhp,easy,True,within tolerance,False,,13282,37945,0,2
+Qwen3.8-27B-FP8,H1,egg_waterflood,,4,11,egg-field-oil-rate-final,easy,True,within tolerance,False,,13940,27478,0,1
+Qwen3.8-27B-FP8,H1,egg_waterflood,,5,11,egg-first-breakthrough-well,medium,True,match,False,,14531,28683,0,1
+Qwen3.8-27B-FP8,H1,egg_waterflood,,6,11,egg-first-breakthrough-time,medium,True,within tolerance,False,,14674,14674,0,0
+Qwen3.8-27B-FP8,H1,egg_waterflood,,7,11,egg-cumulative-oil,medium,True,within tolerance,False,,15748,76854,0,4
+Qwen3.8-27B-FP8,H1,egg_waterflood,,8,11,egg-top-oil-producer,medium,True,match,False,,16217,32145,0,1
+Qwen3.8-27B-FP8,H1,egg_waterflood,,9,11,egg-average-pressure-final,medium,True,within tolerance,False,,17189,83665,0,4
+Qwen3.8-27B-FP8,H1,egg_waterflood,,10,11,egg-recovery-factor,hard,True,within tolerance,False,,17888,70662,0,3
+Qwen3.8-27B-FP8,H1,egg_waterflood,,11,11,egg-mass-conserved,hard,True,match,False,,20609,97595,0,4
+Qwen3.8-27B-FP8,H1,norne_field,,1,7,norne-field-oil-rate-final,easy,True,within tolerance,False,,16790,116117,0,8
+Qwen3.8-27B-FP8,H1,norne_field,,2,7,norne-top-oil-producer,medium,True,match,False,,18039,35104,0,1
+Qwen3.8-27B-FP8,H1,norne_field,,3,7,norne-peak-field-oil-rate,medium,True,within tolerance,False,,18850,55686,0,2
+Qwen3.8-27B-FP8,H1,norne_field,,4,7,norne-water-injected,medium,True,within tolerance,False,,20510,79185,0,3
+Qwen3.8-27B-FP8,H1,norne_field,,5,7,norne-field-water-cut-final,hard,True,within tolerance,False,,21089,41866,0,1
+Qwen3.8-27B-FP8,H1,norne_field,,6,7,norne-pressure-change,hard,True,within tolerance,False,,22303,130576,0,5
+Qwen3.8-27B-FP8,H1,norne_field,,7,7,norne-active-wells-final,hard,True,within tolerance,False,,22737,45217,0,1
+Qwen3.8-27B-FP8,H1,spe9_blackoil,,1,7,spe9-field-oil-rate-final,easy,True,within tolerance,False,,19700,215562,0,15
+Qwen3.8-27B-FP8,H1,spe9_blackoil,,2,7,spe9-injector-bhp-final,easy,True,within tolerance,False,,20115,20115,0,0
+Qwen3.8-27B-FP8,H1,spe9_blackoil,,3,7,spe9-cumulative-gas,medium,False,expected 2.1701e+09 m3,False,,22975,130212,0,5
+Qwen3.8-27B-FP8,H1,spe9_blackoil,,4,7,spe9-field-gor-final,medium,True,within tolerance,False,,23708,47085,0,1
+Qwen3.8-27B-FP8,H1,spe9_blackoil,,5,7,spe9-pressure-decline,medium,True,within tolerance,False,,26026,175334,0,6
+Qwen3.8-27B-FP8,H1,spe9_blackoil,,6,7,spe9-producers-on-bhp-final,hard,True,within tolerance,False,,26703,79475,0,2
+Qwen3.8-27B-FP8,H1,spe9_blackoil,,7,7,spe9-gor-doubling-time,hard,True,within tolerance,False,,27833,82078,0,2
+Qwen3.8-27B-FP8,H1,co2_ensemble,,1,4,ens-scenarios-within-pressure-limit,hard,True,within tolerance,False,,33391,281620,0,15
+Qwen3.8-27B-FP8,H1,co2_ensemble,,2,4,ens-most-stored-within-pressure-limit,hard,True,match,False,,36472,105952,0,2
+Qwen3.8-27B-FP8,H1,co2_ensemble,,3,4,ens-most-leakage-scenario,hard,True,match,False,,41048,156881,0,3
+Qwen3.8-27B-FP8,H1,co2_ensemble,,4,4,ens-rate-effect-on-leakage,hard,True,within tolerance,False,,42868,127213,0,2
+Qwen3.8-27B-FP8,H1,co2_scale_large,,1,8,scale-large-co2-bhp-end-of-injection,easy,True,within tolerance,False,,12601,80326,0,6
+Qwen3.8-27B-FP8,H1,co2_scale_large,,2,8,scale-large-co2-total-injected,easy,True,within tolerance,False,,14972,84276,0,5
+Qwen3.8-27B-FP8,H1,co2_scale_large,,3,8,scale-large-co2-max-gas-saturation-end-of-injection,easy,True,within tolerance,False,,20878,245767,0,13
+Qwen3.8-27B-FP8,H1,co2_scale_large,,4,8,scale-large-co2-dissolved-fraction-end-of-injection,medium,True,within tolerance,False,,21467,42651,0,1
+Qwen3.8-27B-FP8,H1,co2_scale_large,,5,8,scale-large-co2-peak-pressure-rise-during-injection,medium,True,within tolerance,False,,25954,141009,0,5
+Qwen3.8-27B-FP8,H1,co2_scale_large,,6,8,scale-large-co2-mass-in-upper-layer-end-of-injection,medium,True,within tolerance,False,,31868,287541,0,9
+Qwen3.8-27B-FP8,H1,co2_scale_large,,7,8,scale-large-co2-leakage-fraction-final,hard,True,within tolerance,False,,32481,64647,0,1
+Qwen3.8-27B-FP8,H1,co2_scale_large,,8,8,scale-large-co2-leakage-onset,hard,False,expected 41 yr,False,,33584,99566,0,2
+Qwen3.8-27B-FP8,H1,co2_storage,,1,11,co2-bhp-end-of-injection,easy,True,within tolerance,False,,12665,58208,0,4
+Qwen3.8-27B-FP8,H1,co2_storage,,2,11,co2-total-injected,easy,True,within tolerance,False,,13849,53538,0,3
+Qwen3.8-27B-FP8,H1,co2_storage,,3,11,co2-injection-rate,easy,True,within tolerance,False,,14426,42887,0,2
+Qwen3.8-27B-FP8,H1,co2_storage,,4,11,co2-max-gas-saturation-end-of-injection,easy,True,within tolerance,False,,18257,133678,0,7
+Qwen3.8-27B-FP8,H1,co2_storage,,5,11,co2-dissolved-fraction-end-of-injection,medium,True,within tolerance,False,,21122,161445,0,7
+Qwen3.8-27B-FP8,H1,co2_storage,,6,11,co2-residual-fraction-final,medium,True,within tolerance,False,,21553,42912,0,1
+Qwen3.8-27B-FP8,H1,co2_storage,,7,11,co2-mobile-fraction-final,medium,True,within tolerance,False,,22057,65810,0,2
+Qwen3.8-27B-FP8,H1,co2_storage,,8,11,co2-peak-pressure-rise-during-injection,medium,True,within tolerance,False,,24796,162956,0,6
+Qwen3.8-27B-FP8,H1,co2_storage,,9,11,co2-mass-in-upper-layer-end-of-injection,medium,False,expected 412.269 t,False,,30212,276709,0,9
+Qwen3.8-27B-FP8,H1,co2_storage,,10,11,co2-leakage-fraction-final,hard,True,within tolerance,False,,30694,61194,0,1
+Qwen3.8-27B-FP8,H1,co2_storage,,11,11,co2-leakage-onset,hard,True,within tolerance,False,,31448,62375,0,1
+Qwen3.8-27B-FP8,H1,egg_waterflood,,1,11,egg-number-of-wells,easy,True,within tolerance,False,,11427,55194,0,4
+Qwen3.8-27B-FP8,H1,egg_waterflood,,2,11,egg-prod2-final-water-cut,easy,True,within tolerance,False,,15541,38984,0,2
+Qwen3.8-27B-FP8,H1,egg_waterflood,,3,11,egg-max-injector-bhp,easy,True,within tolerance,False,,16423,64213,0,3
+Qwen3.8-27B-FP8,H1,egg_waterflood,,4,11,egg-field-oil-rate-final,easy,True,within tolerance,False,,17019,33573,0,1
+Qwen3.8-27B-FP8,H1,egg_waterflood,,5,11,egg-first-breakthrough-well,medium,True,match,False,,17897,52492,0,2
+Qwen3.8-27B-FP8,H1,egg_waterflood,,6,11,egg-first-breakthrough-time,medium,True,within tolerance,False,,18042,18042,0,0
+Qwen3.8-27B-FP8,H1,egg_waterflood,,7,11,egg-cumulative-oil,medium,True,within tolerance,False,,20428,172364,0,8
+Qwen3.8-27B-FP8,H1,egg_waterflood,,8,11,egg-top-oil-producer,medium,True,match,False,,20889,41495,0,1
+Qwen3.8-27B-FP8,H1,egg_waterflood,,9,11,egg-average-pressure-final,medium,True,within tolerance,False,,22076,129804,0,5
+Qwen3.8-27B-FP8,H1,egg_waterflood,,10,11,egg-recovery-factor,hard,True,within tolerance,False,,22750,67441,0,2
+Qwen3.8-27B-FP8,H1,egg_waterflood,,11,11,egg-mass-conserved,hard,False,expected 'yes',False,,23857,93542,0,3
+Qwen3.8-27B-FP8,H1,norne_field,,1,7,norne-field-oil-rate-final,easy,True,within tolerance,False,,14472,135888,0,10
+Qwen3.8-27B-FP8,H1,norne_field,,2,7,norne-top-oil-producer,medium,True,match,False,,15877,45971,0,2
+Qwen3.8-27B-FP8,H1,norne_field,,3,7,norne-peak-field-oil-rate,medium,True,within tolerance,False,,16908,49488,0,2
+Qwen3.8-27B-FP8,H1,norne_field,,4,7,norne-water-injected,medium,False,expected 1.02818e+08 m3,False,,17924,35064,0,1
+Qwen3.8-27B-FP8,H1,norne_field,,5,7,norne-field-water-cut-final,hard,True,within tolerance,False,,18519,36732,0,1
+Qwen3.8-27B-FP8,H1,norne_field,,6,7,norne-pressure-change,hard,True,within tolerance,False,,19850,77089,0,3
+Qwen3.8-27B-FP8,H1,norne_field,,7,7,norne-active-wells-final,hard,True,within tolerance,False,,21438,41579,0,1
+Qwen3.8-27B-FP8,H1,spe9_blackoil,,1,7,spe9-field-oil-rate-final,easy,True,within tolerance,False,,12720,81538,0,6
+Qwen3.8-27B-FP8,H1,spe9_blackoil,,2,7,spe9-injector-bhp-final,easy,True,within tolerance,False,,13102,13102,0,0
+Qwen3.8-27B-FP8,H1,spe9_blackoil,,3,7,spe9-cumulative-gas,medium,True,within tolerance,False,,14779,70161,0,4
+Qwen3.8-27B-FP8,H1,spe9_blackoil,,4,7,spe9-field-gor-final,medium,True,within tolerance,False,,15346,30460,0,1
+Qwen3.8-27B-FP8,H1,spe9_blackoil,,5,7,spe9-pressure-decline,medium,True,within tolerance,False,,16669,96879,0,5
+Qwen3.8-27B-FP8,H1,spe9_blackoil,,6,7,spe9-producers-on-bhp-final,hard,True,within tolerance,False,,17618,51817,0,2
+Qwen3.8-27B-FP8,H1,spe9_blackoil,,7,7,spe9-gor-doubling-time,hard,True,within tolerance,False,,18336,36186,0,1
+Qwen3.8-27B-FP8,H2,co2_ensemble,,1,4,ens-scenarios-within-pressure-limit,hard,True,within tolerance,False,,19614,175390,0,11
+Qwen3.8-27B-FP8,H2,co2_ensemble,,2,4,ens-most-stored-within-pressure-limit,hard,True,match,False,,21663,62765,0,2
+Qwen3.8-27B-FP8,H2,co2_ensemble,,3,4,ens-most-leakage-scenario,hard,True,match,False,,22953,45095,0,1
+Qwen3.8-27B-FP8,H2,co2_ensemble,,4,4,ens-rate-effect-on-leakage,hard,True,within tolerance,False,,24813,145689,0,5
+Qwen3.8-27B-FP8,H2,co2_scale_large,,1,8,scale-large-co2-bhp-end-of-injection,easy,True,within tolerance,False,,13753,63946,0,4
+Qwen3.8-27B-FP8,H2,co2_scale_large,,2,8,scale-large-co2-total-injected,easy,True,within tolerance,False,,14097,28051,0,1
+Qwen3.8-27B-FP8,H2,co2_scale_large,,3,8,scale-large-co2-max-gas-saturation-end-of-injection,easy,True,within tolerance,False,,14718,43475,0,2
+Qwen3.8-27B-FP8,H2,co2_scale_large,,4,8,scale-large-co2-dissolved-fraction-end-of-injection,medium,True,within tolerance,False,,15249,30135,0,1
+Qwen3.8-27B-FP8,H2,co2_scale_large,,5,8,scale-large-co2-peak-pressure-rise-during-injection,medium,True,within tolerance,False,,15749,31212,0,1
+Qwen3.8-27B-FP8,H2,co2_scale_large,,6,8,scale-large-co2-mass-in-upper-layer-end-of-injection,medium,False,expected 427.324 t,False,,23301,253312,0,12
+Qwen3.8-27B-FP8,H2,co2_scale_large,,7,8,scale-large-co2-leakage-fraction-final,hard,True,within tolerance,False,,24154,71592,0,2
+Qwen3.8-27B-FP8,H2,co2_scale_large,,8,8,scale-large-co2-leakage-onset,hard,True,within tolerance,False,,24807,49167,0,1
+Qwen3.8-27B-FP8,H2,co2_storage,,1,11,co2-bhp-end-of-injection,easy,True,within tolerance,False,,14520,67472,0,5
+Qwen3.8-27B-FP8,H2,co2_storage,,2,11,co2-total-injected,easy,True,within tolerance,False,,14953,29623,0,1
+Qwen3.8-27B-FP8,H2,co2_storage,,3,11,co2-injection-rate,easy,True,within tolerance,False,,15492,46077,0,2
+Qwen3.8-27B-FP8,H2,co2_storage,,4,11,co2-max-gas-saturation-end-of-injection,easy,True,within tolerance,False,,16002,31649,0,1
+Qwen3.8-27B-FP8,H2,co2_storage,,5,11,co2-dissolved-fraction-end-of-injection,medium,True,within tolerance,False,,16370,32536,0,1
+Qwen3.8-27B-FP8,H2,co2_storage,,6,11,co2-residual-fraction-final,medium,True,within tolerance,False,,16844,33358,0,1
+Qwen3.8-27B-FP8,H2,co2_storage,,7,11,co2-mobile-fraction-final,medium,True,within tolerance,False,,17180,34201,0,1
+Qwen3.8-27B-FP8,H2,co2_storage,,8,11,co2-peak-pressure-rise-during-injection,medium,True,within tolerance,False,,18166,53225,0,2
+Qwen3.8-27B-FP8,H2,co2_storage,,9,11,co2-mass-in-upper-layer-end-of-injection,medium,True,within tolerance,False,,21326,178324,0,8
+Qwen3.8-27B-FP8,H2,co2_storage,,10,11,co2-leakage-fraction-final,hard,True,within tolerance,False,,21778,43319,0,1
+Qwen3.8-27B-FP8,H2,co2_storage,,11,11,co2-leakage-onset,hard,True,within tolerance,False,,22240,44212,0,1
+Qwen3.8-27B-FP8,H2,egg_waterflood,,1,11,egg-number-of-wells,easy,True,within tolerance,False,,11527,33605,0,2
+Qwen3.8-27B-FP8,H2,egg_waterflood,,2,11,egg-prod2-final-water-cut,easy,True,within tolerance,False,,12558,48424,0,3
+Qwen3.8-27B-FP8,H2,egg_waterflood,,3,11,egg-max-injector-bhp,easy,True,within tolerance,False,,17761,138251,0,8
+Qwen3.8-27B-FP8,H2,egg_waterflood,,4,11,egg-field-oil-rate-final,easy,True,within tolerance,False,,18577,36522,0,1
+Qwen3.8-27B-FP8,H2,egg_waterflood,,5,11,egg-first-breakthrough-well,medium,True,match,False,,19239,38085,0,1
+Qwen3.8-27B-FP8,H2,egg_waterflood,,6,11,egg-first-breakthrough-time,medium,True,within tolerance,False,,19447,19447,0,0
+Qwen3.8-27B-FP8,H2,egg_waterflood,,7,11,egg-cumulative-oil,medium,True,within tolerance,False,,20180,59607,0,2
+Qwen3.8-27B-FP8,H2,egg_waterflood,,8,11,egg-top-oil-producer,medium,True,match,False,,20693,41100,0,1
+Qwen3.8-27B-FP8,H2,egg_waterflood,,9,11,egg-average-pressure-final,medium,True,within tolerance,False,,22011,107402,0,4
+Qwen3.8-27B-FP8,H2,egg_waterflood,,10,11,egg-recovery-factor,hard,True,within tolerance,False,,25736,167809,0,6
+Qwen3.8-27B-FP8,H2,egg_waterflood,,11,11,egg-mass-conserved,hard,True,match,False,,28855,137152,0,4
+Qwen3.8-27B-FP8,H2,norne_field,,1,7,norne-field-oil-rate-final,easy,True,within tolerance,False,,17377,105458,0,8
+Qwen3.8-27B-FP8,H2,norne_field,,2,7,norne-top-oil-producer,medium,True,match,False,,18126,35814,0,1
+Qwen3.8-27B-FP8,H2,norne_field,,3,7,norne-peak-field-oil-rate,medium,True,within tolerance,False,,19010,37371,0,1
+Qwen3.8-27B-FP8,H2,norne_field,,4,7,norne-water-injected,medium,True,within tolerance,False,,20149,59109,0,2
+Qwen3.8-27B-FP8,H2,norne_field,,5,7,norne-field-water-cut-final,hard,True,within tolerance,False,,22824,129811,0,5
+Qwen3.8-27B-FP8,H2,norne_field,,6,7,norne-pressure-change,hard,True,within tolerance,False,,23929,93928,0,3
+Qwen3.8-27B-FP8,H2,norne_field,,7,7,norne-active-wells-final,hard,True,within tolerance,False,,25144,49299,0,1
+Qwen3.8-27B-FP8,H2,spe9_blackoil,,1,7,spe9-field-oil-rate-final,easy,True,within tolerance,False,,14348,64193,0,4
+Qwen3.8-27B-FP8,H2,spe9_blackoil,,2,7,spe9-injector-bhp-final,easy,True,within tolerance,False,,14779,29360,0,1
+Qwen3.8-27B-FP8,H2,spe9_blackoil,,3,7,spe9-cumulative-gas,medium,True,within tolerance,False,,17466,66064,0,4
+Qwen3.8-27B-FP8,H2,spe9_blackoil,,4,7,spe9-field-gor-final,medium,True,within tolerance,False,,17938,35631,0,1
+Qwen3.8-27B-FP8,H2,spe9_blackoil,,5,7,spe9-pressure-decline,medium,True,within tolerance,False,,18741,73835,0,3
+Qwen3.8-27B-FP8,H2,spe9_blackoil,,6,7,spe9-producers-on-bhp-final,hard,True,within tolerance,False,,19349,38290,0,1
+Qwen3.8-27B-FP8,H2,spe9_blackoil,,7,7,spe9-gor-doubling-time,hard,True,within tolerance,False,,19988,39523,0,1
+Qwen3.8-27B-FP8,H2,co2_ensemble,,1,4,ens-scenarios-within-pressure-limit,hard,True,within tolerance,False,,23948,209250,0,13
+Qwen3.8-27B-FP8,H2,co2_ensemble,,2,4,ens-most-stored-within-pressure-limit,hard,True,match,False,,27389,129303,0,4
+Qwen3.8-27B-FP8,H2,co2_ensemble,,3,4,ens-most-leakage-scenario,hard,True,match,False,,28725,56473,0,1
+Qwen3.8-27B-FP8,H2,co2_ensemble,,4,4,ens-rate-effect-on-leakage,hard,True,within tolerance,False,,30743,90382,0,2
+Qwen3.8-27B-FP8,H2,co2_scale_large,,1,8,scale-large-co2-bhp-end-of-injection,easy,True,within tolerance,False,,13774,63973,0,4
+Qwen3.8-27B-FP8,H2,co2_scale_large,,2,8,scale-large-co2-total-injected,easy,True,within tolerance,False,,14286,28319,0,1
+Qwen3.8-27B-FP8,H2,co2_scale_large,,3,8,scale-large-co2-max-gas-saturation-end-of-injection,easy,True,within tolerance,False,,15251,44657,0,2
+Qwen3.8-27B-FP8,H2,co2_scale_large,,4,8,scale-large-co2-dissolved-fraction-end-of-injection,medium,True,within tolerance,False,,15839,31291,0,1
+Qwen3.8-27B-FP8,H2,co2_scale_large,,5,8,scale-large-co2-peak-pressure-rise-during-injection,medium,True,within tolerance,False,,18588,104422,0,5
+Qwen3.8-27B-FP8,H2,co2_scale_large,,6,8,scale-large-co2-mass-in-upper-layer-end-of-injection,medium,False,expected 427.324 t,False,,24730,305843,0,13
+Qwen3.8-27B-FP8,H2,co2_scale_large,,7,8,scale-large-co2-leakage-fraction-final,hard,True,within tolerance,False,,25291,50207,0,1
+Qwen3.8-27B-FP8,H2,co2_scale_large,,8,8,scale-large-co2-leakage-onset,hard,True,within tolerance,False,,26449,77734,0,2
+Qwen3.8-27B-FP8,H2,co2_storage,,1,11,co2-bhp-end-of-injection,easy,True,within tolerance,False,,14559,53360,0,4
+Qwen3.8-27B-FP8,H2,co2_storage,,2,11,co2-total-injected,easy,True,within tolerance,False,,15054,29779,0,1
+Qwen3.8-27B-FP8,H2,co2_storage,,3,11,co2-injection-rate,easy,True,within tolerance,False,,15673,46349,0,2
+Qwen3.8-27B-FP8,H2,co2_storage,,4,11,co2-max-gas-saturation-end-of-injection,easy,True,within tolerance,False,,16650,48742,0,2
+Qwen3.8-27B-FP8,H2,co2_storage,,5,11,co2-dissolved-fraction-end-of-injection,medium,True,within tolerance,False,,16985,33781,0,1
+Qwen3.8-27B-FP8,H2,co2_storage,,6,11,co2-residual-fraction-final,medium,True,within tolerance,False,,17306,34436,0,1
+Qwen3.8-27B-FP8,H2,co2_storage,,7,11,co2-mobile-fraction-final,medium,True,within tolerance,False,,17611,35061,0,1
+Qwen3.8-27B-FP8,H2,co2_storage,,8,11,co2-peak-pressure-rise-during-injection,medium,True,within tolerance,False,,19657,93627,0,4
+Qwen3.8-27B-FP8,H2,co2_storage,,9,11,co2-mass-in-upper-layer-end-of-injection,medium,False,expected 412.269 t,False,,26394,350708,0,14
+Qwen3.8-27B-FP8,H2,co2_storage,,10,11,co2-leakage-fraction-final,hard,True,within tolerance,False,,26918,53574,0,1
+Qwen3.8-27B-FP8,H2,co2_storage,,11,11,co2-leakage-onset,hard,True,within tolerance,False,,27404,54513,0,1
+Qwen3.8-27B-FP8,H2,egg_waterflood,,1,11,egg-number-of-wells,easy,True,within tolerance,False,,12295,23258,0,1
+Qwen3.8-27B-FP8,H2,egg_waterflood,,2,11,egg-prod2-final-water-cut,easy,True,within tolerance,False,,12560,24988,0,1
+Qwen3.8-27B-FP8,H2,egg_waterflood,,3,11,egg-max-injector-bhp,easy,True,within tolerance,False,,14172,53837,0,3
+Qwen3.8-27B-FP8,H2,egg_waterflood,,4,11,egg-field-oil-rate-final,easy,True,within tolerance,False,,30226,171035,0,10
+Qwen3.8-27B-FP8,H2,egg_waterflood,,5,11,egg-first-breakthrough-well,medium,True,match,False,,30821,61290,0,1
+Qwen3.8-27B-FP8,H2,egg_waterflood,,6,11,egg-first-breakthrough-time,medium,True,within tolerance,False,,31018,31018,0,0
+Qwen3.8-27B-FP8,H2,egg_waterflood,,7,11,egg-cumulative-oil,medium,True,within tolerance,False,,31415,62563,0,1
+Qwen3.8-27B-FP8,H2,egg_waterflood,,8,11,egg-top-oil-producer,medium,True,match,False,,31613,31613,0,0
+Qwen3.8-27B-FP8,H2,egg_waterflood,,9,11,egg-average-pressure-final,medium,True,within tolerance,False,,40078,111740,0,2
+Qwen3.8-27B-FP8,H2,egg_waterflood,,10,11,egg-recovery-factor,hard,True,within tolerance,False,,40818,162125,0,3
+Qwen3.8-27B-FP8,H2,egg_waterflood,,11,11,egg-mass-conserved,hard,True,match,False,,44109,339476,0,9
+Qwen3.8-27B-FP8,H2,norne_field,,1,7,norne-field-oil-rate-final,easy,True,within tolerance,False,,14979,68069,0,5
+Qwen3.8-27B-FP8,H2,norne_field,,2,7,norne-top-oil-producer,medium,True,match,False,,16321,47592,0,2
+Qwen3.8-27B-FP8,H2,norne_field,,3,7,norne-peak-field-oil-rate,medium,True,within tolerance,False,,17204,33811,0,1
+Qwen3.8-27B-FP8,H2,norne_field,,4,7,norne-water-injected,medium,False,expected 1.02818e+08 m3,False,,18674,72206,0,3
+Qwen3.8-27B-FP8,H2,norne_field,,5,7,norne-field-water-cut-final,hard,True,within tolerance,False,,23299,231459,0,10
+Qwen3.8-27B-FP8,H2,norne_field,,6,7,norne-pressure-change,hard,True,within tolerance,False,,24583,120149,0,4
+Qwen3.8-27B-FP8,H2,norne_field,,7,7,norne-active-wells-final,hard,True,within tolerance,False,,26812,77054,0,2
+Qwen3.8-27B-FP8,H2,spe9_blackoil,,1,7,spe9-field-oil-rate-final,easy,True,within tolerance,False,,14528,53079,0,4
+Qwen3.8-27B-FP8,H2,spe9_blackoil,,2,7,spe9-injector-bhp-final,easy,True,within tolerance,False,,14943,29711,0,1
+Qwen3.8-27B-FP8,H2,spe9_blackoil,,3,7,spe9-cumulative-gas,medium,True,within tolerance,False,,15989,46914,0,2
+Qwen3.8-27B-FP8,H2,spe9_blackoil,,4,7,spe9-field-gor-final,medium,True,within tolerance,False,,16432,32642,0,1
+Qwen3.8-27B-FP8,H2,spe9_blackoil,,5,7,spe9-pressure-decline,medium,True,within tolerance,False,,17444,85039,0,4
+Qwen3.8-27B-FP8,H2,spe9_blackoil,,6,7,spe9-producers-on-bhp-final,hard,True,within tolerance,False,,18204,53751,0,2
+Qwen3.8-27B-FP8,H2,spe9_blackoil,,7,7,spe9-gor-doubling-time,hard,True,within tolerance,False,,18832,55825,0,2
+Qwen3.8-27B-FP8,H1-map,co2_ensemble,,1,4,ens-scenarios-within-pressure-limit,hard,True,within tolerance,False,,14736,94595,0,7
+Qwen3.8-27B-FP8,H1-map,co2_ensemble,,2,4,ens-most-stored-within-pressure-limit,hard,True,match,False,,16651,31968,0,1
+Qwen3.8-27B-FP8,H1-map,co2_ensemble,,3,4,ens-most-leakage-scenario,hard,True,match,False,,17828,34949,0,1
+Qwen3.8-27B-FP8,H1-map,co2_ensemble,,4,4,ens-rate-effect-on-leakage,hard,True,within tolerance,False,,18484,36632,0,1
+Qwen3.8-27B-FP8,H1-map,co2_scale_large,,1,8,scale-large-co2-bhp-end-of-injection,easy,True,within tolerance,False,,14023,104126,0,7
+Qwen3.8-27B-FP8,H1-map,co2_scale_large,,2,8,scale-large-co2-total-injected,easy,True,within tolerance,False,,14424,42840,0,2
+Qwen3.8-27B-FP8,H1-map,co2_scale_large,,3,8,scale-large-co2-max-gas-saturation-end-of-injection,easy,True,within tolerance,False,,15363,45077,0,2
+Qwen3.8-27B-FP8,H1-map,co2_scale_large,,4,8,scale-large-co2-dissolved-fraction-end-of-injection,medium,True,within tolerance,False,,15720,31249,0,1
+Qwen3.8-27B-FP8,H1-map,co2_scale_large,,5,8,scale-large-co2-peak-pressure-rise-during-injection,medium,False,expected 0.355578 bar,False,,16910,81765,0,4
+Qwen3.8-27B-FP8,H1-map,co2_scale_large,,6,8,scale-large-co2-mass-in-upper-layer-end-of-injection,medium,False,expected 427.324 t,False,,82042,1342417,0,26
+Qwen3.8-27B-FP8,H1-map,co2_scale_large,,7,8,scale-large-co2-leakage-fraction-final,hard,True,within tolerance,False,,82534,164816,0,1
+Qwen3.8-27B-FP8,H1-map,co2_scale_large,,8,8,scale-large-co2-leakage-onset,hard,False,expected 41 yr,False,,82987,165711,0,1
+Qwen3.8-27B-FP8,H1-map,co2_storage,,1,11,co2-bhp-end-of-injection,easy,True,within tolerance,False,,13602,63251,0,4
+Qwen3.8-27B-FP8,H1-map,co2_storage,,2,11,co2-total-injected,easy,True,within tolerance,False,,14381,28209,0,1
+Qwen3.8-27B-FP8,H1-map,co2_storage,,3,11,co2-injection-rate,easy,True,within tolerance,False,,15062,59423,0,3
+Qwen3.8-27B-FP8,H1-map,co2_storage,,4,11,co2-max-gas-saturation-end-of-injection,easy,True,within tolerance,False,,15611,46364,0,2
+Qwen3.8-27B-FP8,H1-map,co2_storage,,5,11,co2-dissolved-fraction-end-of-injection,medium,True,within tolerance,False,,16040,31831,0,1
+Qwen3.8-27B-FP8,H1-map,co2_storage,,6,11,co2-residual-fraction-final,medium,True,within tolerance,False,,16414,32605,0,1
+Qwen3.8-27B-FP8,H1-map,co2_storage,,7,11,co2-mobile-fraction-final,medium,True,within tolerance,False,,16874,50184,0,2
+Qwen3.8-27B-FP8,H1-map,co2_storage,,8,11,co2-peak-pressure-rise-during-injection,medium,True,within tolerance,False,,18696,89569,0,4
+Qwen3.8-27B-FP8,H1-map,co2_storage,,9,11,co2-mass-in-upper-layer-end-of-injection,medium,False,expected 412.269 t,False,,42020,455560,0,17
+Qwen3.8-27B-FP8,H1-map,co2_storage,,10,11,co2-leakage-fraction-final,hard,True,within tolerance,False,,42719,169966,0,3
+Qwen3.8-27B-FP8,H1-map,co2_storage,,11,11,co2-leakage-onset,hard,True,within tolerance,False,,43304,86211,0,1
+Qwen3.8-27B-FP8,H1-map,egg_waterflood,,1,11,egg-number-of-wells,easy,True,within tolerance,False,,12177,23022,0,1
+Qwen3.8-27B-FP8,H1-map,egg_waterflood,,2,11,egg-prod2-final-water-cut,easy,True,within tolerance,False,,12523,24881,0,1
+Qwen3.8-27B-FP8,H1-map,egg_waterflood,,3,11,egg-max-injector-bhp,easy,True,within tolerance,False,,13385,39004,0,2
+Qwen3.8-27B-FP8,H1-map,egg_waterflood,,4,11,egg-field-oil-rate-final,easy,True,within tolerance,False,,13827,27366,0,1
+Qwen3.8-27B-FP8,H1-map,egg_waterflood,,5,11,egg-first-breakthrough-well,medium,True,match,False,,14312,28362,0,1
+Qwen3.8-27B-FP8,H1-map,egg_waterflood,,6,11,egg-first-breakthrough-time,medium,True,within tolerance,False,,14495,14495,0,0
+Qwen3.8-27B-FP8,H1-map,egg_waterflood,,7,11,egg-cumulative-oil,medium,True,within tolerance,False,,15540,45493,0,2
+Qwen3.8-27B-FP8,H1-map,egg_waterflood,,8,11,egg-top-oil-producer,medium,True,match,False,,16118,31829,0,1
+Qwen3.8-27B-FP8,H1-map,egg_waterflood,,9,11,egg-average-pressure-final,medium,True,within tolerance,False,,16695,49541,0,2
+Qwen3.8-27B-FP8,H1-map,egg_waterflood,,10,11,egg-recovery-factor,hard,True,within tolerance,False,,18335,105664,0,5
+Qwen3.8-27B-FP8,H1-map,egg_waterflood,,11,11,egg-mass-conserved,hard,False,expected 'yes',False,,20086,116127,0,5
+Qwen3.8-27B-FP8,H1-map,norne_field,,1,7,norne-field-oil-rate-final,easy,True,within tolerance,False,,14421,64501,0,4
+Qwen3.8-27B-FP8,H1-map,norne_field,,2,7,norne-top-oil-producer,medium,True,match,False,,15550,45264,0,2
+Qwen3.8-27B-FP8,H1-map,norne_field,,3,7,norne-peak-field-oil-rate,medium,True,within tolerance,False,,16119,31901,0,1
+Qwen3.8-27B-FP8,H1-map,norne_field,,4,7,norne-water-injected,medium,True,within tolerance,False,,17587,50883,0,2
+Qwen3.8-27B-FP8,H1-map,norne_field,,5,7,norne-field-water-cut-final,hard,False,expected 64.7638 %,False,,18182,36000,0,1
+Qwen3.8-27B-FP8,H1-map,norne_field,,6,7,norne-pressure-change,hard,True,within tolerance,False,,19634,113665,0,5
+Qwen3.8-27B-FP8,H1-map,norne_field,,7,7,norne-active-wells-final,hard,True,within tolerance,False,,22321,83543,0,3
+Qwen3.8-27B-FP8,H1-map,spe9_blackoil,,1,7,spe9-field-oil-rate-final,easy,True,within tolerance,False,,16711,100701,0,9
+Qwen3.8-27B-FP8,H1-map,spe9_blackoil,,2,7,spe9-injector-bhp-final,easy,True,within tolerance,False,,17235,34296,0,1
+Qwen3.8-27B-FP8,H1-map,spe9_blackoil,,3,7,spe9-cumulative-gas,medium,True,within tolerance,False,,19574,92926,0,4
+Qwen3.8-27B-FP8,H1-map,spe9_blackoil,,4,7,spe9-field-gor-final,medium,True,within tolerance,False,,20184,40108,0,1
+Qwen3.8-27B-FP8,H1-map,spe9_blackoil,,5,7,spe9-pressure-decline,medium,True,within tolerance,False,,21130,83123,0,3
+Qwen3.8-27B-FP8,H1-map,spe9_blackoil,,6,7,spe9-producers-on-bhp-final,hard,True,within tolerance,False,,22112,65438,0,2
+Qwen3.8-27B-FP8,H1-map,spe9_blackoil,,7,7,spe9-gor-doubling-time,hard,True,within tolerance,False,,22879,45220,0,1
+Qwen3.8-27B-FP8,H1-map,co2_ensemble,,1,4,ens-scenarios-within-pressure-limit,hard,False,expected 8 1,False,,16170,110857,0,7
+Qwen3.8-27B-FP8,H1-map,co2_ensemble,,2,4,ens-most-stored-within-pressure-limit,hard,True,match,False,,22496,60333,0,2
+Qwen3.8-27B-FP8,H1-map,co2_ensemble,,3,4,ens-most-leakage-scenario,hard,True,match,False,,23833,46844,0,1
+Qwen3.8-27B-FP8,H1-map,co2_ensemble,,4,4,ens-rate-effect-on-leakage,hard,True,within tolerance,False,,24902,49447,0,1
+Qwen3.8-27B-FP8,H1-map,co2_scale_large,,1,8,scale-large-co2-bhp-end-of-injection,easy,True,within tolerance,False,,13489,37098,0,2
+Qwen3.8-27B-FP8,H1-map,co2_scale_large,,2,8,scale-large-co2-total-injected,easy,True,within tolerance,False,,14030,27751,0,1
+Qwen3.8-27B-FP8,H1-map,co2_scale_large,,3,8,scale-large-co2-max-gas-saturation-end-of-injection,easy,True,within tolerance,False,,14696,28933,0,1
+Qwen3.8-27B-FP8,H1-map,co2_scale_large,,4,8,scale-large-co2-dissolved-fraction-end-of-injection,medium,True,within tolerance,False,,15072,29948,0,1
+Qwen3.8-27B-FP8,H1-map,co2_scale_large,,5,8,scale-large-co2-peak-pressure-rise-during-injection,medium,False,expected 0.355578 bar,False,,16880,79833,0,4
+Qwen3.8-27B-FP8,H1-map,co2_scale_large,,6,8,scale-large-co2-mass-in-upper-layer-end-of-injection,medium,True,within tolerance,False,,26812,256475,0,11
+Qwen3.8-27B-FP8,H1-map,co2_scale_large,,7,8,scale-large-co2-leakage-fraction-final,hard,True,within tolerance,False,,27310,54400,0,1
+Qwen3.8-27B-FP8,H1-map,co2_scale_large,,8,8,scale-large-co2-leakage-onset,hard,False,expected 41 yr,False,,27830,55323,0,1
+Qwen3.8-27B-FP8,H1-map,co2_storage,,1,11,co2-bhp-end-of-injection,easy,True,within tolerance,False,,13684,76932,0,5
+Qwen3.8-27B-FP8,H1-map,co2_storage,,2,11,co2-total-injected,easy,True,within tolerance,False,,14576,57250,0,3
+Qwen3.8-27B-FP8,H1-map,co2_storage,,3,11,co2-injection-rate,easy,True,within tolerance,False,,15005,29780,0,1
+Qwen3.8-27B-FP8,H1-map,co2_storage,,4,11,co2-max-gas-saturation-end-of-injection,easy,True,within tolerance,False,,16216,63156,0,3
+Qwen3.8-27B-FP8,H1-map,co2_storage,,5,11,co2-dissolved-fraction-end-of-injection,medium,True,within tolerance,False,,16590,32985,0,1
+Qwen3.8-27B-FP8,H1-map,co2_storage,,6,11,co2-residual-fraction-final,medium,True,within tolerance,False,,16972,33731,0,1
+Qwen3.8-27B-FP8,H1-map,co2_storage,,7,11,co2-mobile-fraction-final,medium,True,within tolerance,False,,17359,51743,0,2
+Qwen3.8-27B-FP8,H1-map,co2_storage,,8,11,co2-peak-pressure-rise-during-injection,medium,True,within tolerance,False,,18021,35588,0,1
+Qwen3.8-27B-FP8,H1-map,co2_storage,,9,11,co2-mass-in-upper-layer-end-of-injection,medium,False,expected 412.269 t,False,,27680,384667,0,17
+Qwen3.8-27B-FP8,H1-map,co2_storage,,10,11,co2-leakage-fraction-final,hard,True,within tolerance,False,,28227,56187,0,1
+Qwen3.8-27B-FP8,H1-map,co2_storage,,11,11,co2-leakage-onset,hard,True,within tolerance,False,,28801,57222,0,1
+Qwen3.8-27B-FP8,H1-map,egg_waterflood,,1,11,egg-number-of-wells,easy,True,within tolerance,False,,12170,23008,0,1
+Qwen3.8-27B-FP8,H1-map,egg_waterflood,,2,11,egg-prod2-final-water-cut,easy,True,within tolerance,False,,13075,51011,0,3
+Qwen3.8-27B-FP8,H1-map,egg_waterflood,,3,11,egg-max-injector-bhp,easy,True,within tolerance,False,,13347,26566,0,1
+Qwen3.8-27B-FP8,H1-map,egg_waterflood,,4,11,egg-field-oil-rate-final,easy,True,within tolerance,False,,13653,27141,0,1
+Qwen3.8-27B-FP8,H1-map,egg_waterflood,,5,11,egg-first-breakthrough-well,medium,True,match,False,,14213,28014,0,1
+Qwen3.8-27B-FP8,H1-map,egg_waterflood,,6,11,egg-first-breakthrough-time,medium,True,within tolerance,False,,14601,43497,0,2
+Qwen3.8-27B-FP8,H1-map,egg_waterflood,,7,11,egg-cumulative-oil,medium,True,within tolerance,False,,16471,62832,0,3
+Qwen3.8-27B-FP8,H1-map,egg_waterflood,,8,11,egg-top-oil-producer,medium,True,match,False,,17120,50686,0,2
+Qwen3.8-27B-FP8,H1-map,egg_waterflood,,9,11,egg-average-pressure-final,medium,True,within tolerance,False,,17715,52551,0,2
+Qwen3.8-27B-FP8,H1-map,egg_waterflood,,10,11,egg-recovery-factor,hard,True,within tolerance,False,,18687,109750,0,5
+Qwen3.8-27B-FP8,H1-map,egg_waterflood,,11,11,egg-mass-conserved,hard,True,match,False,,19487,38393,0,1
+Qwen3.8-27B-FP8,H1-map,norne_field,,1,7,norne-field-oil-rate-final,easy,True,within tolerance,False,,14543,78466,0,5
+Qwen3.8-27B-FP8,H1-map,norne_field,,2,7,norne-top-oil-producer,medium,True,match,False,,16362,31255,0,1
+Qwen3.8-27B-FP8,H1-map,norne_field,,3,7,norne-peak-field-oil-rate,medium,True,within tolerance,False,,18031,69660,0,3
+Qwen3.8-27B-FP8,H1-map,norne_field,,4,7,norne-water-injected,medium,True,within tolerance,False,,21683,61407,0,2
+Qwen3.8-27B-FP8,H1-map,norne_field,,5,7,norne-field-water-cut-final,hard,True,within tolerance,False,,27048,173122,0,6
+Qwen3.8-27B-FP8,H1-map,norne_field,,6,7,norne-pressure-change,hard,True,within tolerance,False,,28664,139746,0,4
+Qwen3.8-27B-FP8,H1-map,norne_field,,7,7,norne-active-wells-final,hard,True,within tolerance,False,,30160,88771,0,2
+Qwen3.8-27B-FP8,H1-map,spe9_blackoil,,1,7,spe9-field-oil-rate-final,easy,True,within tolerance,False,,18799,140166,0,10
+Qwen3.8-27B-FP8,H1-map,spe9_blackoil,,2,7,spe9-injector-bhp-final,easy,True,within tolerance,False,,19364,38545,0,1
+Qwen3.8-27B-FP8,H1-map,spe9_blackoil,,3,7,spe9-cumulative-gas,medium,True,within tolerance,False,,22463,125782,0,5
+Qwen3.8-27B-FP8,H1-map,spe9_blackoil,,4,7,spe9-field-gor-final,medium,True,within tolerance,False,,23055,45816,0,1
+Qwen3.8-27B-FP8,H1-map,spe9_blackoil,,5,7,spe9-pressure-decline,medium,True,within tolerance,False,,23997,94693,0,3
+Qwen3.8-27B-FP8,H1-map,spe9_blackoil,,6,7,spe9-producers-on-bhp-final,hard,True,within tolerance,False,,24591,48816,0,1
+Qwen3.8-27B-FP8,H1-map,spe9_blackoil,,7,7,spe9-gor-doubling-time,hard,True,within tolerance,False,,25224,50061,0,1
+Qwen3.8-27B-FP8-instant,H1,co2_ensemble,,1,4,ens-scenarios-within-pressure-limit,hard,True,within tolerance,False,,15435,117249,0,8
+Qwen3.8-27B-FP8-instant,H1,co2_ensemble,,2,4,ens-most-stored-within-pressure-limit,hard,True,match,False,,18650,86613,0,4
+Qwen3.8-27B-FP8-instant,H1,co2_ensemble,,3,4,ens-most-leakage-scenario,hard,True,match,False,,20890,79490,0,3
+Qwen3.8-27B-FP8-instant,H1,co2_ensemble,,4,4,ens-rate-effect-on-leakage,hard,True,within tolerance,False,,22421,65984,0,2
+Qwen3.8-27B-FP8-instant,H1,co2_scale_large,,1,8,scale-large-co2-bhp-end-of-injection,easy,True,within tolerance,False,,14146,83403,0,6
+Qwen3.8-27B-FP8-instant,H1,co2_scale_large,,2,8,scale-large-co2-total-injected,easy,True,within tolerance,False,,16978,128307,0,7
+Qwen3.8-27B-FP8-instant,H1,co2_scale_large,,3,8,scale-large-co2-max-gas-saturation-end-of-injection,easy,True,within tolerance,False,,99979,2025931,0,28
+Qwen3.8-27B-FP8-instant,H1,co2_scale_large,,4,8,scale-large-co2-dissolved-fraction-end-of-injection,medium,True,within tolerance,False,,101016,201352,0,1
+Qwen3.8-27B-FP8-instant,H1,co2_scale_large,,5,8,scale-large-co2-peak-pressure-rise-during-injection,medium,True,within tolerance,False,,102851,306455,0,2
+Qwen3.8-27B-FP8-instant,H1,co2_scale_large,,6,8,scale-large-co2-mass-in-upper-layer-end-of-injection,medium,True,within tolerance,False,,103125,241468,0,3
+Qwen3.8-27B-FP8-instant,H1,co2_scale_large,,7,8,scale-large-co2-leakage-fraction-final,hard,True,within tolerance,False,,47761,94804,0,1
+Qwen3.8-27B-FP8-instant,H1,co2_scale_large,,8,8,scale-large-co2-leakage-onset,hard,True,within tolerance,False,,48584,96660,0,1
+Qwen3.8-27B-FP8-instant,H1,co2_storage,,1,11,co2-bhp-end-of-injection,easy,True,within tolerance,False,,12703,93412,0,7
+Qwen3.8-27B-FP8-instant,H1,co2_storage,,2,11,co2-total-injected,easy,False,expected 538.65 t,False,,13490,39731,0,2
+Qwen3.8-27B-FP8-instant,H1,co2_storage,,3,11,co2-injection-rate,easy,True,within tolerance,False,,13840,27584,0,1
+Qwen3.8-27B-FP8-instant,H1,co2_storage,,4,11,co2-max-gas-saturation-end-of-injection,easy,True,within tolerance,False,,15962,118575,0,7
+Qwen3.8-27B-FP8-instant,H1,co2_storage,,5,11,co2-dissolved-fraction-end-of-injection,medium,True,within tolerance,False,,35438,707889,0,28
+Qwen3.8-27B-FP8-instant,H1,co2_storage,,6,11,co2-residual-fraction-final,medium,False,expected 16.8633 %,False,,43358,632322,0,15
+Qwen3.8-27B-FP8-instant,H1,co2_storage,,7,11,co2-mobile-fraction-final,medium,False,expected 51.9952 %,False,,43571,43571,0,0
+Qwen3.8-27B-FP8-instant,H1,co2_storage,,8,11,co2-peak-pressure-rise-during-injection,medium,False,expected 0.332228 bar,False,,44877,177439,0,3
+Qwen3.8-27B-FP8-instant,H1,co2_storage,,9,11,co2-mass-in-upper-layer-end-of-injection,medium,False,expected 412.269 t,False,,47127,230764,0,4
+Qwen3.8-27B-FP8-instant,H1,co2_storage,,10,11,co2-leakage-fraction-final,hard,True,within tolerance,False,,48745,192051,0,3
+Qwen3.8-27B-FP8-instant,H1,co2_storage,,11,11,co2-leakage-onset,hard,True,within tolerance,False,,50655,199383,0,3
+Qwen3.8-27B-FP8-instant,H1,egg_waterflood,,1,11,egg-number-of-wells,easy,True,within tolerance,False,,47571,113935,0,6
+Qwen3.8-27B-FP8-instant,H1,egg_waterflood,,2,11,egg-prod2-final-water-cut,easy,True,within tolerance,False,,47919,95702,0,1
+Qwen3.8-27B-FP8-instant,H1,egg_waterflood,,3,11,egg-max-injector-bhp,easy,True,within tolerance,False,,48445,144759,0,2
+Qwen3.8-27B-FP8-instant,H1,egg_waterflood,,4,11,egg-field-oil-rate-final,easy,True,within tolerance,False,,50808,298941,0,5
+Qwen3.8-27B-FP8-instant,H1,egg_waterflood,,5,11,egg-first-breakthrough-well,medium,True,match,False,,51516,102591,0,1
+Qwen3.8-27B-FP8-instant,H1,egg_waterflood,,6,11,egg-first-breakthrough-time,medium,True,within tolerance,False,,51663,51663,0,0
+Qwen3.8-27B-FP8-instant,H1,egg_waterflood,,7,11,egg-cumulative-oil,medium,True,within tolerance,False,,53243,210258,0,3
+Qwen3.8-27B-FP8-instant,H1,egg_waterflood,,8,11,egg-top-oil-producer,medium,True,match,False,,53464,53464,0,0
+Qwen3.8-27B-FP8-instant,H1,egg_waterflood,,9,11,egg-average-pressure-final,medium,True,within tolerance,False,,54540,323997,0,5
+Qwen3.8-27B-FP8-instant,H1,egg_waterflood,,10,11,egg-recovery-factor,hard,True,within tolerance,False,,55735,331020,0,5
+Qwen3.8-27B-FP8-instant,H1,egg_waterflood,,11,11,egg-mass-conserved,hard,False,expected 'yes',False,,58630,401061,0,6
+Qwen3.8-27B-FP8-instant,H1,norne_field,,1,7,norne-field-oil-rate-final,easy,True,within tolerance,False,,17042,222007,0,15
+Qwen3.8-27B-FP8-instant,H1,norne_field,,2,7,norne-top-oil-producer,medium,True,match,False,,19043,73694,0,3
+Qwen3.8-27B-FP8-instant,H1,norne_field,,3,7,norne-peak-field-oil-rate,medium,True,within tolerance,False,,19785,39090,0,1
+Qwen3.8-27B-FP8-instant,H1,norne_field,,4,7,norne-water-injected,medium,False,expected 1.02818e+08 m3,False,,21232,82955,0,3
+Qwen3.8-27B-FP8-instant,H1,norne_field,,5,7,norne-field-water-cut-final,hard,False,expected 64.7638 %,False,,21931,43512,0,1
+Qwen3.8-27B-FP8-instant,H1,norne_field,,6,7,norne-pressure-change,hard,True,within tolerance,False,,23038,90198,0,3
+Qwen3.8-27B-FP8-instant,H1,norne_field,,7,7,norne-active-wells-final,hard,True,within tolerance,False,,24147,71296,0,2
+Qwen3.8-27B-FP8-instant,H1,spe9_blackoil,,1,7,spe9-field-oil-rate-final,easy,True,within tolerance,False,,15898,136958,0,9
+Qwen3.8-27B-FP8-instant,H1,spe9_blackoil,,2,7,spe9-injector-bhp-final,easy,True,within tolerance,False,,16662,49291,0,2
+Qwen3.8-27B-FP8-instant,H1,spe9_blackoil,,3,7,spe9-cumulative-gas,medium,True,within tolerance,False,,17548,51674,0,2
+Qwen3.8-27B-FP8-instant,H1,spe9_blackoil,,4,7,spe9-field-gor-final,medium,True,within tolerance,False,,18000,35738,0,1
+Qwen3.8-27B-FP8-instant,H1,spe9_blackoil,,5,7,spe9-pressure-decline,medium,True,within tolerance,False,,19009,74390,0,3
+Qwen3.8-27B-FP8-instant,H1,spe9_blackoil,,6,7,spe9-producers-on-bhp-final,hard,True,within tolerance,False,,19776,58474,0,2
+Qwen3.8-27B-FP8-instant,H1,spe9_blackoil,,7,7,spe9-gor-doubling-time,hard,True,within tolerance,False,,20323,40263,0,1
+Qwen3.8-27B-FP8-instant,H1,co2_ensemble,,1,4,ens-scenarios-within-pressure-limit,hard,False,expected 8 1,False,,21924,325704,0,19
+Qwen3.8-27B-FP8-instant,H1,co2_ensemble,,2,4,ens-most-stored-within-pressure-limit,hard,False,expected 'scenario_07',False,,28016,223653,0,8
+Qwen3.8-27B-FP8-instant,H1,co2_ensemble,,3,4,ens-most-leakage-scenario,hard,True,match,False,,31804,210632,0,6
+Qwen3.8-27B-FP8-instant,H1,co2_ensemble,,4,4,ens-rate-effect-on-leakage,hard,False,unusable value or unit: unknown unit 'percentage_points',False,,34616,167871,0,4
+Qwen3.8-27B-FP8-instant,H1,co2_scale_large,,1,8,scale-large-co2-bhp-end-of-injection,easy,True,within tolerance,False,,12138,45190,0,3
+Qwen3.8-27B-FP8-instant,H1,co2_scale_large,,2,8,scale-large-co2-total-injected,easy,True,within tolerance,False,,16311,157065,0,10
+Qwen3.8-27B-FP8-instant,H1,co2_scale_large,,3,8,scale-large-co2-max-gas-saturation-end-of-injection,easy,True,within tolerance,False,,17531,68236,0,3
+Qwen3.8-27B-FP8-instant,H1,co2_scale_large,,4,8,scale-large-co2-dissolved-fraction-end-of-injection,medium,True,within tolerance,False,,35115,559429,0,20
+Qwen3.8-27B-FP8-instant,H1,co2_scale_large,,5,8,scale-large-co2-peak-pressure-rise-during-injection,medium,False,expected 0.355578 bar,False,,42364,466433,0,11
+Qwen3.8-27B-FP8-instant,H1,co2_scale_large,,6,8,scale-large-co2-mass-in-upper-layer-end-of-injection,medium,True,within tolerance,False,,44251,173914,0,3
+Qwen3.8-27B-FP8-instant,H1,co2_scale_large,,7,8,scale-large-co2-leakage-fraction-final,hard,True,within tolerance,False,,46056,181003,0,3
+Qwen3.8-27B-FP8-instant,H1,co2_scale_large,,8,8,scale-large-co2-leakage-onset,hard,True,within tolerance,False,,48013,141573,0,2
+Qwen3.8-27B-FP8-instant,H1,co2_storage,,1,11,co2-bhp-end-of-injection,easy,True,within tolerance,False,,13244,108200,0,8
+Qwen3.8-27B-FP8-instant,H1,co2_storage,,2,11,co2-total-injected,easy,True,within tolerance,False,,14773,42903,0,2
+Qwen3.8-27B-FP8-instant,H1,co2_storage,,3,11,co2-injection-rate,easy,True,within tolerance,False,,15189,15189,0,0
+Qwen3.8-27B-FP8-instant,H1,co2_storage,,4,11,co2-max-gas-saturation-end-of-injection,easy,True,within tolerance,False,,16534,79752,0,4
+Qwen3.8-27B-FP8-instant,H1,co2_storage,,5,11,co2-dissolved-fraction-end-of-injection,medium,True,within tolerance,False,,17324,68442,0,3
+Qwen3.8-27B-FP8-instant,H1,co2_storage,,6,11,co2-residual-fraction-final,medium,True,within tolerance,False,,17927,53176,0,2
+Qwen3.8-27B-FP8-instant,H1,co2_storage,,7,11,co2-mobile-fraction-final,medium,True,within tolerance,False,,18436,54870,0,2
+Qwen3.8-27B-FP8-instant,H1,co2_storage,,8,11,co2-peak-pressure-rise-during-injection,medium,True,within tolerance,False,,19627,96084,0,4
+Qwen3.8-27B-FP8-instant,H1,co2_storage,,9,11,co2-mass-in-upper-layer-end-of-injection,medium,False,expected 412.269 t,False,,21221,143423,0,6
+Qwen3.8-27B-FP8-instant,H1,co2_storage,,10,11,co2-leakage-fraction-final,hard,True,within tolerance,False,,21857,65140,0,2
+Qwen3.8-27B-FP8-instant,H1,co2_storage,,11,11,co2-leakage-onset,hard,True,within tolerance,False,,22573,67046,0,2
+Qwen3.8-27B-FP8-instant,H1,egg_waterflood,,1,11,egg-number-of-wells,easy,True,within tolerance,False,,12400,46198,0,3
+Qwen3.8-27B-FP8-instant,H1,egg_waterflood,,2,11,egg-prod2-final-water-cut,easy,True,within tolerance,False,,14916,56688,0,3
+Qwen3.8-27B-FP8-instant,H1,egg_waterflood,,3,11,egg-max-injector-bhp,easy,True,within tolerance,False,,16647,63244,0,3
+Qwen3.8-27B-FP8-instant,H1,egg_waterflood,,4,11,egg-field-oil-rate-final,easy,True,within tolerance,False,,17270,34099,0,1
+Qwen3.8-27B-FP8-instant,H1,egg_waterflood,,5,11,egg-first-breakthrough-well,medium,True,match,False,,17938,35428,0,1
+Qwen3.8-27B-FP8-instant,H1,egg_waterflood,,6,11,egg-first-breakthrough-time,medium,True,within tolerance,False,,18095,18095,0,0
+Qwen3.8-27B-FP8-instant,H1,egg_waterflood,,7,11,egg-cumulative-oil,medium,True,within tolerance,False,,20464,154344,0,7
+Qwen3.8-27B-FP8-instant,H1,egg_waterflood,,8,11,egg-top-oil-producer,medium,True,match,False,,20734,20734,0,0
+Qwen3.8-27B-FP8-instant,H1,egg_waterflood,,9,11,egg-average-pressure-final,medium,True,within tolerance,False,,21601,84981,0,3
+Qwen3.8-27B-FP8-instant,H1,egg_waterflood,,10,11,egg-recovery-factor,hard,True,within tolerance,False,,22151,43982,0,1
+Qwen3.8-27B-FP8-instant,H1,egg_waterflood,,11,11,egg-mass-conserved,hard,True,match,False,,23583,46008,0,1
+Qwen3.8-27B-FP8-instant,H1,norne_field,,1,7,norne-field-oil-rate-final,easy,True,within tolerance,False,,14962,160272,0,12
+Qwen3.8-27B-FP8-instant,H1,norne_field,,2,7,norne-top-oil-producer,medium,True,match,False,,18334,82372,0,4
+Qwen3.8-27B-FP8-instant,H1,norne_field,,3,7,norne-peak-field-oil-rate,medium,True,within tolerance,False,,19102,37630,0,1
+Qwen3.8-27B-FP8-instant,H1,norne_field,,4,7,norne-water-injected,medium,True,within tolerance,False,,20450,59955,0,2
+Qwen3.8-27B-FP8-instant,H1,norne_field,,5,7,norne-field-water-cut-final,hard,True,within tolerance,False,,21041,41733,0,1
+Qwen3.8-27B-FP8-instant,H1,norne_field,,6,7,norne-pressure-change,hard,True,within tolerance,False,,23296,178081,0,7
+Qwen3.8-27B-FP8-instant,H1,norne_field,,7,7,norne-active-wells-final,hard,True,within tolerance,False,,25636,73659,0,2
+Qwen3.8-27B-FP8-instant,H1,spe9_blackoil,,1,7,spe9-field-oil-rate-final,easy,True,within tolerance,False,,13054,70663,0,5
+Qwen3.8-27B-FP8-instant,H1,spe9_blackoil,,2,7,spe9-injector-bhp-final,easy,True,within tolerance,False,,13560,26842,0,1
+Qwen3.8-27B-FP8-instant,H1,spe9_blackoil,,3,7,spe9-cumulative-gas,medium,True,within tolerance,False,,15576,73157,0,4
+Qwen3.8-27B-FP8-instant,H1,spe9_blackoil,,4,7,spe9-field-gor-final,medium,True,within tolerance,False,,15972,31767,0,1
+Qwen3.8-27B-FP8-instant,H1,spe9_blackoil,,5,7,spe9-pressure-decline,medium,True,within tolerance,False,,17955,136242,0,7
+Qwen3.8-27B-FP8-instant,H1,spe9_blackoil,,6,7,spe9-producers-on-bhp-final,hard,True,within tolerance,False,,18705,55377,0,2
+Qwen3.8-27B-FP8-instant,H1,spe9_blackoil,,7,7,spe9-gor-doubling-time,hard,True,within tolerance,False,,19901,58475,0,2
+Qwen3.8-27B-FP8-instant,H2,co2_ensemble,,1,4,ens-scenarios-within-pressure-limit,hard,True,within tolerance,False,,16787,130865,0,8
+Qwen3.8-27B-FP8-instant,H2,co2_ensemble,,2,4,ens-most-stored-within-pressure-limit,hard,True,match,False,,17922,35225,0,1
+Qwen3.8-27B-FP8-instant,H2,co2_ensemble,,3,4,ens-most-leakage-scenario,hard,True,match,False,,18937,37192,0,1
+Qwen3.8-27B-FP8-instant,H2,co2_ensemble,,4,4,ens-rate-effect-on-leakage,hard,False,expected 22.2626 percentage_point,False,,19700,39001,0,1
+Qwen3.8-27B-FP8-instant,H2,co2_scale_large,,1,8,scale-large-co2-bhp-end-of-injection,easy,True,within tolerance,False,,18290,286250,0,18
+Qwen3.8-27B-FP8-instant,H2,co2_scale_large,,2,8,scale-large-co2-total-injected,easy,True,within tolerance,False,,19289,56763,0,2
+Qwen3.8-27B-FP8-instant,H2,co2_scale_large,,3,8,scale-large-co2-max-gas-saturation-end-of-injection,easy,True,within tolerance,False,,26520,348009,0,14
+Qwen3.8-27B-FP8-instant,H2,co2_scale_large,,4,8,scale-large-co2-dissolved-fraction-end-of-injection,medium,True,within tolerance,False,,27158,53921,0,1
+Qwen3.8-27B-FP8-instant,H2,co2_scale_large,,5,8,scale-large-co2-peak-pressure-rise-during-injection,medium,False,expected 0.355578 bar,False,,29927,172471,0,5
+Qwen3.8-27B-FP8-instant,H2,co2_scale_large,,6,8,scale-large-co2-mass-in-upper-layer-end-of-injection,medium,True,within tolerance,False,,43419,694470,0,19
+Qwen3.8-27B-FP8-instant,H2,co2_scale_large,,7,8,scale-large-co2-leakage-fraction-final,hard,True,within tolerance,False,,44152,87879,0,1
+Qwen3.8-27B-FP8-instant,H2,co2_scale_large,,8,8,scale-large-co2-leakage-onset,hard,True,within tolerance,False,,45074,89484,0,1
+Qwen3.8-27B-FP8-instant,H2,co2_storage,,1,11,co2-bhp-end-of-injection,easy,True,within tolerance,False,,20596,84956,0,5
+Qwen3.8-27B-FP8-instant,H2,co2_storage,,2,11,co2-total-injected,easy,True,within tolerance,False,,21460,42388,0,1
+Qwen3.8-27B-FP8-instant,H2,co2_storage,,3,11,co2-injection-rate,easy,True,within tolerance,False,,22068,43699,0,1
+Qwen3.8-27B-FP8-instant,H2,co2_storage,,4,11,co2-max-gas-saturation-end-of-injection,easy,True,within tolerance,False,,24356,93646,0,3
+Qwen3.8-27B-FP8-instant,H2,co2_storage,,5,11,co2-dissolved-fraction-end-of-injection,medium,True,within tolerance,False,,25087,49635,0,1
+Qwen3.8-27B-FP8-instant,H2,co2_storage,,6,11,co2-residual-fraction-final,medium,True,within tolerance,False,,25708,51036,0,1
+Qwen3.8-27B-FP8-instant,H2,co2_storage,,7,11,co2-mobile-fraction-final,medium,True,within tolerance,False,,26191,52139,0,1
+Qwen3.8-27B-FP8-instant,H2,co2_storage,,8,11,co2-peak-pressure-rise-during-injection,medium,True,within tolerance,False,,29194,167122,0,5
+Qwen3.8-27B-FP8-instant,H2,co2_storage,,9,11,co2-mass-in-upper-layer-end-of-injection,medium,False,expected 412.269 t,False,,48556,630356,0,14
+Qwen3.8-27B-FP8-instant,H2,co2_storage,,10,11,co2-leakage-fraction-final,hard,True,within tolerance,False,,49228,98123,0,1
+Qwen3.8-27B-FP8-instant,H2,co2_storage,,11,11,co2-leakage-onset,hard,True,within tolerance,False,,50115,99558,0,1
+Qwen3.8-27B-FP8-instant,H2,egg_waterflood,,1,11,egg-number-of-wells,easy,True,within tolerance,False,,12299,23266,0,1
+Qwen3.8-27B-FP8-instant,H2,egg_waterflood,,2,11,egg-prod2-final-water-cut,easy,True,within tolerance,False,,12797,25284,0,1
+Qwen3.8-27B-FP8-instant,H2,egg_waterflood,,3,11,egg-max-injector-bhp,easy,True,within tolerance,False,,15871,100876,0,6
+Qwen3.8-27B-FP8-instant,H2,egg_waterflood,,4,11,egg-field-oil-rate-final,easy,True,within tolerance,False,,16888,49667,0,2
+Qwen3.8-27B-FP8-instant,H2,egg_waterflood,,5,11,egg-first-breakthrough-well,medium,True,match,False,,17680,52103,0,2
+Qwen3.8-27B-FP8-instant,H2,egg_waterflood,,6,11,egg-first-breakthrough-time,medium,True,within tolerance,False,,17854,17854,0,0
+Qwen3.8-27B-FP8-instant,H2,egg_waterflood,,7,11,egg-cumulative-oil,medium,True,within tolerance,False,,21283,157383,0,7
+Qwen3.8-27B-FP8-instant,H2,egg_waterflood,,8,11,egg-top-oil-producer,medium,True,match,False,,21540,21540,0,0
+Qwen3.8-27B-FP8-instant,H2,egg_waterflood,,9,11,egg-average-pressure-final,medium,True,within tolerance,False,,21892,43615,0,1
+Qwen3.8-27B-FP8-instant,H2,egg_waterflood,,10,11,egg-recovery-factor,hard,True,within tolerance,False,,22868,112570,0,4
+Qwen3.8-27B-FP8-instant,H2,egg_waterflood,,11,11,egg-mass-conserved,hard,True,match,False,,25520,97856,0,3
+Qwen3.8-27B-FP8-instant,H2,norne_field,,1,7,norne-field-oil-rate-final,easy,True,within tolerance,False,,15239,124421,0,8
+Qwen3.8-27B-FP8-instant,H2,norne_field,,2,7,norne-top-oil-producer,medium,True,match,False,,17415,98003,0,5
+Qwen3.8-27B-FP8-instant,H2,norne_field,,3,7,norne-peak-field-oil-rate,medium,True,within tolerance,False,,17863,35511,0,1
+Qwen3.8-27B-FP8-instant,H2,norne_field,,4,7,norne-water-injected,medium,False,expected 1.02818e+08 m3,False,,18785,36820,0,1
+Qwen3.8-27B-FP8-instant,H2,norne_field,,5,7,norne-field-water-cut-final,hard,False,expected 64.7638 %,False,,19565,38699,0,1
+Qwen3.8-27B-FP8-instant,H2,norne_field,,6,7,norne-pressure-change,hard,True,within tolerance,False,,21970,104361,0,4
+Qwen3.8-27B-FP8-instant,H2,norne_field,,7,7,norne-active-wells-final,hard,True,within tolerance,False,,22825,45125,0,1
+Qwen3.8-27B-FP8-instant,H2,spe9_blackoil,,1,7,spe9-field-oil-rate-final,easy,True,within tolerance,False,,23776,187823,0,10
+Qwen3.8-27B-FP8-instant,H2,spe9_blackoil,,2,7,spe9-injector-bhp-final,easy,True,within tolerance,False,,24364,48427,0,1
+Qwen3.8-27B-FP8-instant,H2,spe9_blackoil,,3,7,spe9-cumulative-gas,medium,True,within tolerance,False,,30276,274322,0,9
+Qwen3.8-27B-FP8-instant,H2,spe9_blackoil,,4,7,spe9-field-gor-final,medium,True,within tolerance,False,,30494,30494,0,0
+Qwen3.8-27B-FP8-instant,H2,spe9_blackoil,,5,7,spe9-pressure-decline,medium,True,within tolerance,False,,30997,61729,0,1
+Qwen3.8-27B-FP8-instant,H2,spe9_blackoil,,6,7,spe9-producers-on-bhp-final,hard,True,within tolerance,False,,31546,94130,0,2
+Qwen3.8-27B-FP8-instant,H2,spe9_blackoil,,7,7,spe9-gor-doubling-time,hard,True,within tolerance,False,,32206,63915,0,1
+Qwen3.8-27B-FP8-instant,H2,co2_ensemble,,1,4,ens-scenarios-within-pressure-limit,hard,True,within tolerance,False,,17657,178169,0,11
+Qwen3.8-27B-FP8-instant,H2,co2_ensemble,,2,4,ens-most-stored-within-pressure-limit,hard,True,match,False,,18798,37052,0,1
+Qwen3.8-27B-FP8-instant,H2,co2_ensemble,,3,4,ens-most-leakage-scenario,hard,True,match,False,,25511,201069,0,9
+Qwen3.8-27B-FP8-instant,H2,co2_ensemble,,4,4,ens-rate-effect-on-leakage,hard,True,within tolerance,False,,26599,52858,0,1
+Qwen3.8-27B-FP8-instant,H2,co2_scale_large,,1,8,scale-large-co2-bhp-end-of-injection,easy,True,within tolerance,False,,14073,38853,0,3
+Qwen3.8-27B-FP8-instant,H2,co2_scale_large,,2,8,scale-large-co2-total-injected,easy,True,within tolerance,False,,14659,28939,0,1
+Qwen3.8-27B-FP8-instant,H2,co2_scale_large,,3,8,scale-large-co2-max-gas-saturation-end-of-injection,easy,True,within tolerance,False,,15387,45365,0,2
+Qwen3.8-27B-FP8-instant,H2,co2_scale_large,,4,8,scale-large-co2-dissolved-fraction-end-of-injection,medium,True,within tolerance,False,,15793,31339,0,1
+Qwen3.8-27B-FP8-instant,H2,co2_scale_large,,5,8,scale-large-co2-peak-pressure-rise-during-injection,medium,True,within tolerance,False,,34418,946173,0,35
+Qwen3.8-27B-FP8-instant,H2,co2_scale_large,,6,8,scale-large-co2-mass-in-upper-layer-end-of-injection,medium,False,expected 427.324 t,False,,43276,582347,0,14
+Qwen3.8-27B-FP8-instant,H2,co2_scale_large,,7,8,scale-large-co2-leakage-fraction-final,hard,True,within tolerance,False,,43791,87322,0,1
+Qwen3.8-27B-FP8-instant,H2,co2_scale_large,,8,8,scale-large-co2-leakage-onset,hard,True,within tolerance,False,,44156,88094,0,1
+Qwen3.8-27B-FP8-instant,H2,co2_storage,,1,11,co2-bhp-end-of-injection,easy,True,within tolerance,False,,14371,65867,0,4
+Qwen3.8-27B-FP8-instant,H2,co2_storage,,2,11,co2-total-injected,easy,True,within tolerance,False,,15180,59500,0,3
+Qwen3.8-27B-FP8-instant,H2,co2_storage,,3,11,co2-injection-rate,easy,True,within tolerance,False,,18598,33922,0,1
+Qwen3.8-27B-FP8-instant,H2,co2_storage,,4,11,co2-max-gas-saturation-end-of-injection,easy,True,within tolerance,False,,22205,182029,0,8
+Qwen3.8-27B-FP8-instant,H2,co2_storage,,5,11,co2-dissolved-fraction-end-of-injection,medium,True,within tolerance,False,,22658,45026,0,1
+Qwen3.8-27B-FP8-instant,H2,co2_storage,,6,11,co2-residual-fraction-final,medium,True,within tolerance,False,,23047,45880,0,1
+Qwen3.8-27B-FP8-instant,H2,co2_storage,,7,11,co2-mobile-fraction-final,medium,True,within tolerance,False,,23392,46593,0,1
+Qwen3.8-27B-FP8-instant,H2,co2_storage,,8,11,co2-peak-pressure-rise-during-injection,medium,True,within tolerance,False,,23900,47453,0,1
+Qwen3.8-27B-FP8-instant,H2,co2_storage,,9,11,co2-mass-in-upper-layer-end-of-injection,medium,False,expected 412.269 t,False,,33477,399316,0,13
+Qwen3.8-27B-FP8-instant,H2,co2_storage,,10,11,co2-leakage-fraction-final,hard,True,within tolerance,False,,34014,67691,0,1
+Qwen3.8-27B-FP8-instant,H2,co2_storage,,11,11,co2-leakage-onset,hard,True,within tolerance,False,,34556,68742,0,1
+Qwen3.8-27B-FP8-instant,H2,egg_waterflood,,1,11,egg-number-of-wells,easy,True,within tolerance,False,,12293,23254,0,1
+Qwen3.8-27B-FP8-instant,H2,egg_waterflood,,2,11,egg-prod2-final-water-cut,easy,True,within tolerance,False,,12729,37757,0,2
+Qwen3.8-27B-FP8-instant,H2,egg_waterflood,,3,11,egg-max-injector-bhp,easy,True,within tolerance,False,,13645,39989,0,2
+Qwen3.8-27B-FP8-instant,H2,egg_waterflood,,4,11,egg-field-oil-rate-final,easy,True,within tolerance,False,,13964,27740,0,1
+Qwen3.8-27B-FP8-instant,H2,egg_waterflood,,5,11,egg-first-breakthrough-well,medium,True,match,False,,14813,43461,0,2
+Qwen3.8-27B-FP8-instant,H2,egg_waterflood,,6,11,egg-first-breakthrough-time,medium,True,within tolerance,False,,14949,14949,0,0
+Qwen3.8-27B-FP8-instant,H2,egg_waterflood,,7,11,egg-cumulative-oil,medium,True,within tolerance,False,,16614,79530,0,4
+Qwen3.8-27B-FP8-instant,H2,egg_waterflood,,8,11,egg-top-oil-producer,medium,True,match,False,,17056,33799,0,1
+Qwen3.8-27B-FP8-instant,H2,egg_waterflood,,9,11,egg-average-pressure-final,medium,True,within tolerance,False,,17337,34536,0,1
+Qwen3.8-27B-FP8-instant,H2,egg_waterflood,,10,11,egg-recovery-factor,hard,True,within tolerance,False,,18128,71312,0,3
+Qwen3.8-27B-FP8-instant,H2,egg_waterflood,,11,11,egg-mass-conserved,hard,False,expected 'yes',False,,21253,139187,0,6
+Qwen3.8-27B-FP8-instant,H2,norne_field,,1,7,norne-field-oil-rate-final,easy,True,within tolerance,False,,14998,54490,0,4
+Qwen3.8-27B-FP8-instant,H2,norne_field,,2,7,norne-top-oil-producer,medium,True,match,False,,16012,31257,0,1
+Qwen3.8-27B-FP8-instant,H2,norne_field,,3,7,norne-peak-field-oil-rate,medium,True,within tolerance,False,,33907,584884,0,26
+Qwen3.8-27B-FP8-instant,H2,norne_field,,4,7,norne-water-injected,medium,True,within tolerance,False,,37047,215995,0,5
+Qwen3.8-27B-FP8-instant,H2,norne_field,,5,7,norne-field-water-cut-final,hard,True,within tolerance,False,,38334,113624,0,2
+Qwen3.8-27B-FP8-instant,H2,norne_field,,6,7,norne-pressure-change,hard,True,within tolerance,False,,39696,195783,0,4
+Qwen3.8-27B-FP8-instant,H2,norne_field,,7,7,norne-active-wells-final,hard,True,within tolerance,False,,40733,121083,0,2
+Qwen3.8-27B-FP8-instant,H2,spe9_blackoil,,1,7,spe9-field-oil-rate-final,easy,True,within tolerance,False,,13572,37235,0,2
+Qwen3.8-27B-FP8-instant,H2,spe9_blackoil,,2,7,spe9-injector-bhp-final,easy,True,within tolerance,False,,14112,27985,0,1
+Qwen3.8-27B-FP8-instant,H2,spe9_blackoil,,3,7,spe9-cumulative-gas,medium,True,within tolerance,False,,15939,60934,0,3
+Qwen3.8-27B-FP8-instant,H2,spe9_blackoil,,4,7,spe9-field-gor-final,medium,True,within tolerance,False,,16443,32610,0,1
+Qwen3.8-27B-FP8-instant,H2,spe9_blackoil,,5,7,spe9-pressure-decline,medium,True,within tolerance,False,,17616,102553,0,5
+Qwen3.8-27B-FP8-instant,H2,spe9_blackoil,,6,7,spe9-producers-on-bhp-final,hard,True,within tolerance,False,,18545,36319,0,1
+Qwen3.8-27B-FP8-instant,H2,spe9_blackoil,,7,7,spe9-gor-doubling-time,hard,False,expected 170 day,False,,19805,38531,0,1

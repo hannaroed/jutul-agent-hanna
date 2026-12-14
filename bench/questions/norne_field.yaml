@@ -1,0 +1,51 @@
+# Norne: a real Norwegian Sea oil field (no hysteresis variant), 44431 active
+# cells and 36 wells on the field's historical schedule, 3312 days; wells open
+# and shut over time, with water and alternating gas injection.
+# Answers from bench/oracles/norne_field.jl.
+# Status: DRAFT, not yet reviewed. Tolerances: 1% relative unless set; 2% for
+# time-integrated quantities.
+dataset: norne_field
+context: >-
+  The saved output of a simulation of the Norne field, an oil field in the
+  Norwegian Sea: 44431 active cells and 36 wells (oil producers, water injectors
+  and gas injectors) following the field's historical schedule over 3312 days.
+  Wells open and shut during the field's life.
+questions:
+  - id: norne-field-oil-rate-final
+    tier: easy
+    question: What is the field oil production rate at the end of the simulation, in standard cubic metres per day?
+    answer: {type: quantity, unit: m3/day}
+    tags: {operations: [lookup, sum_wells, unit_conversion], trap: "production rates are negative"}
+  - id: norne-top-oil-producer
+    tier: medium
+    question: Which well produced the most oil over the field's life?
+    answer: {type: choice}
+    tags: {operations: [time_integral, compare_wells], trap: "cumulative, not final or peak rate"}
+  - id: norne-peak-field-oil-rate
+    tier: medium
+    question: What was the field's peak oil production rate, in standard cubic metres per day?
+    answer: {type: quantity, unit: m3/day}
+    tags: {operations: [sum_wells, time_aggregate, unit_conversion], trap: "peak of the field total, not of one well"}
+  - id: norne-water-injected
+    tier: medium
+    question: How much water was injected into the field in total, in standard cubic metres?
+    answer: {type: quantity, unit: m3, tolerance: {rel: 0.02}}
+    tags: {operations: [time_integral, sum_wells], trap: "injection rates are positive; production water is negative"}
+  - id: norne-field-water-cut-final
+    tier: hard
+    question: What is the field water cut at the end of the simulation, in percent?
+    answer: {type: quantity, unit: "%"}
+    tags: {operations: [sum_wells, ratio], trap: "total water over total liquid; shut wells have no water cut"}
+  - id: norne-pressure-change
+    tier: hard
+    question: >-
+      Did injection maintain reservoir pressure? Give the change in the
+      pore-volume-weighted average reservoir pressure from the initial state to
+      the end of the simulation, in bar (positive if it rose).
+    answer: {type: quantity, unit: bar}
+    tags: {operations: [spatial_aggregate, weighted_mean, initial_state, difference], trap: "sign; initial state, not the first saved step"}
+  - id: norne-active-wells-final
+    tier: hard
+    question: How many wells are still open (producing or injecting) at the end of the simulation?
+    answer: {type: quantity, unit: "1", tolerance: {abs: 0}}
+    tags: {operations: [lookup, count], trap: "shut wells stay in the output"}

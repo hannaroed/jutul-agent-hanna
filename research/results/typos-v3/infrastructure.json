@@ -1,0 +1,5 @@
+[
+ {"log": "2026-12-05T06-35-27-00-00_sim-qa_ebhGtn7nXpZftnrbqXwrEF.eval", "id": "egg-mass-conserved", "epoch": 1, "reason": "connection to the model server lost before the first model call"},
+ {"log": "2026-12-05T06-37-15-00-00_sim-qa_nVDajpyPvt8DWxLKpZAjVx.eval", "id": "co2-mobile-fraction-final", "epoch": 2, "reason": "connection to the model server lost before the first model call"},
+ {"log": "2026-12-05T06-52-44-00-00_sim-qa_TUPF5VnM7CgPPhewCo9kW2.eval", "id": "norne-field-oil-rate-final", "epoch": 1, "reason": "connection to the model server lost before the first model call"}
+]

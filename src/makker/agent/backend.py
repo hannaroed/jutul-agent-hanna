@@ -59,6 +59,11 @@ _READ_ONLY_MSG = (
     "workspace, or to change the package itself, `Pkg.develop` it "
     "(makker init --source-path ...) and edit that checkout."
 )
+_PROTECTED_MSG = (
+    "Error: '{path}' is read-only: it belongs to Makker itself or to files this "
+    "session must not change. Read it freely, but write your own files in the "
+    "workspace."
+)
 
 
 class WorkspaceCompositeBackend(CompositeBackend):
@@ -124,7 +129,8 @@ class WorkspaceShellBackend(LocalShellBackend):
         for root in self._readonly_roots:
             for candidate in (target, *target.parents):
                 if candidate == root or (candidate.exists() and os.path.samefile(candidate, root)):
-                    return _READ_ONLY_MSG.format(path=file_path)
+                    message = _READ_ONLY_MSG if root.name == "packages" else _PROTECTED_MSG
+                    return message.format(path=file_path)
         return None
 
     def write(self, file_path: str, content: str) -> WriteResult:

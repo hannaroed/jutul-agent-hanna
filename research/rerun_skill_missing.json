@@ -1,0 +1,820 @@
+[
+ {
+  "log": "2026-12-05T11-16-31-00-00_sim-qa_SxfyU4qzLDPpZb9KQVmJqS.eval",
+  "task": "sim_qa",
+  "provider": "ntnu",
+  "model": "Qwen/Qwen3.8-27B-FP8",
+  "task_args": {
+   "harness": "H1-mask-keep8",
+   "suite": "marathon",
+   "order": 4
+  },
+  "epochs": 1,
+  "tags": [
+   "extension-v3",
+   "makker-v2"
+  ],
+  "samples": 1
+ },
+ {
+  "log": "2026-12-05T11-18-42-00-00_sim-qa_5vi53czwu8SaCYJDXL2SBv.eval",
+  "task": "sim_qa",
+  "provider": "ntnu",
+  "model": "Qwen/Qwen3.8-27B-FP8-instant",
+  "task_args": {
+   "harness": "H1-sub",
+   "suite": "marathon",
+   "order": 4
+  },
+  "epochs": 1,
+  "tags": [
+   "extension-v3",
+   "makker-v2"
+  ],
+  "samples": 1
+ },
+ {
+  "log": "2026-12-05T11-21-53-00-00_sim-qa_CPTorqmgqMnKEDUaJvi9qu.eval",
+  "task": "sim_qa",
+  "provider": "ntnu",
+  "model": "Qwen/Qwen3.8-27B-FP8-instant",
+  "task_args": {
+   "harness": "H1-map-sub",
+   "suite": "marathon",
+   "order": 4
+  },
+  "epochs": 1,
+  "tags": [
+   "extension-v3",
+   "makker-v2"
+  ],
+  "samples": 1
+ },
+ {
+  "log": "2026-12-05T11-34-31-00-00_sim-qa_Vzc2Tqc6NAC5Ju8rehBAPS.eval",
+  "task": "sim_qa",
+  "provider": "ntnu",
+  "model": "Qwen/Qwen3.8-27B-FP8-instant",
+  "task_args": {
+   "harness": "H1-mask-ref",
+   "suite": "marathon",
+   "order": 4
+  },
+  "epochs": 1,
+  "tags": [
+   "makker-v2",
+   "extension-v3"
+  ],
+  "samples": 1
+ },
+ {
+  "log": "2026-12-05T11-36-01-00-00_sim-qa_WQuJyWQ6MxzYiMLTfLY2JS.eval",
+  "task": "sim_qa",
+  "provider": "ntnu",
+  "model": "Qwen/Qwen3.8-27B-FP8-instant",
+  "task_args": {
+   "harness": "H1-mask-keep8",
+   "suite": "marathon",
+   "order": 4
+  },
+  "epochs": 1,
+  "tags": [
+   "makker-v2",
+   "extension-v3"
+  ],
+  "samples": 1
+ },
+ {
+  "log": "2026-12-05T11-41-54-00-00_sim-qa_MZx4EtZDKLbL5nbAWkcm7P.eval",
+  "task": "sim_qa",
+  "provider": "ntnu",
+  "model": "Qwen/Qwen3.8-27B-FP8",
+  "task_args": {
+   "harness": "H1-sub",
+   "suite": "marathon",
+   "order": 5
+  },
+  "epochs": 1,
+  "tags": [
+   "makker-v2",
+   "extension-v3"
+  ],
+  "samples": 1
+ },
+ {
+  "log": "2026-12-05T11-43-25-00-00_sim-qa_d3tUGU3q8TAi23QCQ7RdjD.eval",
+  "task": "sim_qa",
+  "provider": "ntnu",
+  "model": "Qwen/Qwen3.8-27B-FP8",
+  "task_args": {
+   "harness": "H1-map-sub",
+   "suite": "marathon",
+   "order": 5
+  },
+  "epochs": 1,
+  "tags": [
+   "extension-v3",
+   "makker-v2"
+  ],
+  "samples": 1
+ },
+ {
+  "log": "2026-12-05T11-44-56-00-00_sim-qa_V3XDK6qvVptHhoBHfG9J6x.eval",
+  "task": "sim_qa",
+  "provider": "ntnu",
+  "model": "Qwen/Qwen3.8-27B-FP8",
+  "task_args": {
+   "harness": "H1-mask-ref",
+   "suite": "marathon",
+   "order": 5
+  },
+  "epochs": 1,
+  "tags": [
+   "extension-v3",
+   "makker-v2"
+  ],
+  "samples": 1
+ },
+ {
+  "log": "2026-12-05T11-46-26-00-00_sim-qa_NCbkRQxcdrWAzRppRJqMXU.eval",
+  "task": "sim_qa",
+  "provider": "ntnu",
+  "model": "Qwen/Qwen3.8-27B-FP8",
+  "task_args": {
+   "harness": "H1-mask-keep8",
+   "suite": "marathon",
+   "order": 5
+  },
+  "epochs": 1,
+  "tags": [
+   "makker-v2",
+   "extension-v3"
+  ],
+  "samples": 1
+ },
+ {
+  "log": "2026-12-05T11-47-56-00-00_sim-qa_dqSUzmHcvpmhKK3bVuVuTK.eval",
+  "task": "sim_qa",
+  "provider": "ntnu",
+  "model": "Qwen/Qwen3.8-27B-FP8-instant",
+  "task_args": {
+   "harness": "H1-sub",
+   "suite": "marathon",
+   "order": 5
+  },
+  "epochs": 1,
+  "tags": [
+   "extension-v3",
+   "makker-v2"
+  ],
+  "samples": 1
+ },
+ {
+  "log": "2026-12-05T11-49-27-00-00_sim-qa_B3BP3uUNfo4c3EhhLukaAm.eval",
+  "task": "sim_qa",
+  "provider": "ntnu",
+  "model": "Qwen/Qwen3.8-27B-FP8-instant",
+  "task_args": {
+   "harness": "H1-map-sub",
+   "suite": "marathon",
+   "order": 5
+  },
+  "epochs": 1,
+  "tags": [
+   "extension-v3",
+   "makker-v2"
+  ],
+  "samples": 1
+ },
+ {
+  "log": "2026-12-05T11-58-04-00-00_sim-qa_kCQH3xiRb5Q6eaadTLKoVC.eval",
+  "task": "sim_qa",
+  "provider": "ntnu",
+  "model": "Qwen/Qwen3.8-27B-FP8-instant",
+  "task_args": {
+   "harness": "H1-mask-ref",
+   "suite": "marathon",
+   "order": 5
+  },
+  "epochs": 1,
+  "tags": [
+   "extension-v3",
+   "makker-v2"
+  ],
+  "samples": 1
+ },
+ {
+  "log": "2026-12-05T11-59-55-00-00_sim-qa_hAkWrygXg4Xt5vtNNLrKmu.eval",
+  "task": "sim_qa",
+  "provider": "ntnu",
+  "model": "Qwen/Qwen3.8-27B-FP8-instant",
+  "task_args": {
+   "harness": "H1-mask-keep8",
+   "suite": "marathon",
+   "order": 5
+  },
+  "epochs": 1,
+  "tags": [
+   "extension-v3",
+   "makker-v2"
+  ],
+  "samples": 1
+ },
+ {
+  "log": "2026-12-05T12-10-09-00-00_sim-qa_DheUGCHJ67LajFDmXu7Wdd.eval",
+  "task": "sim_qa",
+  "provider": "ntnu",
+  "model": "moonshotai/Kimi-K2.6",
+  "task_args": {
+   "harness": "H1-sub",
+   "suite": "marathon",
+   "order": 1
+  },
+  "epochs": 1,
+  "tags": [
+   "extension-v3",
+   "makker-v2"
+  ],
+  "samples": 1
+ },
+ {
+  "log": "2026-12-05T12-11-40-00-00_sim-qa_dKone2pcBTikCNPMhibiBN.eval",
+  "task": "sim_qa",
+  "provider": "ntnu",
+  "model": "moonshotai/Kimi-K2.6",
+  "task_args": {
+   "harness": "H1-map-sub",
+   "suite": "marathon",
+   "order": 1
+  },
+  "epochs": 1,
+  "tags": [
+   "makker-v2",
+   "extension-v3"
+  ],
+  "samples": 1
+ },
+ {
+  "log": "2026-12-05T12-13-12-00-00_sim-qa_nLA6Lt4s53ucT3aUKEaR9P.eval",
+  "task": "sim_qa",
+  "provider": "ntnu",
+  "model": "mistralai/Mistral-Medium-3.5-128B",
+  "task_args": {
+   "harness": "H1-sub",
+   "suite": "marathon",
+   "order": 1
+  },
+  "epochs": 1,
+  "tags": [
+   "extension-v3",
+   "makker-v2"
+  ],
+  "samples": 1
+ },
+ {
+  "log": "2026-12-05T12-16-24-00-00_sim-qa_fgL42refWviXgZo9tKfHvM.eval",
+  "task": "sim_qa",
+  "provider": "ntnu",
+  "model": "mistralai/Mistral-Medium-3.5-128B",
+  "task_args": {
+   "harness": "H1-map-sub",
+   "suite": "marathon",
+   "order": 1
+  },
+  "epochs": 1,
+  "tags": [
+   "extension-v3",
+   "makker-v2"
+  ],
+  "samples": 1
+ },
+ {
+  "log": "2026-12-05T12-19-35-00-00_sim-qa_jX7PMDwiKL9h2qcdM8veWb.eval",
+  "task": "sim_qa",
+  "provider": "ntnu",
+  "model": "moonshotai/Kimi-K2.6",
+  "task_args": {
+   "harness": "H1-sub",
+   "suite": "marathon",
+   "order": 2
+  },
+  "epochs": 1,
+  "tags": [
+   "extension-v3",
+   "makker-v2"
+  ],
+  "samples": 1
+ },
+ {
+  "log": "2026-12-05T12-55-27-00-00_sim-qa_DQPrNndTTwC7VZsfJv5e5t.eval",
+  "task": "sim_qa",
+  "provider": "ntnu",
+  "model": "moonshotai/Kimi-K2.6",
+  "task_args": {
+   "harness": "H1-map-sub",
+   "suite": "marathon",
+   "order": 2
+  },
+  "epochs": 1,
+  "tags": [
+   "extension-v3",
+   "makker-v2"
+  ],
+  "samples": 1
+ },
+ {
+  "log": "2026-12-05T12-56-57-00-00_sim-qa_9BLNmNka4oDihJKkPPvVvN.eval",
+  "task": "sim_qa",
+  "provider": "ntnu",
+  "model": "mistralai/Mistral-Medium-3.5-128B",
+  "task_args": {
+   "harness": "H1-sub",
+   "suite": "marathon",
+   "order": 2
+  },
+  "epochs": 1,
+  "tags": [
+   "extension-v3",
+   "makker-v2"
+  ],
+  "samples": 1
+ },
+ {
+  "log": "2026-12-05T13-24-06-00-00_sim-qa_McejJv9BHSpivJKaHRDqnd.eval",
+  "task": "sim_qa",
+  "provider": "ntnu",
+  "model": "mistralai/Mistral-Medium-3.5-128B",
+  "task_args": {
+   "harness": "H1-map-sub",
+   "suite": "marathon",
+   "order": 2
+  },
+  "epochs": 1,
+  "tags": [
+   "makker-v2",
+   "extension-v3"
+  ],
+  "samples": 1
+ },
+ {
+  "log": "2026-12-05T13-26-38-00-00_sim-qa_DJnrA9kUU9LqLHj8u92XYg.eval",
+  "task": "sim_qa",
+  "provider": "ntnu",
+  "model": "moonshotai/Kimi-K2.6",
+  "task_args": {
+   "harness": "H1-sub",
+   "suite": "marathon",
+   "order": 3
+  },
+  "epochs": 1,
+  "tags": [
+   "extension-v3",
+   "makker-v2"
+  ],
+  "samples": 1
+ },
+ {
+  "log": "2026-12-05T13-29-28-00-00_sim-qa_dfaQooUFpDgBAtASNthhEM.eval",
+  "task": "sim_qa",
+  "provider": "ntnu",
+  "model": "moonshotai/Kimi-K2.6",
+  "task_args": {
+   "harness": "H1-map-sub",
+   "suite": "marathon",
+   "order": 3
+  },
+  "epochs": 1,
+  "tags": [
+   "makker-v2",
+   "extension-v3"
+  ],
+  "samples": 1
+ },
+ {
+  "log": "2026-12-05T14-17-48-00-00_sim-qa_jhSSbd2MXq4KD5CQFzzRSM.eval",
+  "task": "sim_qa",
+  "provider": "ntnu",
+  "model": "mistralai/Mistral-Medium-3.5-128B",
+  "task_args": {
+   "harness": "H1-sub",
+   "suite": "marathon",
+   "order": 3
+  },
+  "epochs": 1,
+  "tags": [
+   "makker-v2",
+   "extension-v3"
+  ],
+  "samples": 1
+ },
+ {
+  "log": "2026-12-05T14-31-48-00-00_sim-qa_i9petyQbTtKxswhZ3igpGR.eval",
+  "task": "sim_qa",
+  "provider": "ntnu",
+  "model": "mistralai/Mistral-Medium-3.5-128B",
+  "task_args": {
+   "harness": "H1-map-sub",
+   "suite": "marathon",
+   "order": 3
+  },
+  "epochs": 1,
+  "tags": [
+   "makker-v2",
+   "extension-v3"
+  ],
+  "samples": 1
+ },
+ {
+  "log": "2026-12-05T14-52-53-00-00_sim-qa_6KYqWtvLZPABw2V9WtjGSL.eval",
+  "task": "sim_qa",
+  "provider": "ntnu",
+  "model": "moonshotai/Kimi-K2.6",
+  "task_args": {
+   "harness": "H1",
+   "suite": "marathon",
+   "order": 4
+  },
+  "epochs": 1,
+  "tags": [
+   "extension-v3",
+   "makker-v2"
+  ],
+  "samples": 1
+ },
+ {
+  "log": "2026-12-05T15-11-54-00-00_sim-qa_dY5E96JJ4YP5Ysx5WumRat.eval",
+  "task": "sim_qa",
+  "provider": "ntnu",
+  "model": "moonshotai/Kimi-K2.6",
+  "task_args": {
+   "harness": "H1-sub",
+   "suite": "marathon",
+   "order": 4
+  },
+  "epochs": 1,
+  "tags": [
+   "extension-v3",
+   "makker-v2"
+  ],
+  "samples": 1
+ },
+ {
+  "log": "2026-12-05T15-49-50-00-00_sim-qa_QGcULQhXfgAqcSfRhwFkGs.eval",
+  "task": "sim_qa",
+  "provider": "ntnu",
+  "model": "mistralai/Mistral-Medium-3.5-128B",
+  "task_args": {
+   "harness": "H1",
+   "suite": "marathon",
+   "order": 4
+  },
+  "epochs": 1,
+  "tags": [
+   "makker-v2",
+   "extension-v3"
+  ],
+  "samples": 1
+ },
+ {
+  "log": "2026-12-05T15-55-23-00-00_sim-qa_SFqSLzUq3GfpKzJwe9wiRr.eval",
+  "task": "sim_qa",
+  "provider": "ntnu",
+  "model": "mistralai/Mistral-Medium-3.5-128B",
+  "task_args": {
+   "harness": "H1-sub",
+   "suite": "marathon",
+   "order": 4
+  },
+  "epochs": 1,
+  "tags": [
+   "makker-v2",
+   "extension-v3"
+  ],
+  "samples": 1
+ },
+ {
+  "log": "2026-12-05T16-00-36-00-00_sim-qa_YDytRZfDDZkpdq7MYJhgxX.eval",
+  "task": "sim_qa",
+  "provider": "ntnu",
+  "model": "moonshotai/Kimi-K2.6",
+  "task_args": {
+   "harness": "H1",
+   "suite": "marathon",
+   "order": 5
+  },
+  "epochs": 1,
+  "tags": [
+   "makker-v2",
+   "extension-v3"
+  ],
+  "samples": 1
+ },
+ {
+  "log": "2026-12-05T16-09-31-00-00_sim-qa_gqx6kn7AnqbcdRTnT5AsHa.eval",
+  "task": "sim_qa",
+  "provider": "ntnu",
+  "model": "moonshotai/Kimi-K2.6",
+  "task_args": {
+   "harness": "H1-sub",
+   "suite": "marathon",
+   "order": 5
+  },
+  "epochs": 1,
+  "tags": [
+   "makker-v2",
+   "extension-v3"
+  ],
+  "samples": 1
+ },
+ {
+  "log": "2026-12-05T16-28-52-00-00_sim-qa_dCWhBGmW6SRJgwcZUVxyVa.eval",
+  "task": "sim_qa",
+  "provider": "ntnu",
+  "model": "mistralai/Mistral-Medium-3.5-128B",
+  "task_args": {
+   "harness": "H1",
+   "suite": "marathon",
+   "order": 5
+  },
+  "epochs": 1,
+  "tags": [
+   "extension-v3",
+   "makker-v2"
+  ],
+  "samples": 1
+ },
+ {
+  "log": "2026-12-05T16-37-33-00-00_sim-qa_aFBMQvLUMEbfmdd5Sw56Xv.eval",
+  "task": "sim_qa",
+  "provider": "ntnu",
+  "model": "mistralai/Mistral-Medium-3.5-128B",
+  "task_args": {
+   "harness": "H1-sub",
+   "suite": "marathon",
+   "order": 5
+  },
+  "epochs": 1,
+  "tags": [
+   "extension-v3",
+   "makker-v2"
+  ],
+  "samples": 1
+ },
+ {
+  "log": "2026-12-05T16-39-06-00-00_sim-qa_gcHCyd9PWSbGPVxYjbXwVW.eval",
+  "task": "sim_qa",
+  "provider": "ntnu",
+  "model": "Qwen/Qwen3.8-27B-FP8",
+  "task_args": {
+   "harness": "H0",
+   "suite": "construct"
+  },
+  "epochs": 3,
+  "tags": [
+   "makker-v2",
+   "construct-v3"
+  ],
+  "samples": 15
+ },
+ {
+  "log": "2026-12-05T16-40-51-00-00_sim-qa_Nmtjka8S79CXRDag2GwK8W.eval",
+  "task": "sim_qa",
+  "provider": "ntnu",
+  "model": "Qwen/Qwen3.8-27B-FP8",
+  "task_args": {
+   "harness": "H1",
+   "suite": "construct"
+  },
+  "epochs": 3,
+  "tags": [
+   "construct-v3",
+   "makker-v2"
+  ],
+  "samples": 15
+ },
+ {
+  "log": "2026-12-05T17-23-07-00-00_sim-qa_AELSCPArEueyk4dXtmQRbj.eval",
+  "task": "sim_qa",
+  "provider": "ntnu",
+  "model": "Qwen/Qwen3.8-27B-FP8-instant",
+  "task_args": {
+   "harness": "H1",
+   "suite": "construct"
+  },
+  "epochs": 3,
+  "tags": [
+   "makker-v2",
+   "construct-v3"
+  ],
+  "samples": 15
+ },
+ {
+  "log": "2026-12-05T17-32-21-00-00_sim-qa_cezGeDJeAuZLWMY2HjbHLF.eval",
+  "task": "sim_qa",
+  "provider": "ntnu",
+  "model": "moonshotai/Kimi-K2.6",
+  "task_args": {
+   "harness": "H0",
+   "suite": "construct"
+  },
+  "epochs": 3,
+  "tags": [
+   "makker-v2",
+   "construct-v3"
+  ],
+  "samples": 15
+ },
+ {
+  "log": "2026-12-05T17-38-14-00-00_sim-qa_hTJfQG7AFHtdTDQh4wM498.eval",
+  "task": "sim_qa",
+  "provider": "ntnu",
+  "model": "moonshotai/Kimi-K2.6",
+  "task_args": {
+   "harness": "H1",
+   "suite": "construct"
+  },
+  "epochs": 3,
+  "tags": [
+   "construct-v3",
+   "makker-v2"
+  ],
+  "samples": 15
+ },
+ {
+  "log": "2026-12-05T18-12-45-00-00_sim-qa_QvGkP3iaDgC49DEonbgTyA.eval",
+  "task": "sim_qa",
+  "provider": "ntnu",
+  "model": "mistralai/Mistral-Medium-3.5-128B",
+  "task_args": {
+   "harness": "H1",
+   "suite": "construct"
+  },
+  "epochs": 3,
+  "tags": [
+   "construct-v3",
+   "makker-v2"
+  ],
+  "samples": 15
+ },
+ {
+  "log": "2026-12-06T19-33-32-00-00_sim-qa_2e4txdXhhpcktGfnKmbFTu.eval",
+  "task": "sim_qa",
+  "provider": "ntnu",
+  "model": "openai/gpt-oss-120b",
+  "task_args": {
+   "ids": "co2-dissolved-fraction-end-of-injection,norne-active-wells-final",
+   "harness": "H1",
+   "suite": "core"
+  },
+  "epochs": 1,
+  "tags": [
+   "makker-v2",
+   "server-rerun",
+   "main-v3"
+  ],
+  "samples": 2
+ },
+ {
+  "log": "2026-12-06T19-33-32-00-00_sim-qa_DH8FTULKFDKVdJS5GzCzkt.eval",
+  "task": "sim_qa",
+  "provider": "ntnu",
+  "model": "openai/gpt-oss-120b",
+  "task_args": {
+   "ids": "co2-leakage-onset,co2-max-gas-saturation-end-of-injection",
+   "harness": "H2",
+   "suite": "core"
+  },
+  "epochs": 1,
+  "tags": [
+   "main-v3",
+   "makker-v2",
+   "server-rerun"
+  ],
+  "samples": 2
+ },
+ {
+  "log": "2026-12-06T20-14-07-00-00_sim-qa_gxZ2ekX2jXeZcNYQ3iCizZ.eval",
+  "task": "sim_qa",
+  "provider": "openai",
+  "model": "gpt-6-luna",
+  "task_args": {
+   "ids": "egg-prod2-final-water-cut",
+   "harness": "H1",
+   "suite": "core",
+   "context_window": 174762
+  },
+  "epochs": 1,
+  "tags": [
+   "frontier-test"
+  ],
+  "samples": 1
+ },
+ {
+  "log": "2026-12-06T20-19-13-00-00_sim-qa_CiMHu7KL3oYGFbankLCzT8.eval",
+  "task": "sim_qa",
+  "provider": "openai",
+  "model": "gpt-6-luna",
+  "task_args": {
+   "harness": "H0",
+   "suite": "core",
+   "context_window": 174762
+  },
+  "epochs": 2,
+  "tags": [
+   "makker-v2",
+   "main-v3",
+   "frontier"
+  ],
+  "samples": 80
+ },
+ {
+  "log": "2026-12-06T20-19-18-00-00_sim-qa_SpfqQtsB9S2VDxnCQxsAf4.eval",
+  "task": "sim_qa",
+  "provider": "openai",
+  "model": "gpt-6-luna",
+  "task_args": {
+   "harness": "H1",
+   "suite": "core",
+   "context_window": 174762
+  },
+  "epochs": 2,
+  "tags": [
+   "frontier",
+   "main-v3",
+   "makker-v2"
+  ],
+  "samples": 80
+ },
+ {
+  "log": "2026-12-06T20-19-23-00-00_sim-qa_WCmd4zWJPHibLfPy9GVNBX.eval",
+  "task": "sim_qa",
+  "provider": "openai",
+  "model": "gpt-6-luna",
+  "task_args": {
+   "harness": "H2",
+   "suite": "core",
+   "context_window": 174762
+  },
+  "epochs": 2,
+  "tags": [
+   "main-v3",
+   "makker-v2",
+   "frontier"
+  ],
+  "samples": 80
+ },
+ {
+  "log": "2026-12-06T20-19-28-00-00_sim-qa_fpFyPM9JWVDqNZ9wZiCT7S.eval",
+  "task": "sim_qa",
+  "provider": "openai",
+  "model": "gpt-6.2-sol",
+  "task_args": {
+   "harness": "H0",
+   "suite": "core",
+   "context_window": 174762
+  },
+  "epochs": 2,
+  "tags": [
+   "makker-v2",
+   "main-v3",
+   "frontier"
+  ],
+  "samples": 80
+ },
+ {
+  "log": "2026-12-06T20-19-33-00-00_sim-qa_fNBsURhd5X6UqRGw6cczq3.eval",
+  "task": "sim_qa",
+  "provider": "openai",
+  "model": "gpt-6.2-sol",
+  "task_args": {
+   "harness": "H1",
+   "suite": "core",
+   "context_window": 174762
+  },
+  "epochs": 2,
+  "tags": [
+   "frontier",
+   "makker-v2",
+   "main-v3"
+  ],
+  "samples": 80
+ },
+ {
+  "log": "2026-12-06T20-19-38-00-00_sim-qa_ZWVy2nZjtWJq67Ckp3LY4k.eval",
+  "task": "sim_qa",
+  "provider": "openai",
+  "model": "gpt-6.2-sol",
+  "task_args": {
+   "harness": "H2",
+   "suite": "core",
+   "context_window": 174762
+  },
+  "epochs": 2,
+  "tags": [
+   "main-v3",
+   "frontier",
+   "makker-v2"
+  ],
+  "samples": 80
+ }
+]

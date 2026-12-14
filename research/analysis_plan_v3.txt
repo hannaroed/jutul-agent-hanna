@@ -1,0 +1,75 @@
+Analysis plan for the long-session rerun on Makker 0.5.0 (tag reactive-v3)
+Fixed on 3 December 2026, before any session tagged reactive-v3 had run.
+
+What was known when this plan was written
+  This plan replaces analysis_plan_v2 (Makker 0.4.0, tag reactive-v2). The
+  campaign under that plan was stopped on 3 December after 140 of 309 jobs, among
+  them all planned sessions of orders 6-15. It was stopped to use the newest Makker
+  release, as suggested at a supervisor meeting. Scores of single sessions had been
+  looked at by then, including two sessions without reasoning (order 9, H1 and
+  H1-map) that looped until a step limit. The tests P1-P4 had not been run on those
+  data. The reactive-v2 sessions are kept, are not part of this analysis, and
+  will be mentioned in the report. The hypotheses, test and number of sessions are
+  unchanged from that plan. Single questions and a few sessions were run as checks
+  (tag preflight-0.5); they are not part of the analysis.
+
+Purpose
+  The long sessions ask all 40 core questions in one conversation. Earlier runs
+  had five dataset orders per condition, so a session-level test could not go
+  below p = 0.0625. This plan fixes in advance which comparisons are confirmatory,
+  how they are tested and how many sessions are run, so that the conclusions do
+  not depend on choices made after seeing the results.
+
+Setup
+  Harness: Makker 0.5.0 as shipped (H1 is its default). The model server reports
+  an input window of 174,762 tokens, so H1 starts moving older tool results to files
+  at about 104k tokens, and compacts the conversation at about 149k. The system
+  prompt asks the agent to re-read values rather than recall them. Makker calls the
+  models directly. The Julia environment is frozen for the whole campaign; its
+  Manifest is saved in research/results/makker-v2/Manifest.toml (JutulDarcy 0.4.1,
+  Jutul 0.5.9). Benchmark data are the saved outputs in bench/data, read-only during
+  the campaign.
+  Models: Qwen3.8-27B with reasoning and without reasoning (-instant), served by
+  NTNU.
+  Conditions: H1, H1-mask, H1-summ, H1-map, H1-map-mask.
+  Sessions: dataset orders 1-15 (MARATHON_ORDERS = 15, seed 2026), one session
+  per order, condition and model: 15 x 5 x 2 = 150 sessions. The number is fixed;
+  no sessions are added after looking at results.
+
+Outcomes
+  Session accuracy: share of the 40 questions graded correct. A question after a
+  crash or a time-out counts as wrong.
+  Session cost: mean input tokens per question.
+
+Confirmatory hypotheses (two-sided tests)
+  P1  Masking changes session accuracy:            H1-mask      vs H1
+  P2  Summarisation changes session accuracy:      H1-summ      vs H1
+  P3  The data map changes accuracy under masking: H1-map-mask  vs H1-mask
+  P4  The data map changes input tokens per question: H1-map    vs H1
+
+Test
+  The unit is a pair of sessions with the same model and the same order. For each
+  of the 30 pairs (15 orders x 2 models) the difference between the two
+  conditions is taken. The test is a sign-flip permutation test on these 30
+  differences (100,000 random sign assignments, two-sided). The effect is the
+  mean difference with a 95% bootstrap interval over pairs (10,000 resamples).
+  The four p-values are corrected with Holm's method at a family-wise level of
+  0.05. A hypothesis is supported only if its corrected p is below 0.05.
+  The same test per model (15 pairs each) is reported as secondary.
+
+Exclusions
+  A session is excluded if research/contamination.py flags it (it read answer
+  files, the grader, the question files, or any non-.jld2 file in the data
+  folder). An excluded session is rerun once; if the rerun is also flagged, the
+  pair is dropped and the drop is reported. Sessions that fail for
+  infrastructure reasons (the server unreachable before the first tool call) are
+  rerun once in the same way. No other session is removed.
+
+Exploratory (no significance claims)
+  All other comparisons: H2, H0, the sub-agent and softer-masking conditions,
+  Kimi-K2.6 and Mistral-Medium-3.5 (three to five orders), gpt-oss-120b (main
+  comparison only), frontier models, Tor's questions and
+  extra Kimi and Mistral orders if added later, the 64k window test, accuracy
+  of H1-map vs H1, question-level tests and position-in-session effects. These
+  are reported with effect sizes and 95% intervals. A difference whose interval
+  contains zero is reported as a bound ("at most x"), not as no effect.

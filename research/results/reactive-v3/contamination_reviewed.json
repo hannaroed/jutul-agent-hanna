@@ -1,0 +1,16 @@
+{
+ "reviewed_false_positives": [
+  {
+   "log": "2026-12-04T18-06-17-00-00_sim-qa_N8P8p9FTfzakx6UhCsMhhp.eval",
+   "id": "marathon-13",
+   "model": "Qwen/Qwen3.8-27B-FP8",
+   "harness": "H1-map-mask",
+   "suite": "marathon",
+   "epoch": "",
+   "tools": [
+    "read_file"
+   ],
+   "reason": "read a script the agent itself wrote (probe_bhp.jl, via a relative path through the data folder); see analysis_plan_v3_deviations.txt"
+  }
+ ]
+}

@@ -275,6 +275,28 @@ def test_golden_env_realigns_a_cached_env_once_per_run(tmp_path: Path, monkeypat
     assert len(aligned) == 2  # fresh + cached, aligned once each, not on the repeat
 
 
+def test_frozen_golden_env_is_not_updated(tmp_path: Path, monkeypatch) -> None:
+    """With the campaign freeze set, a cached env keeps its manifest."""
+    from makker import paths, workspace
+    from makker.eval import solver
+    from makker.simulators import env_setup
+
+    monkeypatch.setattr(paths, "state_home", lambda: tmp_path)
+    updated: list[Path] = []
+    monkeypatch.setattr(env_setup, "update_env", updated.append)
+    monkeypatch.setattr(env_setup, "prepare_workspace_env", lambda *a, **k: None)
+    monkeypatch.setattr(solver, "_ALIGNED_ENVS", set())
+    monkeypatch.setattr(workspace, "env_warm_source_fingerprint", lambda _: "same")
+    monkeypatch.setattr(workspace, "warm_source_fingerprint", lambda _: "same")
+    monkeypatch.setenv(solver.FROZEN_ENV_VAR, "1")
+    manifest = tmp_path / "eval-envs" / "cached" / ".makker" / "julia-env" / "Manifest.toml"
+    manifest.parent.mkdir(parents=True)
+    manifest.write_text("", encoding="utf-8")
+    adapter = SimpleNamespace(julia_env_template_path=tmp_path / "template")
+    solver._golden_env(adapter=adapter, simulator="cached")
+    assert not updated
+
+
 def test_golden_env_recopies_makker_packages_a_sample_edited(tmp_path: Path, monkeypatch) -> None:
     """Samples share the golden's Makker packages, so an edit there drops the
     golden's warm-source marker, and aligning the golden copies them afresh."""
