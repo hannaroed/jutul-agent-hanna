@@ -859,7 +859,7 @@ I computed it from the last saved report step: the field has 13 producing wells 
 run_julia: {""code"": ""w = d[\""wells\""]\nN = length(d[\""report_time_s\""])\n# check for producers with zero oil (wcut=1.0): which wells, which time range\nfor (name, wd) in w\n    wc = wd[\""wcut\""]; wr = wd[\""wrat\""]; or = wd[\""orat\""]\n    if any(wr .> 0) || any(or .< 0)\n        # classify\n        kind = any(wr .> 1e-12) ? \""has water prod\"" : \""no water prod\""\n        kind2 = any(or .< -1e-12) ? \""has oil prod\"" : \""no oil prod\""\n        println(name, \"" | water_prod_any=\"", any(wr .> 1e-12), \"" oil_prod_any=\"", any(or .< -1e-12), \"" | last wrat=\"", wr[N], \"" last orat=\"", or[N])\n    end\nend\n# Also
 ---
 write_todos: {""todos"": []}",,
-Qwen/Qwen3.8-27B-FP8-instant,core,H1-map,norne-water-injected,,medium,"{""dataset"": ""norne_field"", ""unit"": ""m3"", ""value"": 102818168.60038652}","{""value"": 106040000.0, ""unit"": ""m^3_std""}",unusable value or unit: unknown unit 'm^3_std',,"the other 27 wells are producers (or shut) with no aqueous injection.
+Qwen/Qwen3.8-27B-FP8-instant,core,H1-map,norne-water-injected,,medium,"{""dataset"": ""norne_field"", ""unit"": ""m3"", ""value"": 102818168.60038652}","{""value"": 106040000.0, ""unit"": ""m^3_std""}",expected 1.02818e+08 m3,,"the other 27 wells are producers (or shut) with no aqueous injection.
 
 I integrated each injector's `Aqueous_mass_rate` over the 482 report steps using the trapezoid rule (piecewise-linear rates between report points, the standard assumption for stored report-step data):
 
@@ -995,27 +995,6 @@ moonshotai/Kimi-K2.6,core,H1,co2-dissolved-fraction-end-of-injection,,medium,"{"
 run_julia: {""code"": ""include(\""inspect_co2.jl\"")"", ""description"": ""Run inspection script""}
 ---
 run_julia: {""description"": ""Inspect keys and sizes carefully"", ""code"": ""meta = data[\""meta\""]\nprintln(\""time_axis: \"", get(meta, \""time_axis\"", missing))\n\nstates = data[\""states\""]\nprintln(\""States type: \"", typeof(states))\nprintln(\""States keys count: \"", length(states))\n\nk1 = first(keys(states))\nprintln(\""First key: \"", k1)\nstate1 = states[k1]\nprintln(\""State keys: \"", collect(keys(state1)))\n""}",,
-moonshotai/Kimi-K2.6,core,H1,spe9-field-oil-rate-final,,easy,"{""dataset"": ""spe9_blackoil"", ""unit"": ""m3/day"", ""value"": 1836.7685680200282}","{""value"": 1836.77, ""unit"": ""scm/day""}",unusable value or unit: unknown unit 'scm/day',,"The saved output contains 96 report steps spanning 0–900 days.  
-Each well entry includes the array `orat` (oil rate) with the sign convention negative = production.  
-Summing `orat[end]` for all 25 producers (PRODU2 through PRODU26) at the final report step gives:
-
-\[
-\sum \text{orat}_{\text{producers}}(t_{\text{end}}) = -0.0212589\ \text{m}^3/\text{s}
-\]
-
-Converting to a daily rate:
-
-\[
--0.0212589\ \text{m}^3/\text{s} \times 86400\ \frac{\text{s}}{\text{day}} = -1836.77\ \text{m}^3/\text{day}
-\]
-
-The negative sign indicates production, so the field oil production rate at the end of the simulation is **1836.77 standard cubic metres per day**.
-
-{""value"": 1836.77, ""unit"": ""scm/day""}","run_julia: {""code"": ""# sum orat for all producers at last time step\norat_total = 0.0\nfor wname in keys(wells)\n    if wname != \""INJE1\""\n        o = wells[wname][\""orat\""]\n        orat_total += o[end]\n    end\nend\nprintln(\""Total orat last report step (m^3/s): \"", orat_total)\nprintln(\""Days factor: \"", 86400)\nprintln(\""Total orat last report step (m^3/day): \"", orat_total*86400)\n"", ""description"": ""Sum producer orat at the last report step""}
----
-run_julia: {""code"": ""let orat_total = 0.0\n    for wname in keys(wells)\n        if wname != \""INJE1\""\n            o = wells[wname][\""orat\""]\n            orat_total += o[end]\n        end\n    end\n    println(\""Total orat last report step (m^3/s): \"", orat_total)\n    println(\""Total orat last report step (m^3/day): \"", orat_total*86400)\nend\n"", ""description"": ""Sum producer orat at last report step with let block""}
----
-run_julia: {""code"": ""# double-check sign and count\nvals = [wells[w][\""orat\""][end] for w in keys(wells) if w != \""INJE1\""]\nprintln(\""Number of producers: \"", length(vals))\nprintln(\""Individual last-step orat (m^3/s):\"")\nfor w in keys(wells)\n    if w != \""INJE1\""\n        println(w, \"": \"", wells[w][\""orat\""][end])\n    end\nend\nprintln(\""Sum: \"", sum(vals))\nprintln(\""Sum * 86400: \"", sum(vals)*86400)\n# Also check unit metadata\nprintln(\""units: \"", meta[\""units\""])\nprintln(\""time_axis: \"", meta[\""time_axis\""])\n"", ""description"": ""Verify sign and individual producer values""}",,
 moonshotai/Kimi-K2.6,core,H2,co2-leakage-onset,,hard,"{""dataset"": ""co2_storage"", ""unit"": ""yr"", ""value"": 39.0}","{""value"": 1, ""unit"": ""year""}",expected 39 yr,,"Based on the saved simulation output, the CO2 inventory shows that at the very first report step (at 365 days ≈ 1 year after injection started), the CO2 mass outside the domain (570.9 kg) already amounts to **2.65%** of the total injected CO2 (21,546 kg). This already exceeds the 1% threshold. Since no earlier saved report steps exist, the threshold was crossed by the time of this first data point.
 
 {""value"": 1, ""unit"": ""year""}","run_julia: {""code"": ""\nusing Jutul.JLD2\n\npath = \""/Users/hanna/.local/share/jutul-agent/sim-qa-data/co2_storage.jld2\""\ndata = JLD2.load(path)\n\ninventory = data[\""extra\""][\""co2_inventory_kg\""]\noutside = inventory[\""outside_domain\""]\ninjected = inventory[\""injected\""]\ntime_s = data[\""report_time_s\""]\n\nratio = outside ./ injected\n\nprintln(\""First 10 time steps:\"")\nfor i in 1:10\n    t_yr = time_s[i] / (365.25 * 24 * 3600)\n    println(\""Step \"", i, \"": t=\"", round(t_yr, digits=2), \"" yr, outside=\"", round(outside[i], digits=1), \n            \"" kg, injected=\"", round(injected[i], digits=1), \""

@@ -29,7 +29,7 @@ from math import comb
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from analyze import OUT, tagged_logs
+from analyze import OUT, session_turns, tagged_logs
 from inspect_ai.log import read_eval_log
 
 QWEN = "Qwen3.8-27B-FP8"
@@ -77,8 +77,7 @@ def session_accuracies(tags: tuple[str, ...]) -> list[dict]:
             if args.get("suite") != "marathon":
                 continue
             for sample in log.samples or []:
-                score = (sample.scores or {}).get("session_answers")
-                turns = (score.metadata or {}).get("turns", []) if score else []
+                turns = session_turns(sample)
                 if not turns:
                     continue
                 out.append(

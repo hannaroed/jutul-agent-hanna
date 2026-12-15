@@ -434,7 +434,7 @@ Qwen3.8-27B-FP8-instant,H1,spe9_blackoil,,7,7,spe9-gor-doubling-time,hard,True,w
 Qwen3.8-27B-FP8-instant,H1,co2_ensemble,,1,4,ens-scenarios-within-pressure-limit,hard,False,expected 8 1,False,,21924,325704,0,19
 Qwen3.8-27B-FP8-instant,H1,co2_ensemble,,2,4,ens-most-stored-within-pressure-limit,hard,False,expected 'scenario_07',False,,28016,223653,0,8
 Qwen3.8-27B-FP8-instant,H1,co2_ensemble,,3,4,ens-most-leakage-scenario,hard,True,match,False,,31804,210632,0,6
-Qwen3.8-27B-FP8-instant,H1,co2_ensemble,,4,4,ens-rate-effect-on-leakage,hard,False,unusable value or unit: unknown unit 'percentage_points',False,,34616,167871,0,4
+Qwen3.8-27B-FP8-instant,H1,co2_ensemble,,4,4,ens-rate-effect-on-leakage,hard,True,within tolerance,False,,34616,167871,0,4
 Qwen3.8-27B-FP8-instant,H1,co2_scale_large,,1,8,scale-large-co2-bhp-end-of-injection,easy,True,within tolerance,False,,12138,45190,0,3
 Qwen3.8-27B-FP8-instant,H1,co2_scale_large,,2,8,scale-large-co2-total-injected,easy,True,within tolerance,False,,16311,157065,0,10
 Qwen3.8-27B-FP8-instant,H1,co2_scale_large,,3,8,scale-large-co2-max-gas-saturation-end-of-injection,easy,True,within tolerance,False,,17531,68236,0,3

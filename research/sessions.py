@@ -30,6 +30,7 @@ from analyze import (
     paired_permutation,
     per_question,
     rows,
+    session_turns,
     tagged_logs,
 )
 from inspect_ai.log import read_eval_log
@@ -72,8 +73,7 @@ def session_rows(paths: list[Path]):
             continue
         epoch = next((t for t in log.eval.tags or [] if t.startswith("epoch-")), "")
         for s in log.samples or []:
-            score = (s.scores or {}).get("session_answers")
-            graded = (score.metadata or {}).get("turns", []) if score else []
+            graded = session_turns(s)
             trace = turn_trace(s.store.get("jutul/trace_db"))
             replies = s.store.get("jutul/turn_replies") or []
             for t in graded:

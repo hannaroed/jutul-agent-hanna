@@ -787,7 +787,7 @@ Qwen/Qwen3.8-27B-FP8-instant,H1-map,norne-field-water-cut-final,hard,False,"{""v
 Qwen/Qwen3.8-27B-FP8-instant,H1-map,norne-peak-field-oil-rate,medium,True,"{""value"": 34544.1, ""unit"": ""m^3/day""}",within tolerance,65690,51200,766,14408,4,23
 Qwen/Qwen3.8-27B-FP8-instant,H1-map,norne-pressure-change,hard,True,"{""value"": 26.05, ""unit"": ""bar""}",within tolerance,120465,100800,1417,15326,8,70
 Qwen/Qwen3.8-27B-FP8-instant,H1-map,norne-top-oil-producer,medium,True,"{""choice"": ""B-2H""}",match,110748,91200,1739,15914,7,39
-Qwen/Qwen3.8-27B-FP8-instant,H1-map,norne-water-injected,medium,False,"{""value"": 106040000.0, ""unit"": ""m^3_std""}",unusable value or unit: unknown unit 'm^3_std',382462,341600,4055,23199,21,64
+Qwen/Qwen3.8-27B-FP8-instant,H1-map,norne-water-injected,medium,False,"{""value"": 106040000.0, ""unit"": ""m^3_std""}",expected 1.02818e+08 m3,382462,341600,4055,23199,21,64
 Qwen/Qwen3.8-27B-FP8-instant,H1-map,spe9-cumulative-gas,medium,True,"{""value"": 2168579368.158226, ""unit"": ""sm\u00b3""}",within tolerance,510671,455200,4522,41273,18,127
 Qwen/Qwen3.8-27B-FP8-instant,H1-map,spe9-field-gor-final,medium,True,"{""value"": 995.71, ""unit"": ""sm3/sm3""}",within tolerance,77565,63200,966,14303,5,47
 Qwen/Qwen3.8-27B-FP8-instant,H1-map,spe9-field-oil-rate-final,easy,True,"{""value"": 1836.77, ""unit"": ""sm3/day""}",within tolerance,64760,51200,829,14639,4,47
@@ -950,7 +950,7 @@ moonshotai/Kimi-K2.6,H1,norne-top-oil-producer,medium,True,"{""choice"": ""B-2H"
 moonshotai/Kimi-K2.6,H1,norne-water-injected,medium,True,"{""value"": 102818168.6003865, ""unit"": ""m\u00b3""}",within tolerance,474987,453888,20306,26028,26,214
 moonshotai/Kimi-K2.6,H1,spe9-cumulative-gas,medium,True,"{""value"": 2170104484.5326385, ""unit"": ""m\u00b3""}",within tolerance,532256,513856,18149,23282,31,214
 moonshotai/Kimi-K2.6,H1,spe9-field-gor-final,medium,True,"{""value"": 995.7130023292594, ""unit"": ""sm3/sm3""}",within tolerance,119632,112032,3785,12754,10,56
-moonshotai/Kimi-K2.6,H1,spe9-field-oil-rate-final,easy,False,"{""value"": 1836.77, ""unit"": ""scm/day""}",unusable value or unit: unknown unit 'scm/day',143222,136544,3335,11828,12,59
+moonshotai/Kimi-K2.6,H1,spe9-field-oil-rate-final,easy,True,"{""value"": 1836.77, ""unit"": ""scm/day""}",within tolerance,143222,136544,3335,11828,12,59
 moonshotai/Kimi-K2.6,H1,spe9-gor-doubling-time,hard,True,"{""value"": 170, ""unit"": ""days""}",within tolerance,70880,65184,1560,10972,6,28
 moonshotai/Kimi-K2.6,H1,spe9-injector-bhp-final,easy,True,"{""value"": 275.7902917267344, ""unit"": ""bar""}",within tolerance,61816,55616,1860,11463,5,37
 moonshotai/Kimi-K2.6,H1,spe9-pressure-decline,medium,True,"{""value"": 84.93109473817707, ""unit"": ""bar""}",within tolerance,81178,75296,1611,11160,7,30

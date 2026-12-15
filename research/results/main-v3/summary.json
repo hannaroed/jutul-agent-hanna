@@ -543,17 +543,17 @@
     "moonshotai/Kimi-K2.6 | H1": {
       "questions": 40,
       "runs": 80,
-      "accuracy": 0.95,
+      "accuracy": 0.9625,
       "ci95": [
-        0.9,
-        0.9875
+        0.9125,
+        1.0
       ],
       "median_input_tokens": 93979.0,
       "median_tool_calls": 7.5,
       "errors": 0,
-      "easy": 0.9545454545454546,
+      "easy": 1.0,
       "easy_ci95": [
-        0.8636363636363636,
+        1.0,
         1.0
       ],
       "medium": 0.9375,
@@ -739,13 +739,13 @@
     },
     "moonshotai/Kimi-K2.6: H2 vs H1": {
       "n": 40,
-      "mean_difference": 0.0375,
-      "p": 0.25947405259474055
+      "mean_difference": 0.025,
+      "p": 0.5091490850914908
     },
     "moonshotai/Kimi-K2.6: H1 vs H0": {
       "n": 40,
-      "mean_difference": 0.075,
-      "p": 0.10838916108389161
+      "mean_difference": 0.0875,
+      "p": 0.0678932106789321
     },
     "openai/gpt-oss-120b: H2 vs H1": {
       "n": 40,

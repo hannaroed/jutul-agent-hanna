@@ -104,3 +104,31 @@ Deviations from analysis_plan_v3
    double as a measure of run-to-run spread: Qwen3.8-27B-FP8 H0 solved 6 of 15
    construction runs originally and 2 of 15 on rerun, Kimi-K2.6 H0 6 and 4; GPT-6 Luna
    H0 scored 0.95 and 0.96 on the 40 questions.
+
+7. Unit spellings the grader did not read (found 14 December 2026, after all analyses)
+   While the failure categories were checked, a correct answer turned out to be graded
+   wrong only because the grader did not know how its unit was written (Kimi-K2.6 H1,
+   spe9-field-oil-rate-final, 1836.77 "scm/day"). A search of every graded answer in
+   the main comparison, the short and long sessions, the follow-ups, the smaller window
+   and the frontier sessions found 48 answers rejected as "unknown unit". In 39 of them
+   the value was right; the other 9 were wrong on their value and stay wrong. The
+   spellings were "percentage_points", "kilograms per day", "scm", "scmd", "scm/day",
+   "standard_cubic_metres", "m^3_std" and "%p", and the questions were mostly the
+   injection rate, the effect of the rate on leakage and the Norne and SPE9 rates.
+   Grader v1.2 adds these spellings as aliases of units it already knew. No tolerance,
+   question, reference answer or other rule changed.
+   The long sessions were scored when they ran and the analysis scripts read those
+   stored scores, so they never saw a grader change. They now grade every stored answer
+   again with bench/grader.py (research/analyze.py: session_turns), as analyze.py
+   already did for single questions. With the old grader, the changed scripts
+   reproduce every committed result file exactly; all results were then recomputed.
+   Effect on the confirmatory tests (pooled over the two Qwen variants, 30 pairs):
+     P1 masking         -0.038 [-0.073, 0.001], p 0.063, Holm 0.19  ->  -0.039 [-0.075, 0.000], p 0.060, Holm 0.24
+     P2 summarisation   -0.045 [-0.086, -0.004], p 0.044, Holm 0.17  ->  -0.037 [-0.072, 0.002], p 0.073, Holm 0.24
+     P3 map under mask  +0.022, p 0.37, Holm 0.74  ->  +0.021, p 0.39, Holm 0.77
+     P4 map, tokens     unchanged
+   None of the four hypotheses changes outcome; none is supported, before or after.
+   The largest exploratory change is Kimi-K2.6 with masking in the long sessions,
+   0.892 -> 0.942 (H1 0.958 -> 0.967). One single-question answer changed (Kimi-K2.6
+   H1, 0.950 -> 0.963). The report gives the corrected numbers throughout and states
+   the change in its section on grading.

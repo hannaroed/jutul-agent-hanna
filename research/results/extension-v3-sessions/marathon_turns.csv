@@ -350,7 +350,7 @@ Qwen3.8-27B-FP8,H1-sub,2,28,norne-pressure-change,norne_field,hard,True,False,37
 Qwen3.8-27B-FP8,H1-sub,2,29,norne-active-wells-final,norne_field,hard,True,False,39617,206707,185600,12,0
 Qwen3.8-27B-FP8,H1-sub,2,30,co2-bhp-end-of-injection,co2_storage,easy,True,False,41958,365030,328800,22,0
 Qwen3.8-27B-FP8,H1-sub,2,31,co2-total-injected,co2_storage,easy,True,False,43289,194190,174400,9,0
-Qwen3.8-27B-FP8,H1-sub,2,32,co2-injection-rate,co2_storage,easy,False,False,44419,122984,114400,5,0
+Qwen3.8-27B-FP8,H1-sub,2,32,co2-injection-rate,co2_storage,easy,True,False,44419,122984,114400,5,0
 Qwen3.8-27B-FP8,H1-sub,2,33,co2-max-gas-saturation-end-of-injection,co2_storage,easy,True,False,46987,507405,456000,30,0
 Qwen3.8-27B-FP8,H1-sub,2,34,co2-dissolved-fraction-end-of-injection,co2_storage,medium,True,False,48142,141154,132000,6,0
 Qwen3.8-27B-FP8,H1-sub,2,35,co2-residual-fraction-final,co2_storage,medium,True,False,49335,132269,124000,5,0
@@ -664,7 +664,7 @@ Qwen3.8-27B-FP8,H1-sub,3,22,egg-mass-conserved,egg_waterflood,hard,True,False,26
 Qwen3.8-27B-FP8,H1-sub,3,23,ens-scenarios-within-pressure-limit,co2_ensemble,hard,True,False,28200,106500,84000,6,0
 Qwen3.8-27B-FP8,H1-sub,3,24,ens-most-stored-within-pressure-limit,co2_ensemble,hard,True,False,30135,187744,166400,12,0
 Qwen3.8-27B-FP8,H1-sub,3,25,ens-most-leakage-scenario,co2_ensemble,hard,True,False,31654,85335,77600,4,0
-Qwen3.8-27B-FP8,H1-sub,3,26,ens-rate-effect-on-leakage,co2_ensemble,hard,False,False,34216,186917,166400,11,0
+Qwen3.8-27B-FP8,H1-sub,3,26,ens-rate-effect-on-leakage,co2_ensemble,hard,True,False,34216,186917,166400,11,0
 Qwen3.8-27B-FP8,H1-sub,3,27,norne-field-oil-rate-final,norne_field,easy,True,False,35615,148269,132000,8,0
 Qwen3.8-27B-FP8,H1-sub,3,28,norne-top-oil-producer,norne_field,medium,True,False,37087,120878,109600,6,0
 Qwen3.8-27B-FP8,H1-sub,3,29,norne-peak-field-oil-rate,norne_field,medium,True,False,38238,121114,111200,6,0
@@ -1271,7 +1271,7 @@ Qwen3.8-27B-FP8-instant,H1-mask-keep8,4,29,norne-active-wells-final,norne_field,
 Qwen3.8-27B-FP8-instant,H1-mask-keep8,4,30,ens-scenarios-within-pressure-limit,co2_ensemble,hard,True,False,35237,139029,119200,4,0
 Qwen3.8-27B-FP8-instant,H1-mask-keep8,4,31,ens-most-stored-within-pressure-limit,co2_ensemble,hard,True,False,36668,108276,93600,3,0
 Qwen3.8-27B-FP8-instant,H1-mask-keep8,4,32,ens-most-leakage-scenario,co2_ensemble,hard,True,False,37251,74044,64800,2,0
-Qwen3.8-27B-FP8-instant,H1-mask-keep8,4,33,ens-rate-effect-on-leakage,co2_ensemble,hard,False,False,38583,227577,189600,6,0
+Qwen3.8-27B-FP8-instant,H1-mask-keep8,4,33,ens-rate-effect-on-leakage,co2_ensemble,hard,True,False,38583,227577,189600,6,0
 Qwen3.8-27B-FP8-instant,H1-mask-keep8,4,34,spe9-field-oil-rate-final,spe9_blackoil,easy,True,False,38908,116083,101600,3,0
 Qwen3.8-27B-FP8-instant,H1-mask-keep8,4,35,spe9-injector-bhp-final,spe9_blackoil,easy,True,False,38681,77290,70400,2,0
 Qwen3.8-27B-FP8-instant,H1-mask-keep8,4,36,spe9-cumulative-gas,spe9_blackoil,medium,True,False,38754,115978,104000,3,0
@@ -1558,7 +1558,7 @@ Qwen3.8-27B-FP8-instant,H1-mask-keep8,5,36,norne-active-wells-final,norne_field,
 Qwen3.8-27B-FP8-instant,H1-mask-keep8,5,37,ens-scenarios-within-pressure-limit,co2_ensemble,hard,False,False,35631,523651,452800,15,0
 Qwen3.8-27B-FP8-instant,H1-mask-keep8,5,38,ens-most-stored-within-pressure-limit,co2_ensemble,hard,False,False,36945,109391,98400,3,0
 Qwen3.8-27B-FP8-instant,H1-mask-keep8,5,39,ens-most-leakage-scenario,co2_ensemble,hard,True,False,37502,74622,68800,2,0
-Qwen3.8-27B-FP8-instant,H1-mask-keep8,5,40,ens-rate-effect-on-leakage,co2_ensemble,hard,False,False,40613,118721,101600,3,0
+Qwen3.8-27B-FP8-instant,H1-mask-keep8,5,40,ens-rate-effect-on-leakage,co2_ensemble,hard,True,False,40613,118721,101600,3,0
 Kimi-K2.6,H1-sub,1,1,co2-bhp-end-of-injection,co2_storage,easy,True,False,10514,50408,44320,7,0
 Kimi-K2.6,H1-sub,1,2,co2-total-injected,co2_storage,easy,True,False,14563,106452,100448,11,0
 Kimi-K2.6,H1-sub,1,3,co2-injection-rate,co2_storage,easy,True,False,62136,448942,395072,14,0
@@ -2024,7 +2024,7 @@ Mistral-Medium-3.5-128B,H1-map-sub,3,22,egg-mass-conserved,egg_waterflood,hard,F
 Mistral-Medium-3.5-128B,H1-map-sub,3,23,ens-scenarios-within-pressure-limit,co2_ensemble,hard,False,False,20145,128760,119328,9,0
 Mistral-Medium-3.5-128B,H1-map-sub,3,24,ens-most-stored-within-pressure-limit,co2_ensemble,hard,False,False,27861,295795,278672,16,0
 Mistral-Medium-3.5-128B,H1-map-sub,3,25,ens-most-leakage-scenario,co2_ensemble,hard,True,False,16056,142247,137824,11,0
-Mistral-Medium-3.5-128B,H1-map-sub,3,26,ens-rate-effect-on-leakage,co2_ensemble,hard,False,False,93812,556304,473632,13,0
+Mistral-Medium-3.5-128B,H1-map-sub,3,26,ens-rate-effect-on-leakage,co2_ensemble,hard,True,False,93812,556304,473632,13,0
 Mistral-Medium-3.5-128B,H1-map-sub,3,27,norne-field-oil-rate-final,norne_field,easy,True,False,21223,236174,226352,15,0
 Mistral-Medium-3.5-128B,H1-map-sub,3,28,norne-top-oil-producer,norne_field,medium,True,False,16255,127286,121920,10,0
 Mistral-Medium-3.5-128B,H1-map-sub,3,29,norne-peak-field-oil-rate,norne_field,medium,True,False,15948,90626,85632,7,0
@@ -2212,7 +2212,7 @@ Kimi-K2.6,H1,5,10,egg-recovery-factor,egg_waterflood,hard,True,False,14735,28912
 Kimi-K2.6,H1,5,11,egg-mass-conserved,egg_waterflood,hard,True,False,16641,47305,45344,3,0
 Kimi-K2.6,H1,5,12,co2-bhp-end-of-injection,co2_storage,easy,True,False,17726,51692,50560,3,0
 Kimi-K2.6,H1,5,13,co2-total-injected,co2_storage,easy,True,False,60621,178670,135712,7,0
-Kimi-K2.6,H1,5,14,co2-injection-rate,co2_storage,easy,False,False,61019,121767,121344,2,0
+Kimi-K2.6,H1,5,14,co2-injection-rate,co2_storage,easy,True,False,61019,121767,121344,2,0
 Kimi-K2.6,H1,5,15,co2-max-gas-saturation-end-of-injection,co2_storage,easy,True,False,62782,309641,307808,5,0
 Kimi-K2.6,H1,5,16,co2-dissolved-fraction-end-of-injection,co2_storage,medium,True,False,63371,126238,125600,2,0
 Kimi-K2.6,H1,5,17,co2-residual-fraction-final,co2_storage,medium,True,False,63615,127067,126784,2,0
@@ -2690,17 +2690,17 @@ Qwen3.8-27B-FP8-instant,H1-summ,1,8,co2-peak-pressure-rise-during-injection,co2_
 Qwen3.8-27B-FP8-instant,H1-summ,1,9,co2-mass-in-upper-layer-end-of-injection,co2_storage,medium,False,False,26226,183536,161600,8,1
 Qwen3.8-27B-FP8-instant,H1-summ,1,10,co2-leakage-fraction-final,co2_storage,hard,True,False,17722,51808,47200,3,0
 Qwen3.8-27B-FP8-instant,H1-summ,1,11,co2-leakage-onset,co2_storage,hard,False,False,23291,63833,55200,3,0
-Qwen3.8-27B-FP8-instant,H1-summ,1,12,spe9-field-oil-rate-final,spe9_blackoil,easy,False,False,25991,173189,162400,7,0
+Qwen3.8-27B-FP8-instant,H1-summ,1,12,spe9-field-oil-rate-final,spe9_blackoil,easy,True,False,25991,173189,162400,7,0
 Qwen3.8-27B-FP8-instant,H1-summ,1,13,spe9-injector-bhp-final,spe9_blackoil,easy,True,False,26305,52423,49600,2,0
-Qwen3.8-27B-FP8-instant,H1-summ,1,14,spe9-cumulative-gas,spe9_blackoil,medium,False,False,29120,125923,112000,5,1
+Qwen3.8-27B-FP8-instant,H1-summ,1,14,spe9-cumulative-gas,spe9_blackoil,medium,True,False,29120,125923,112000,5,1
 Qwen3.8-27B-FP8-instant,H1-summ,1,15,spe9-field-gor-final,spe9_blackoil,medium,True,False,16468,32583,29600,2,0
 Qwen3.8-27B-FP8-instant,H1-summ,1,16,spe9-pressure-decline,spe9_blackoil,medium,True,False,19094,107141,96800,6,0
 Qwen3.8-27B-FP8-instant,H1-summ,1,17,spe9-producers-on-bhp-final,spe9_blackoil,hard,True,False,20068,58994,54400,3,0
 Qwen3.8-27B-FP8-instant,H1-summ,1,18,spe9-gor-doubling-time,spe9_blackoil,hard,True,False,20939,41165,38400,2,0
-Qwen3.8-27B-FP8-instant,H1-summ,1,19,norne-field-oil-rate-final,norne_field,easy,False,False,23300,133467,123200,6,0
+Qwen3.8-27B-FP8-instant,H1-summ,1,19,norne-field-oil-rate-final,norne_field,easy,True,False,23300,133467,123200,6,0
 Qwen3.8-27B-FP8-instant,H1-summ,1,20,norne-top-oil-producer,norne_field,medium,True,False,24165,47605,44800,2,0
-Qwen3.8-27B-FP8-instant,H1-summ,1,21,norne-peak-field-oil-rate,norne_field,medium,False,False,24566,48865,46400,2,0
-Qwen3.8-27B-FP8-instant,H1-summ,1,22,norne-water-injected,norne_field,medium,False,False,26404,103146,96000,4,0
+Qwen3.8-27B-FP8-instant,H1-summ,1,21,norne-peak-field-oil-rate,norne_field,medium,True,False,24566,48865,46400,2,0
+Qwen3.8-27B-FP8-instant,H1-summ,1,22,norne-water-injected,norne_field,medium,True,False,26404,103146,96000,4,0
 Qwen3.8-27B-FP8-instant,H1-summ,1,23,norne-field-water-cut-final,norne_field,hard,False,False,27041,53584,51200,2,0
 Qwen3.8-27B-FP8-instant,H1-summ,1,24,norne-pressure-change,norne_field,hard,True,False,27598,54779,51200,2,0
 Qwen3.8-27B-FP8-instant,H1-summ,1,25,norne-active-wells-final,norne_field,hard,True,False,17564,49595,29600,3,1
@@ -2710,7 +2710,7 @@ Qwen3.8-27B-FP8-instant,H1-summ,1,28,egg-max-injector-bhp,egg_waterflood,easy,Tr
 Qwen3.8-27B-FP8-instant,H1-summ,1,29,egg-field-oil-rate-final,egg_waterflood,easy,True,False,20841,41517,38400,2,0
 Qwen3.8-27B-FP8-instant,H1-summ,1,30,egg-first-breakthrough-well,egg_waterflood,medium,True,False,21630,42603,40000,2,0
 Qwen3.8-27B-FP8-instant,H1-summ,1,31,egg-first-breakthrough-time,egg_waterflood,medium,True,False,21743,21743,20800,1,0
-Qwen3.8-27B-FP8-instant,H1-summ,1,32,egg-cumulative-oil,egg_waterflood,medium,False,False,22775,67081,63200,3,0
+Qwen3.8-27B-FP8-instant,H1-summ,1,32,egg-cumulative-oil,egg_waterflood,medium,True,False,22775,67081,63200,3,0
 Qwen3.8-27B-FP8-instant,H1-summ,1,33,egg-top-oil-producer,egg_waterflood,medium,True,False,22883,22883,21600,1,0
 Qwen3.8-27B-FP8-instant,H1-summ,1,34,egg-average-pressure-final,egg_waterflood,medium,True,False,23172,46186,43200,2,0
 Qwen3.8-27B-FP8-instant,H1-summ,1,35,egg-recovery-factor,egg_waterflood,hard,True,False,24386,143062,117600,6,0
@@ -2790,7 +2790,7 @@ Qwen3.8-27B-FP8,H1,2,28,norne-pressure-change,norne_field,hard,True,False,49806,
 Qwen3.8-27B-FP8,H1,2,29,norne-active-wells-final,norne_field,hard,True,False,51044,151570,147200,3,0
 Qwen3.8-27B-FP8,H1,2,30,co2-bhp-end-of-injection,co2_storage,easy,True,False,51977,103430,100000,2,0
 Qwen3.8-27B-FP8,H1,2,31,co2-total-injected,co2_storage,easy,True,False,52661,209944,204000,4,0
-Qwen3.8-27B-FP8,H1,2,32,co2-injection-rate,co2_storage,easy,False,False,53366,106223,103200,2,0
+Qwen3.8-27B-FP8,H1,2,32,co2-injection-rate,co2_storage,easy,True,False,53366,106223,103200,2,0
 Qwen3.8-27B-FP8,H1,2,33,co2-max-gas-saturation-end-of-injection,co2_storage,easy,True,False,59243,276063,263200,5,0
 Qwen3.8-27B-FP8,H1,2,34,co2-dissolved-fraction-end-of-injection,co2_storage,medium,True,False,60157,179423,175200,3,0
 Qwen3.8-27B-FP8,H1,2,35,co2-residual-fraction-final,co2_storage,medium,True,False,60591,120953,118400,2,0
@@ -2842,7 +2842,7 @@ Qwen3.8-27B-FP8,H1-mask,2,40,co2-leakage-onset,co2_storage,hard,True,False,37477
 Qwen3.8-27B-FP8,H1-summ,2,1,ens-scenarios-within-pressure-limit,co2_ensemble,hard,True,False,15969,198721,172000,15,0
 Qwen3.8-27B-FP8,H1-summ,2,2,ens-most-stored-within-pressure-limit,co2_ensemble,hard,True,False,18050,69109,61600,4,0
 Qwen3.8-27B-FP8,H1-summ,2,3,ens-most-leakage-scenario,co2_ensemble,hard,True,False,20563,117015,107200,6,0
-Qwen3.8-27B-FP8,H1-summ,2,4,ens-rate-effect-on-leakage,co2_ensemble,hard,False,False,21988,86675,80800,4,0
+Qwen3.8-27B-FP8,H1-summ,2,4,ens-rate-effect-on-leakage,co2_ensemble,hard,True,False,21988,86675,80800,4,0
 Qwen3.8-27B-FP8,H1-summ,2,5,spe9-field-oil-rate-final,spe9_blackoil,easy,False,False,24236,123248,97600,6,1
 Qwen3.8-27B-FP8,H1-summ,2,6,spe9-injector-bhp-final,spe9_blackoil,easy,True,False,18467,36781,33600,2,0
 Qwen3.8-27B-FP8,H1-summ,2,7,spe9-cumulative-gas,spe9_blackoil,medium,True,False,20009,96385,89600,5,0
@@ -3911,7 +3911,7 @@ Qwen3.8-27B-FP8-instant,H1-summ,4,29,norne-active-wells-final,norne_field,hard,T
 Qwen3.8-27B-FP8-instant,H1-summ,4,30,ens-scenarios-within-pressure-limit,co2_ensemble,hard,True,False,27232,178680,167200,7,0
 Qwen3.8-27B-FP8-instant,H1-summ,4,31,ens-most-stored-within-pressure-limit,co2_ensemble,hard,True,False,28232,158227,140800,8,1
 Qwen3.8-27B-FP8-instant,H1-summ,4,32,ens-most-leakage-scenario,co2_ensemble,hard,True,False,19729,38354,35200,2,0
-Qwen3.8-27B-FP8-instant,H1-summ,4,33,ens-rate-effect-on-leakage,co2_ensemble,hard,False,False,20901,61125,56000,3,0
+Qwen3.8-27B-FP8-instant,H1-summ,4,33,ens-rate-effect-on-leakage,co2_ensemble,hard,True,False,20901,61125,56000,3,0
 Qwen3.8-27B-FP8-instant,H1-summ,4,34,spe9-field-oil-rate-final,spe9_blackoil,easy,True,False,23667,133976,124800,6,0
 Qwen3.8-27B-FP8-instant,H1-summ,4,35,spe9-injector-bhp-final,spe9_blackoil,easy,True,False,24027,47829,44800,2,0
 Qwen3.8-27B-FP8-instant,H1-summ,4,36,spe9-cumulative-gas,spe9_blackoil,medium,True,False,24488,48632,46400,2,0
@@ -4459,7 +4459,7 @@ Qwen3.8-27B-FP8,H1-mask,6,17,norne-pressure-change,norne_field,hard,True,False,2
 Qwen3.8-27B-FP8,H1-mask,6,18,norne-active-wells-final,norne_field,hard,True,False,27049,79560,72000,3,0
 Qwen3.8-27B-FP8,H1-mask,6,19,co2-bhp-end-of-injection,co2_storage,easy,True,False,27594,82449,73600,3,0
 Qwen3.8-27B-FP8,H1-mask,6,20,co2-total-injected,co2_storage,easy,True,False,27661,82686,76000,3,0
-Qwen3.8-27B-FP8,H1-mask,6,21,co2-injection-rate,co2_storage,easy,False,False,28099,55930,52000,2,0
+Qwen3.8-27B-FP8,H1-mask,6,21,co2-injection-rate,co2_storage,easy,True,False,28099,55930,52000,2,0
 Qwen3.8-27B-FP8,H1-mask,6,22,co2-max-gas-saturation-end-of-injection,co2_storage,easy,True,False,29231,143233,132000,5,0
 Qwen3.8-27B-FP8,H1-mask,6,23,co2-dissolved-fraction-end-of-injection,co2_storage,medium,True,False,29846,59263,55200,2,0
 Qwen3.8-27B-FP8,H1-mask,6,24,co2-residual-fraction-final,co2_storage,medium,True,False,30063,30063,28800,1,0
@@ -4499,7 +4499,7 @@ Qwen3.8-27B-FP8,H1-summ,6,17,norne-pressure-change,norne_field,hard,True,False,2
 Qwen3.8-27B-FP8,H1-summ,6,18,norne-active-wells-final,norne_field,hard,True,False,25110,123422,107200,6,1
 Qwen3.8-27B-FP8,H1-summ,6,19,co2-bhp-end-of-injection,co2_storage,easy,True,False,19580,93430,85600,5,0
 Qwen3.8-27B-FP8,H1-summ,6,20,co2-total-injected,co2_storage,easy,True,False,21438,82978,76000,4,0
-Qwen3.8-27B-FP8,H1-summ,6,21,co2-injection-rate,co2_storage,easy,False,False,21873,43532,40800,2,0
+Qwen3.8-27B-FP8,H1-summ,6,21,co2-injection-rate,co2_storage,easy,True,False,21873,43532,40800,2,0
 Qwen3.8-27B-FP8,H1-summ,6,22,co2-max-gas-saturation-end-of-injection,co2_storage,easy,True,False,24744,255453,224800,11,0
 Qwen3.8-27B-FP8,H1-summ,6,23,co2-dissolved-fraction-end-of-injection,co2_storage,medium,True,False,17302,82747,66400,5,1
 Qwen3.8-27B-FP8,H1-summ,6,24,co2-residual-fraction-final,co2_storage,medium,True,False,90635,139070,52000,4,2
@@ -5860,7 +5860,7 @@ Qwen3.8-27B-FP8-instant,H1-summ,9,18,co2-leakage-onset,co2_storage,hard,False,Fa
 Qwen3.8-27B-FP8-instant,H1-summ,9,19,ens-scenarios-within-pressure-limit,co2_ensemble,hard,True,False,26745,77917,72800,3,0
 Qwen3.8-27B-FP8-instant,H1-summ,9,20,ens-most-stored-within-pressure-limit,co2_ensemble,hard,True,False,26899,42061,35200,2,1
 Qwen3.8-27B-FP8-instant,H1-summ,9,21,ens-most-leakage-scenario,co2_ensemble,hard,True,False,15760,31073,28000,2,0
-Qwen3.8-27B-FP8-instant,H1-summ,9,22,ens-rate-effect-on-leakage,co2_ensemble,hard,False,False,18268,69093,61600,4,0
+Qwen3.8-27B-FP8-instant,H1-summ,9,22,ens-rate-effect-on-leakage,co2_ensemble,hard,True,False,18268,69093,61600,4,0
 Qwen3.8-27B-FP8-instant,H1-summ,9,23,norne-field-oil-rate-final,norne_field,easy,True,False,22279,162272,148800,8,0
 Qwen3.8-27B-FP8-instant,H1-summ,9,24,norne-top-oil-producer,norne_field,medium,True,False,22943,45333,41600,2,0
 Qwen3.8-27B-FP8-instant,H1-summ,9,25,norne-peak-field-oil-rate,norne_field,medium,True,False,23627,70003,65600,3,0
@@ -6431,7 +6431,7 @@ Qwen3.8-27B-FP8,H1-summ,11,29,co2-leakage-onset,co2_storage,hard,True,False,2340
 Qwen3.8-27B-FP8,H1-summ,11,30,ens-scenarios-within-pressure-limit,co2_ensemble,hard,True,False,24999,113303,100800,5,1
 Qwen3.8-27B-FP8,H1-summ,11,31,ens-most-stored-within-pressure-limit,co2_ensemble,hard,True,False,17065,33267,29600,2,0
 Qwen3.8-27B-FP8,H1-summ,11,32,ens-most-leakage-scenario,co2_ensemble,hard,True,False,18511,35923,32000,2,0
-Qwen3.8-27B-FP8,H1-summ,11,33,ens-rate-effect-on-leakage,co2_ensemble,hard,False,False,20418,78929,72800,4,0
+Qwen3.8-27B-FP8,H1-summ,11,33,ens-rate-effect-on-leakage,co2_ensemble,hard,True,False,20418,78929,72800,4,0
 Qwen3.8-27B-FP8,H1-summ,11,34,norne-field-oil-rate-final,norne_field,easy,True,False,23790,179829,167200,8,0
 Qwen3.8-27B-FP8,H1-summ,11,35,norne-top-oil-producer,norne_field,medium,True,False,24514,72954,68800,3,0
 Qwen3.8-27B-FP8,H1-summ,11,36,norne-peak-field-oil-rate,norne_field,medium,True,False,25236,50028,46400,2,0
@@ -7947,7 +7947,7 @@ Qwen3.8-27B-FP8-instant,H1-summ,15,25,egg-mass-conserved,egg_waterflood,hard,Tru
 Qwen3.8-27B-FP8-instant,H1-summ,15,26,ens-scenarios-within-pressure-limit,co2_ensemble,hard,False,False,26057,353950,324000,17,0
 Qwen3.8-27B-FP8-instant,H1-summ,15,27,ens-most-stored-within-pressure-limit,co2_ensemble,hard,False,False,26643,102082,88800,5,1
 Qwen3.8-27B-FP8-instant,H1-summ,15,28,ens-most-leakage-scenario,co2_ensemble,hard,True,False,17994,34999,32000,2,0
-Qwen3.8-27B-FP8-instant,H1-summ,15,29,ens-rate-effect-on-leakage,co2_ensemble,hard,False,False,19217,75064,68800,4,0
+Qwen3.8-27B-FP8-instant,H1-summ,15,29,ens-rate-effect-on-leakage,co2_ensemble,hard,True,False,19217,75064,68800,4,0
 Qwen3.8-27B-FP8-instant,H1-summ,15,30,co2-bhp-end-of-injection,co2_storage,easy,True,False,20580,80270,74400,4,0
 Qwen3.8-27B-FP8-instant,H1-summ,15,31,co2-total-injected,co2_storage,easy,True,False,20944,41657,38400,2,0
 Qwen3.8-27B-FP8-instant,H1-summ,15,32,co2-injection-rate,co2_storage,easy,True,False,21410,42472,40000,2,0
@@ -8350,7 +8350,7 @@ Qwen3.8-27B-FP8,H2,2,28,norne-pressure-change,norne_field,hard,True,False,58336,
 Qwen3.8-27B-FP8,H2,2,29,norne-active-wells-final,norne_field,hard,True,False,59589,177099,172000,3,0
 Qwen3.8-27B-FP8,H2,2,30,co2-bhp-end-of-injection,co2_storage,easy,True,False,60419,120402,116800,2,0
 Qwen3.8-27B-FP8,H2,2,31,co2-total-injected,co2_storage,easy,True,False,60849,121438,118400,2,0
-Qwen3.8-27B-FP8,H2,2,32,co2-injection-rate,co2_storage,easy,False,False,61340,122371,120000,2,0
+Qwen3.8-27B-FP8,H2,2,32,co2-injection-rate,co2_storage,easy,True,False,61340,122371,120000,2,0
 Qwen3.8-27B-FP8,H2,2,33,co2-max-gas-saturation-end-of-injection,co2_storage,easy,True,False,63494,186780,180800,3,0
 Qwen3.8-27B-FP8,H2,2,34,co2-dissolved-fraction-end-of-injection,co2_storage,medium,True,False,63981,127661,124800,2,0
 Qwen3.8-27B-FP8,H2,2,35,co2-residual-fraction-final,co2_storage,medium,True,False,64483,128650,125600,2,0
@@ -8363,9 +8363,9 @@ Qwen3.8-27B-FP8,H0,2,1,ens-scenarios-within-pressure-limit,co2_ensemble,hard,Tru
 Qwen3.8-27B-FP8,H0,2,2,ens-most-stored-within-pressure-limit,co2_ensemble,hard,True,False,5457,8459,3200,2,0
 Qwen3.8-27B-FP8,H0,2,3,ens-most-leakage-scenario,co2_ensemble,hard,True,False,6665,12443,8800,2,0
 Qwen3.8-27B-FP8,H0,2,4,ens-rate-effect-on-leakage,co2_ensemble,hard,True,False,7710,22087,17600,3,0
-Qwen3.8-27B-FP8,H0,2,5,spe9-field-oil-rate-final,spe9_blackoil,easy,False,False,9711,35601,28800,4,0
+Qwen3.8-27B-FP8,H0,2,5,spe9-field-oil-rate-final,spe9_blackoil,easy,True,False,9711,35601,28800,4,0
 Qwen3.8-27B-FP8,H0,2,6,spe9-injector-bhp-final,spe9_blackoil,easy,True,False,10163,20058,17600,2,0
-Qwen3.8-27B-FP8,H0,2,7,spe9-cumulative-gas,spe9_blackoil,medium,False,False,11042,53604,46400,5,0
+Qwen3.8-27B-FP8,H0,2,7,spe9-cumulative-gas,spe9_blackoil,medium,True,False,11042,53604,46400,5,0
 Qwen3.8-27B-FP8,H0,2,8,spe9-field-gor-final,spe9_blackoil,medium,True,False,11466,22706,20000,2,0
 Qwen3.8-27B-FP8,H0,2,9,spe9-pressure-decline,spe9_blackoil,medium,True,False,12606,48780,43200,4,0
 Qwen3.8-27B-FP8,H0,2,10,spe9-producers-on-bhp-final,spe9_blackoil,hard,True,False,13089,25858,22400,2,0
@@ -8381,9 +8381,9 @@ Qwen3.8-27B-FP8,H0,2,19,egg-top-oil-producer,egg_waterflood,medium,True,False,21
 Qwen3.8-27B-FP8,H0,2,20,egg-average-pressure-final,egg_waterflood,medium,True,False,21964,43747,40800,2,0
 Qwen3.8-27B-FP8,H0,2,21,egg-recovery-factor,egg_waterflood,hard,True,False,22970,90554,84800,4,0
 Qwen3.8-27B-FP8,H0,2,22,egg-mass-conserved,egg_waterflood,hard,False,False,23676,46850,43200,2,0
-Qwen3.8-27B-FP8,H0,2,23,norne-field-oil-rate-final,norne_field,easy,False,False,30586,78960,68800,3,0
+Qwen3.8-27B-FP8,H0,2,23,norne-field-oil-rate-final,norne_field,easy,True,False,30586,78960,68800,3,0
 Qwen3.8-27B-FP8,H0,2,24,norne-top-oil-producer,norne_field,medium,True,False,32240,157492,149600,5,0
-Qwen3.8-27B-FP8,H0,2,25,norne-peak-field-oil-rate,norne_field,medium,False,False,32720,65111,62400,2,0
+Qwen3.8-27B-FP8,H0,2,25,norne-peak-field-oil-rate,norne_field,medium,True,False,32720,65111,62400,2,0
 Qwen3.8-27B-FP8,H0,2,26,norne-water-injected,norne_field,medium,False,False,33679,66529,63200,2,0
 Qwen3.8-27B-FP8,H0,2,27,norne-field-water-cut-final,norne_field,hard,False,False,34067,67915,65600,2,0
 Qwen3.8-27B-FP8,H0,2,28,norne-pressure-change,norne_field,hard,True,False,34482,68714,65600,2,0
@@ -9372,7 +9372,7 @@ Qwen3.8-27B-FP8,H1,13,10,spe9-producers-on-bhp-final,spe9_blackoil,hard,True,Fal
 Qwen3.8-27B-FP8,H1,13,11,spe9-gor-doubling-time,spe9_blackoil,hard,True,False,28751,85645,81600,3,0
 Qwen3.8-27B-FP8,H1,13,12,co2-bhp-end-of-injection,co2_storage,easy,True,False,29704,88185,83200,3,0
 Qwen3.8-27B-FP8,H1,13,13,co2-total-injected,co2_storage,easy,True,False,30524,60439,57600,2,0
-Qwen3.8-27B-FP8,H1,13,14,co2-injection-rate,co2_storage,easy,False,False,31603,93304,88800,3,0
+Qwen3.8-27B-FP8,H1,13,14,co2-injection-rate,co2_storage,easy,True,False,31603,93304,88800,3,0
 Qwen3.8-27B-FP8,H1,13,15,co2-max-gas-saturation-end-of-injection,co2_storage,easy,True,False,37502,241179,226400,7,0
 Qwen3.8-27B-FP8,H1,13,16,co2-dissolved-fraction-end-of-injection,co2_storage,medium,True,False,38112,75848,72800,2,0
 Qwen3.8-27B-FP8,H1,13,17,co2-residual-fraction-final,co2_storage,medium,True,False,38637,76948,73600,2,0
@@ -9641,7 +9641,7 @@ Kimi-K2.6,H1,1,39,ens-most-leakage-scenario,co2_ensemble,hard,True,False,103605,
 Kimi-K2.6,H1,1,40,ens-rate-effect-on-leakage,co2_ensemble,hard,True,False,103738,225628,179360,3,0
 Kimi-K2.6,H1-mask,1,1,co2-bhp-end-of-injection,co2_storage,easy,True,False,10926,60153,54496,6,0
 Kimi-K2.6,H1-mask,1,2,co2-total-injected,co2_storage,easy,False,False,11834,34377,33408,3,0
-Kimi-K2.6,H1-mask,1,3,co2-injection-rate,co2_storage,easy,False,False,12692,24603,23712,2,0
+Kimi-K2.6,H1-mask,1,3,co2-injection-rate,co2_storage,easy,True,False,12692,24603,23712,2,0
 Kimi-K2.6,H1-mask,1,4,co2-max-gas-saturation-end-of-injection,co2_storage,easy,True,False,14598,95870,93888,7,0
 Kimi-K2.6,H1-mask,1,5,co2-dissolved-fraction-end-of-injection,co2_storage,medium,True,False,18331,215179,195424,13,0
 Kimi-K2.6,H1-mask,1,6,co2-residual-fraction-final,co2_storage,medium,True,False,24617,164548,144736,8,0
@@ -9681,7 +9681,7 @@ Kimi-K2.6,H1-mask,1,39,ens-most-leakage-scenario,co2_ensemble,hard,True,False,60
 Kimi-K2.6,H1-mask,1,40,ens-rate-effect-on-leakage,co2_ensemble,hard,True,False,63265,186391,178432,3,0
 Kimi-K2.6,H1-map,1,1,co2-bhp-end-of-injection,co2_storage,easy,True,False,10967,60789,55008,6,0
 Kimi-K2.6,H1-map,1,2,co2-total-injected,co2_storage,easy,True,False,14439,104360,100736,8,0
-Kimi-K2.6,H1-map,1,3,co2-injection-rate,co2_storage,easy,False,False,14835,29363,28960,2,0
+Kimi-K2.6,H1-map,1,3,co2-injection-rate,co2_storage,easy,True,False,14835,29363,28960,2,0
 Kimi-K2.6,H1-map,1,4,co2-max-gas-saturation-end-of-injection,co2_storage,easy,True,False,19651,146090,141120,9,0
 Kimi-K2.6,H1-map,1,5,co2-dissolved-fraction-end-of-injection,co2_storage,medium,True,False,19956,39719,39392,2,0
 Kimi-K2.6,H1-map,1,6,co2-residual-fraction-final,co2_storage,medium,True,False,20254,40321,40000,2,0
@@ -10030,7 +10030,7 @@ Kimi-K2.6,H1-map,2,28,norne-pressure-change,norne_field,hard,True,False,44177,87
 Kimi-K2.6,H1-map,2,29,norne-active-wells-final,norne_field,hard,True,False,45011,89310,88448,2,0
 Kimi-K2.6,H1-map,2,30,co2-bhp-end-of-injection,co2_storage,easy,True,False,46277,137296,135968,3,0
 Kimi-K2.6,H1-map,2,31,co2-total-injected,co2_storage,easy,True,False,47022,140032,139264,3,0
-Kimi-K2.6,H1-map,2,32,co2-injection-rate,co2_storage,easy,False,False,47515,94642,94112,2,0
+Kimi-K2.6,H1-map,2,32,co2-injection-rate,co2_storage,easy,True,False,47515,94642,94112,2,0
 Kimi-K2.6,H1-map,2,33,co2-max-gas-saturation-end-of-injection,co2_storage,easy,True,False,48334,143943,143040,3,0
 Kimi-K2.6,H1-map,2,34,co2-dissolved-fraction-end-of-injection,co2_storage,medium,True,False,48920,97384,96768,2,0
 Kimi-K2.6,H1-map,2,35,co2-residual-fraction-final,co2_storage,medium,True,False,49437,98467,97920,2,0
@@ -10150,7 +10150,7 @@ Mistral-Medium-3.5-128B,H1-mask,2,28,norne-pressure-change,norne_field,hard,True
 Mistral-Medium-3.5-128B,H1-mask,2,29,norne-active-wells-final,norne_field,hard,True,False,45630,180483,176176,4,0
 Mistral-Medium-3.5-128B,H1-mask,2,30,co2-bhp-end-of-injection,co2_storage,easy,True,False,45860,91710,90272,2,0
 Mistral-Medium-3.5-128B,H1-mask,2,31,co2-total-injected,co2_storage,easy,True,False,124017,433527,273376,6,0
-Mistral-Medium-3.5-128B,H1-mask,2,32,co2-injection-rate,co2_storage,easy,False,False,124113,248034,170368,2,0
+Mistral-Medium-3.5-128B,H1-mask,2,32,co2-injection-rate,co2_storage,easy,True,False,124113,248034,170368,2,0
 Mistral-Medium-3.5-128B,H1-mask,2,33,co2-max-gas-saturation-end-of-injection,co2_storage,easy,True,False,124206,366370,360224,6,0
 Mistral-Medium-3.5-128B,H1-mask,2,34,co2-dissolved-fraction-end-of-injection,co2_storage,medium,False,False,50308,149188,145296,3,0
 Mistral-Medium-3.5-128B,H1-mask,2,35,co2-residual-fraction-final,co2_storage,medium,False,False,50848,101245,98912,2,0
@@ -10241,7 +10241,7 @@ Mistral-Medium-3.5-128B,H2,2,39,co2-leakage-fraction-final,co2_storage,hard,True
 Mistral-Medium-3.5-128B,H2,2,40,co2-leakage-onset,co2_storage,hard,False,False,68899,137486,137360,2,0
 Kimi-K2.6,H1,3,1,co2-bhp-end-of-injection,co2_storage,easy,True,False,15720,79425,68960,6,0
 Kimi-K2.6,H1,3,2,co2-total-injected,co2_storage,easy,True,False,20210,200481,195808,11,0
-Kimi-K2.6,H1,3,3,co2-injection-rate,co2_storage,easy,False,False,21033,82815,81952,4,0
+Kimi-K2.6,H1,3,3,co2-injection-rate,co2_storage,easy,True,False,21033,82815,81952,4,0
 Kimi-K2.6,H1,3,4,co2-max-gas-saturation-end-of-injection,co2_storage,easy,True,False,22618,87751,86112,4,0
 Kimi-K2.6,H1,3,5,co2-dissolved-fraction-end-of-injection,co2_storage,medium,True,False,24833,94439,92128,4,0
 Kimi-K2.6,H1,3,6,co2-residual-fraction-final,co2_storage,medium,True,False,25381,50378,49824,2,0
@@ -10305,16 +10305,16 @@ Kimi-K2.6,H1-mask,3,23,ens-scenarios-within-pressure-limit,co2_ensemble,hard,Tru
 Kimi-K2.6,H1-mask,3,24,ens-most-stored-within-pressure-limit,co2_ensemble,hard,True,False,27542,54915,52928,2,0
 Kimi-K2.6,H1-mask,3,25,ens-most-leakage-scenario,co2_ensemble,hard,True,False,27904,111126,106208,4,0
 Kimi-K2.6,H1-mask,3,26,ens-rate-effect-on-leakage,co2_ensemble,hard,True,False,28623,112996,109504,4,0
-Kimi-K2.6,H1-mask,3,27,norne-field-oil-rate-final,norne_field,easy,False,False,29445,145221,140672,5,0
+Kimi-K2.6,H1-mask,3,27,norne-field-oil-rate-final,norne_field,easy,True,False,29445,145221,140672,5,0
 Kimi-K2.6,H1-mask,3,28,norne-top-oil-producer,norne_field,medium,True,False,30055,89649,86848,3,0
-Kimi-K2.6,H1-mask,3,29,norne-peak-field-oil-rate,norne_field,medium,False,False,30467,60633,59008,2,0
-Kimi-K2.6,H1-mask,3,30,norne-water-injected,norne_field,medium,False,False,31464,154668,150016,5,0
+Kimi-K2.6,H1-mask,3,29,norne-peak-field-oil-rate,norne_field,medium,True,False,30467,60633,59008,2,0
+Kimi-K2.6,H1-mask,3,30,norne-water-injected,norne_field,medium,True,False,31464,154668,150016,5,0
 Kimi-K2.6,H1-mask,3,31,norne-field-water-cut-final,norne_field,hard,True,False,32238,96007,92832,3,0
 Kimi-K2.6,H1-mask,3,32,norne-pressure-change,norne_field,hard,True,False,32572,64891,63264,2,0
 Kimi-K2.6,H1-mask,3,33,norne-active-wells-final,norne_field,hard,True,False,34341,301207,292256,9,0
-Kimi-K2.6,H1-mask,3,34,spe9-field-oil-rate-final,spe9_blackoil,easy,False,False,35412,105250,101504,3,0
+Kimi-K2.6,H1-mask,3,34,spe9-field-oil-rate-final,spe9_blackoil,easy,True,False,35412,105250,101504,3,0
 Kimi-K2.6,H1-mask,3,35,spe9-injector-bhp-final,spe9_blackoil,easy,True,False,35526,70971,69312,2,0
-Kimi-K2.6,H1-mask,3,36,spe9-cumulative-gas,spe9_blackoil,medium,False,False,35965,142500,139456,4,0
+Kimi-K2.6,H1-mask,3,36,spe9-cumulative-gas,spe9_blackoil,medium,True,False,35965,142500,139456,4,0
 Kimi-K2.6,H1-mask,3,37,spe9-field-gor-final,spe9_blackoil,medium,True,False,36627,109292,106496,3,0
 Kimi-K2.6,H1-mask,3,38,spe9-pressure-decline,spe9_blackoil,medium,True,False,36927,73632,72224,2,0
 Kimi-K2.6,H1-mask,3,39,spe9-producers-on-bhp-final,spe9_blackoil,hard,True,False,37189,74238,72864,2,0

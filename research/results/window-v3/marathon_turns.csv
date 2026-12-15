@@ -311,7 +311,7 @@ Qwen3.8-27B-FP8,H1-map,4,29,norne-active-wells-final,norne_field,hard,True,False
 Qwen3.8-27B-FP8,H1-map,4,30,ens-scenarios-within-pressure-limit,co2_ensemble,hard,True,False,40388,80130,76800,2,0
 Qwen3.8-27B-FP8,H1-map,4,31,ens-most-stored-within-pressure-limit,co2_ensemble,hard,True,False,41400,82147,78400,2,0
 Qwen3.8-27B-FP8,H1-map,4,32,ens-most-leakage-scenario,co2_ensemble,hard,True,False,42066,83649,80000,2,0
-Qwen3.8-27B-FP8,H1-map,4,33,ens-rate-effect-on-leakage,co2_ensemble,hard,False,False,42586,84826,81600,2,0
+Qwen3.8-27B-FP8,H1-map,4,33,ens-rate-effect-on-leakage,co2_ensemble,hard,True,False,42586,84826,81600,2,0
 Qwen3.8-27B-FP8,H1-map,4,34,spe9-field-oil-rate-final,spe9_blackoil,easy,True,False,43112,86069,83200,2,0
 Qwen3.8-27B-FP8,H1-map,4,35,spe9-injector-bhp-final,spe9_blackoil,easy,True,False,43353,86611,84000,2,0
 Qwen3.8-27B-FP8,H1-map,4,36,spe9-cumulative-gas,spe9_blackoil,medium,True,False,44404,219524,212800,5,0

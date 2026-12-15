@@ -24,7 +24,15 @@ from collections import defaultdict
 from pathlib import Path
 
 import numpy as np
-from analyze import OUT, bootstrap_ci, load_grader, paired_permutation, per_question, tagged_logs
+from analyze import (
+    OUT,
+    bootstrap_ci,
+    load_grader,
+    paired_permutation,
+    per_question,
+    session_turns,
+    tagged_logs,
+)
 from inspect_ai.log import read_eval_log
 from sessions import single_turn
 
@@ -122,8 +130,7 @@ def marathon_rows(paths: list[Path]):
         if log.eval.task_args.get("suite") != "marathon":
             continue
         for s in log.samples or []:
-            score = (s.scores or {}).get("session_answers")
-            graded = (score.metadata or {}).get("turns", []) if score else []
+            graded = session_turns(s)
             questions = s.metadata["questions"]
             trace = turn_trace(s.store.get("jutul/trace_db"))
             replies = s.store.get("jutul/turn_replies") or []

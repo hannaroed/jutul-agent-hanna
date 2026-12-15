@@ -103,16 +103,16 @@
   "Qwen3.8-27B-FP8-instant | H1": {
    "sessions": 6,
    "questions": 40,
-   "accuracy_in_session": 0.85,
+   "accuracy_in_session": 0.8625,
    "ci95": [
-    0.7625,
-    0.925
+    0.775,
+    0.9375
    ],
    "accuracy_alone_same_questions": 0.8125,
    "session_vs_alone": {
     "n": 40,
-    "mean_difference": 0.0375,
-    "p": 0.6436356364363564
+    "mean_difference": 0.05,
+    "p": 0.46825317468253175
    },
    "sessions_ended_early": 0,
    "median_final_prompt": 36365.5,
@@ -122,7 +122,7 @@
    "total_input_tokens": 14392322,
    "accuracy_by_half": {
     "first": 0.9038461538461539,
-    "second": 0.8181818181818182
+    "second": 0.8409090909090909
    }
   },
   "Qwen3.8-27B-FP8-instant | H2": {

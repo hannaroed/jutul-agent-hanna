@@ -123,6 +123,28 @@ def test_v1_1_reads_unit_spellings_seen_in_the_main_run() -> None:
     assert canonical_unit("kg per day") == "kg/day"
 
 
+def test_v1_2_reads_unit_spellings_seen_in_the_long_sessions() -> None:
+    for spelling, unit in (
+        ("kilograms per day", "kg/day"),
+        ("scm", "m3"),
+        ("scm/day", "m3/day"),
+        ("scmd", "m3/day"),
+        ("standard_cubic_metres", "m3"),
+        ("m^3_std", "m3"),
+        ("percentage_points", "percentage_point"),
+        ("%p", "percentage_point"),
+    ):
+        assert canonical_unit(spelling) == unit, spelling
+    spec = {"type": "quantity", "unit": "percentage_point"}
+    expected = {"value": 22.26, "unit": "percentage_point"}
+    assert grade({"value": 22.26, "unit": "percentage_points"}, expected, spec).correct
+    # A spelling it now reads is still graded on its value.
+    assert not grade({"value": 29.12, "unit": "percentage_points"}, expected, spec).correct
+    # A unit of another dimension is still not accepted.
+    with pytest.raises(ValueError):
+        canonical_unit("kSm^3")
+
+
 def test_v1_1_reads_almost_json_answers() -> None:
     assert parse_answer('so {"value": 1.0, "unit": "-" (dimensionless)}') == {
         "value": 1.0,

@@ -115,6 +115,25 @@ _SPELLING = [
 ]
 
 
+# v1.2 (2026-12-15, after the Makker 0.5.0 runs): more spellings of known units,
+# found in the long sessions, where they made correct answers count as wrong. As in
+# v1.1, only how a unit is written is normalised; no tolerance, question or answer
+# changed. Logged in research/analysis_plan_v3_deviations.txt.
+_ALIASES.update(
+    {
+        "kilograms/day": "kg/day",  # "kilograms per day"
+        "kilogram/day": "kg/day",
+        "scm": "m3",
+        "scm/day": "m3/day",
+        "scmd": "m3/day",
+        "standard_cubic_metres": "m3",
+        "m3_std": "m3",  # "m^3_std"
+        "percentage_points": "percentage_point",
+        "%p": "percentage_point",
+    }
+)
+
+
 def _respell(text: str) -> str:
     for pattern, replacement in _SPELLING:
         text = re.sub(pattern, replacement, text)

@@ -70,6 +70,39 @@ def load_grader(path: Path = GRADER):
     return module
 
 
+_SESSION_GRADER = None
+
+
+def session_turns(sample, grader=None) -> list[dict]:
+    """The answers of a multi-question session, graded again with the bench grader.
+
+    The scorer stored a grade per answer when the session ran, with the grader of
+    that day. Grading the stored answers again keeps the long sessions on the same
+    grader as the single questions, which `grade` regrades too (grader v1.2 reads
+    unit spellings that made correct answers count as wrong).
+    """
+    global _SESSION_GRADER
+    score = (sample.scores or {}).get("session_answers")
+    turns = (score.metadata or {}).get("turns", []) if score else []
+    if not turns:
+        return []
+    if grader is None:
+        _SESSION_GRADER = _SESSION_GRADER or load_grader()
+        grader = _SESSION_GRADER
+    questions = sample.metadata["questions"]
+    out = []
+    for t in turns:
+        q = questions[t["turn"] - 1]
+        if q["id"] != t["id"]:
+            raise ValueError(f"turn {t['turn']} is {t['id']}, the session asked {q['id']}")
+        if t["answer"] is None:  # no answer to grade, e.g. after the session ended
+            out.append(t)
+            continue
+        result = grader.grade(t["answer"], q["oracle"], q["answer_spec"])
+        out.append({**t, "correct": result.correct, "reason": result.reason})
+    return out
+
+
 def grade(grader, sample) -> tuple[bool, str]:
     """Correctness of a saved final reply; a sample that errored is incorrect."""
     if sample.error:

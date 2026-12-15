@@ -23,7 +23,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from analyze import OUT, contaminated, tagged_logs
+from analyze import OUT, contaminated, session_turns, tagged_logs
 from inspect_ai.log import read_eval_log
 
 TAG = "reactive-v3"
@@ -51,11 +51,11 @@ def sessions() -> dict[tuple[str, str, int], dict]:
         for s in log.samples or []:
             if (path.name, s.id) in excluded or (path.name, s.id, s.epoch) in excluded:
                 continue
-            answers = s.scores["session_answers"]
+            turns = session_turns(s)
             usage = s.scores["token_usage"].value
             out[(model, args["harness"], int(args["order"]))] = {
-                "accuracy": answers.value,
-                "tokens": usage["input"] / len(answers.metadata["turns"]),
+                "accuracy": sum(t["correct"] for t in turns) / len(turns),
+                "tokens": usage["input"] / len(turns),
             }
     return out
 
