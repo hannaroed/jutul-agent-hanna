@@ -6,7 +6,7 @@ Agents with file tools can read any file the user can. A run is contaminated if
 any of its tool calls touched the oracles, the answer files, the question files,
 the grader, the analysis plan, or the benchmark folder itself. Writes
 research/results/<tag>/contaminated.json; the analysis excludes those runs, and
-they are rerun once (bench/ANALYSIS_PLAN.md, changes after the freeze).
+they are rerun once (research/analysis_plan_v3_deviations.txt, item 2).
 """
 
 from __future__ import annotations

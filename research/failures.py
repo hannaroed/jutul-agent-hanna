@@ -2,8 +2,8 @@
 
     uv run --no-sync python research/failures.py --tag main-v1
 
-Writes research/results/<tag>/failures.csv with what a coder needs to assign one
-category from bench/ANALYSIS_PLAN.md: the expected and given answers, the error
+Writes research/results/<tag>/failures.csv with what a coder needs to assign a
+failure category: the expected and given answers, the error
 if the sample errored, the end of the final reply and the last tool calls. The
 `category` and `note` columns are left for the coder.
 """

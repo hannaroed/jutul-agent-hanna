@@ -1,4 +1,4 @@
-"""Analyse a tagged set of sim_qa runs as bench/ANALYSIS_PLAN.md specifies.
+"""Analyse a tagged set of sim_qa runs: accuracy, tokens and the paired tests.
 
     uv run --no-sync --with matplotlib python research/analyze.py --tag main-v1
 

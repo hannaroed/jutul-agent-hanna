@@ -104,7 +104,7 @@ _ALIASES = {
 
 # v1.1 (2026-10-26, after the freeze): spellings seen in the main run that name
 # a known unit. Only how a unit is written is normalised; no tolerance, question
-# or answer changed. Logged in bench/ANALYSIS_PLAN.md.
+# or answer changed. Made in the first round of runs, before Makker 0.5.0.
 _SPELLING = [
     (r"[³]", "3"),
     (r"\^", ""),
